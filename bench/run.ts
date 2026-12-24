@@ -1,5 +1,5 @@
 /** Score the shipped engine and every baseline on the same pairs. Writes src/data/results.json and docs/BENCHMARK.md. */
-import { existsSync, mkdirSync, statSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { judge } from "../src/engine/compare.ts";
 import type { Verdict } from "../src/engine/types.ts";
 import { json, loadReader, readAll, root, type Pair } from "./load.ts";
@@ -52,6 +52,8 @@ const table = (set: string) => methods.filter((m) => sets[set].some((p) => m.vot
 const facts = [...new Set(sets.unseen.map((p) => p.fact).filter(Boolean))] as string[];
 const meta = json<{ parameters: number; bytes: number; devExact: number }>("public/model/meta.json");
 const outside = sets.scope;
+const foreign = json<{ lang: string; split: string; text: string }[]>("data/other_languages.json").filter((x) => x.split === "test");
+const foreignRead = await readAll(reader, foreign.map((x) => ({ source: x.text, target: x.text }) as Pair));
 interface Judged { id: string; lang: string; source: string; target: string; label: string; reads_as?: string }
 const translated = [...json<Judged[]>("data/mt_wild.json"), ...json<Judged[]>("data/mt_fresh.json")];
 const results = {
@@ -63,6 +65,7 @@ const results = {
     id, name, official: score(sets.official.filter((p) => p.lang === id), readback), unseen: score(sets.unseen.filter((p) => p.lang === id), readback) })),
   byFact: facts.map((f) => ({ fact: f, ...score(sets.unseen.filter((p) => p.fact === f), readback) })).sort((a, b) => b.changed - a.changed),
   outside: { total: outside.length, declined: outside.filter((p) => readback[p.id] === "unsure").length, passed: outside.filter((p) => readback[p.id] === "match").length },
+  foreign: { total: foreign.length, languages: new Set(foreign.map((x) => x.lang)).size, declined: foreign.filter((x) => foreignRead.get(x.text)!.scope < reader.meta.scopeFloor).length },
   failures: [...sets.fresh, ...sets.unseen, ...sets.official].filter((p) => (p.same ? readback[p.id] === "mismatch" : readback[p.id] === "match"))
     .map((p) => ({ lang: LANG[p.lang], source: p.source, target: p.target, kind: p.same ? "false alarm" : "missed", fact: p.fact ?? null, said: detail.get(p.id) })),
 };
@@ -108,9 +111,18 @@ ${results.byLanguage.map(({ name, unseen: u }) => `| ${name} | ${pct(u.caught, u
 ## Text it was never meant to read
 
 ${results.outside.declined} of ${results.outside.total} health texts that are not dosing directions were declined; ${results.outside.passed} were passed as a match.
+
+${results.foreign.declined} of ${results.foreign.total} dosing directions in ${results.foreign.languages} languages it was never trained on (Catalan, Dutch, Bulgarian, Urdu, Swahili, Serbian) were declined.
 `);
+const short = (title: string, rows: ReturnType<typeof table>) => rows.map((r, i) =>
+  `| ${i ? "" : `**${title}**`} | ${r.id === "readback" ? "**Readback**" : r.name} | ${r.missed} of ${r.changed} (${pct(r.missed, r.changed)}) | ${r.falseAlarm} of ${r.correct} (${pct(r.falseAlarm, r.correct)}) | ${pct(r.toHuman, r.changed + r.correct)} |`);
+const readme = `${root}README.md`;
+writeFileSync(readme, readFileSync(readme, "utf8").replace(/(<!-- results:start -->)[^]*?(<!-- results:end -->)/, (_, open, close) => [open,
+  "| Test | Method | Dangerous labels let through | Good labels rejected | Sent to a person |", "|---|---|---|---|---|",
+  ...short("Official human translations", results.official), ...short("Unseen directions", results.unseen), ...short("Real machine translations", results.fresh),
+  "", `Readback also declined ${results.outside.declined} of ${results.outside.total} health texts that were not dosing directions. It takes about ${results.model.msMedian} ms per label on a laptop.`, close].join("\n")));
 console.log(readBack());
 function readBack() {
   const f = (r: ReturnType<typeof table>[number]) => `${r.name.padEnd(26)} caught ${pct(r.caught, r.changed)} missed ${r.missed}/${r.changed} falseAlarm ${r.falseAlarm}/${r.correct} human ${pct(r.toHuman, r.changed + r.correct)}`;
-  return ["OFFICIAL", ...results.official.map(f), "UNSEEN", ...results.unseen.map(f), "ROUND 1", ...results.wild.map(f), "ROUND 2", ...results.fresh.map(f), ...results.byLanguage.map((l) => `  ${l.name.padEnd(11)} official missed ${l.official.missed} fa ${l.official.falseAlarm} human ${l.official.toHuman} | unseen missed ${l.unseen.missed}/${l.unseen.changed} fa ${l.unseen.falseAlarm}/${l.unseen.correct} human ${l.unseen.toHuman}`), `OUTSIDE declined ${results.outside.declined}/${results.outside.total} passed ${results.outside.passed}`, `median ${results.model.msMedian} ms, ${(results.model.bytes / 1e6).toFixed(1)} MB`, `failures ${results.failures.length}`].join("\n");
+  return ["OFFICIAL", ...results.official.map(f), "UNSEEN", ...results.unseen.map(f), "ROUND 1", ...results.wild.map(f), "ROUND 2", ...results.fresh.map(f), ...results.byLanguage.map((l) => `  ${l.name.padEnd(11)} official missed ${l.official.missed} fa ${l.official.falseAlarm} human ${l.official.toHuman} | unseen missed ${l.unseen.missed}/${l.unseen.changed} fa ${l.unseen.falseAlarm}/${l.unseen.correct} human ${l.unseen.toHuman}`), `OUTSIDE declined ${results.outside.declined}/${results.outside.total} passed ${results.outside.passed}`, `FOREIGN declined ${results.foreign.declined}/${results.foreign.total}`, `median ${results.model.msMedian} ms, ${(results.model.bytes / 1e6).toFixed(1)} MB`, `failures ${results.failures.length}`].join("\n");
 }
