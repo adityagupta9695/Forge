@@ -1,0 +1,2162 @@
+[
+{
+"id": "w0",
+"lang": "es",
+"source": "Take 1 tablet once a day.",
+"target": "Tome 1 tableta una vez al día."
+},
+{
+"id": "w1",
+"lang": "es",
+"source": "Take 1 tablet twice a day.",
+"target": "Tome 1 tableta dos veces al día."
+},
+{
+"id": "w2",
+"lang": "es",
+"source": "Take 1 tablet three times a day with food.",
+"target": "Tomar 1 tableta tres veces al día con el alimento."
+},
+{
+"id": "w3",
+"lang": "es",
+"source": "Take 2 tablets once a week.",
+"target": "Tome 2 comprimidos una vez por semana."
+},
+{
+"id": "w4",
+"lang": "es",
+"source": "Take 1 tablet every other day.",
+"target": "Tome 1 tableta cada otro día."
+},
+{
+"id": "w5",
+"lang": "es",
+"source": "Take half a tablet at bedtime.",
+"target": "Tome la mitad de la tableta en la cama."
+},
+{
+"id": "w6",
+"lang": "es",
+"source": "Take 1 and a half tablets in the morning.",
+"target": "Tomar 1 y medio comprimido por la mañana."
+},
+{
+"id": "w7",
+"lang": "es",
+"source": "Take 2 tablets in the morning and 1 tablet at bedtime.",
+"target": "Tome 2 comprimidos por la mañana y 1 comprimido por la noche."
+},
+{
+"id": "w8",
+"lang": "es",
+"source": "Take 1 capsule every 8 hours for 10 days.",
+"target": "Tome 1 cápsula cada 8 horas durante 10 días."
+},
+{
+"id": "w9",
+"lang": "es",
+"source": "Take 1 capsule every 12 hours until finished.",
+"target": "Tome 1 cápsula cada 12 horas hasta que termine."
+},
+{
+"id": "w10",
+"lang": "es",
+"source": "Take 1 tablet every 6 hours as needed.",
+"target": "Tome 1 tableta cada 6 horas como sea necesario."
+},
+{
+"id": "w11",
+"lang": "es",
+"source": "Take 1 to 2 tablets every 4 to 6 hours as needed. Do not take more than 8 doses in 24 hours.",
+"target": "Tome 1 a 2 comprimidos cada 4 a 6 horas según sea necesario. no tome más de 8 dosis en 24 horas."
+},
+{
+"id": "w12",
+"lang": "es",
+"source": "Take 1 tablet on an empty stomach.",
+"target": "Tomar 1 tableta en el estómago vacío."
+},
+{
+"id": "w13",
+"lang": "es",
+"source": "Take 1 tablet before meals twice a day.",
+"target": "Tome 1 tableta antes de las comidas dos veces al día."
+},
+{
+"id": "w14",
+"lang": "es",
+"source": "Take 1 tablet after meals three times a day.",
+"target": "Tomar 1 tableta después de las comidas tres veces al día."
+},
+{
+"id": "w15",
+"lang": "es",
+"source": "Take 1 tablet daily. Do not drink alcohol while taking this medicine.",
+"target": "Tomar 1 tableta al día. no beba alcohol mientras toma este medicamento."
+},
+{
+"id": "w16",
+"lang": "es",
+"source": "Take 1 tablet at bedtime. Do not drive after taking this medicine.",
+"target": "Toma 1 comprimido en la cama. no conduzca después de tomar este medicamento."
+},
+{
+"id": "w17",
+"lang": "es",
+"source": "Take 1 tablet once a day. Do not crush or chew.",
+"target": "Tome 1 comprimido una vez al día. no rompa o enjuague."
+},
+{
+"id": "w18",
+"lang": "es",
+"source": "Take 1 tablet once a day. Do not stop taking this medicine without asking your doctor.",
+"target": "Toma 1 comprimido una vez al día. no deje de tomar este medicamento sin pedirle a su médico."
+},
+{
+"id": "w19",
+"lang": "es",
+"source": "Swallow 1 capsule whole once daily.",
+"target": "1 cápsula completa una vez al día."
+},
+{
+"id": "w20",
+"lang": "es",
+"source": "Put 1 drop in the left eye twice a day.",
+"target": "Póngase una gota en el ojo izquierdo dos veces al día."
+},
+{
+"id": "w21",
+"lang": "es",
+"source": "Put 2 drops in the right ear 3 times a day for 7 days.",
+"target": "Pon 2 gotas en el oído derecho 3 veces al día durante 7 días."
+},
+{
+"id": "w22",
+"lang": "es",
+"source": "Put 1 drop in both eyes at bedtime.",
+"target": "Póngase una gota en ambos ojos en la cama."
+},
+{
+"id": "w23",
+"lang": "es",
+"source": "Put 1 drop in the right eye every 4 hours.",
+"target": "Póngase una gota en el ojo derecho cada 4 horas."
+},
+{
+"id": "w24",
+"lang": "es",
+"source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+"target": "Inhale 2 puffs cada 4 a 6 horas como sea necesario."
+},
+{
+"id": "w25",
+"lang": "es",
+"source": "Inhale 1 puff twice a day.",
+"target": "Inhale 1 puff dos veces al día."
+},
+{
+"id": "w26",
+"lang": "es",
+"source": "Use 2 puffs in each nostril once daily.",
+"target": "Utilice 2 puffs en cada nostril una vez al día."
+},
+{
+"id": "w27",
+"lang": "es",
+"source": "Take 5 mL by mouth every 6 hours.",
+"target": "Tomar 5 ml por boca cada 6 horas."
+},
+{
+"id": "w28",
+"lang": "es",
+"source": "Take 10 mL twice a day for 5 days.",
+"target": "Tome 10 ml dos veces al día durante 5 días."
+},
+{
+"id": "w29",
+"lang": "es",
+"source": "Take 1 teaspoon every 8 hours.",
+"target": "Tome 1 taza cada 8 horas."
+},
+{
+"id": "w30",
+"lang": "es",
+"source": "Take 1 tablespoon at bedtime.",
+"target": "Toma 1 cucharadita en la cama."
+},
+{
+"id": "w31",
+"lang": "es",
+"source": "Give half a teaspoon twice a day with food.",
+"target": "Dale media taza dos veces al día con comida."
+},
+{
+"id": "w32",
+"lang": "es",
+"source": "Apply 1 patch to the skin once a week.",
+"target": "Aplique 1 patch a la piel una vez por semana."
+},
+{
+"id": "w33",
+"lang": "es",
+"source": "Apply 1 patch to the skin in the morning.",
+"target": "Aplique 1 patch a la piel por la mañana."
+},
+{
+"id": "w34",
+"lang": "es",
+"source": "Place 1 tablet under the tongue as needed.",
+"target": "Coloque 1 tableta debajo de la lengua como sea necesario."
+},
+{
+"id": "w35",
+"lang": "es",
+"source": "Take 4 tablets once weekly.",
+"target": "Tome 4 comprimidos una vez por semana."
+},
+{
+"id": "w36",
+"lang": "es",
+"source": "Take 3 tablets once a day for 5 days.",
+"target": "Tomar 3 comprimidos una vez al día durante 5 días."
+},
+{
+"id": "w37",
+"lang": "es",
+"source": "Take 1 tablet 4 times a day.",
+"target": "Tome 1 tableta 4 veces al día."
+},
+{
+"id": "w38",
+"lang": "es",
+"source": "Take 2 capsules 3 times a day for 14 days.",
+"target": "Tome 2 cápsulas 3 veces al día durante 14 días."
+},
+{
+"id": "w39",
+"lang": "es",
+"source": "Take 1 tablet in the evening.",
+"target": "Tomar 1 tableta por la noche."
+},
+{
+"id": "w40",
+"lang": "es",
+"source": "Take 1 tablet at noon.",
+"target": "Tomar 1 tableta al mediodía."
+},
+{
+"id": "w41",
+"lang": "es",
+"source": "Take 1 tablet in the morning and half a tablet in the evening.",
+"target": "Tome 1 tableta por la mañana y media tableta por la noche."
+},
+{
+"id": "w42",
+"lang": "es",
+"source": "Take 2 tablets at bedtime as needed.",
+"target": "Tome 2 comprimidos a la hora de dormir como sea necesario."
+},
+{
+"id": "w43",
+"lang": "es",
+"source": "Take 1 tablet every 12 hours with food for 7 days.",
+"target": "Tome 1 tableta cada 12 horas con alimentos durante 7 días."
+},
+{
+"id": "w44",
+"lang": "es",
+"source": "Take 1 tablet once a day for 30 days.",
+"target": "Tomar 1 tableta una vez al día durante 30 días."
+},
+{
+"id": "w45",
+"lang": "es",
+"source": "Take 1 tablet once a day before breakfast.",
+"target": "Tome 1 tableta una vez al día antes del desayuno."
+},
+{
+"id": "w46",
+"lang": "es",
+"source": "Take 2 tablets twice a day until all the medicine is gone.",
+"target": "Tome 2 comprimidos dos veces al día hasta que todo el medicamento desaparezca."
+},
+{
+"id": "w47",
+"lang": "es",
+"source": "Take 1 capsule once a day in the morning.",
+"target": "Tome 1 cápsula una vez al día por la mañana."
+},
+{
+"id": "w48",
+"lang": "es",
+"source": "Take 1 tablet every 4 hours. No more than 6 doses per day.",
+"target": "Tome 1 tableta cada 4 horas. no más de 6 dosis al día."
+},
+{
+"id": "w49",
+"lang": "es",
+"source": "Take 1 tablet twice daily for 21 days.",
+"target": "Tomar 1 tableta dos veces al día durante 21 días."
+},
+{
+"id": "w50",
+"lang": "es",
+"source": "Take 1 capsule 3 times a day. Avoid alcohol.",
+"target": "Toma 1 cápsula 3 veces al día. evita el alcohol."
+},
+{
+"id": "w51",
+"lang": "es",
+"source": "Take 1 tablet every other day in the morning.",
+"target": "Tome 1 tableta cada otro día por la mañana."
+},
+{
+"id": "w52",
+"lang": "es",
+"source": "Put 3 drops in the left ear at bedtime.",
+"target": "Pon 3 gotas en el oído izquierdo en la cama."
+},
+{
+"id": "w53",
+"lang": "es",
+"source": "Take 2 teaspoons 4 times a day.",
+"target": "Tome 2 tazas 4 veces al día."
+},
+{
+"id": "w54",
+"lang": "es",
+"source": "Take 15 mL once a day.",
+"target": "Tomar 15 ml una vez al día."
+},
+{
+"id": "w55",
+"lang": "es",
+"source": "Take 1 tablet once a day with a meal.",
+"target": "Tome 1 tableta una vez al día con una comida."
+},
+{
+"id": "w56",
+"lang": "es",
+"source": "Take 1 tablet by mouth once a day.",
+"target": "Tome 1 tableta por boca una vez al día."
+},
+{
+"id": "w57",
+"lang": "es",
+"source": "Take 1 tablet once a week on an empty stomach.",
+"target": "Tomar 1 tableta una vez por semana en el estómago vacío."
+},
+{
+"id": "w58",
+"lang": "es",
+"source": "Take 1 capsule twice a day. You may stop taking this medicine when you feel better.",
+"target": "Toma 1 cápsula dos veces al día. puede dejar de tomar este medicamento cuando se siente mejor."
+},
+{
+"id": "w59",
+"lang": "es",
+"source": "Take 6 tablets once a week with food.",
+"target": "Tomar 6 comprimidos una vez por semana con la comida."
+},
+{
+"id": "w60",
+"lang": "zh",
+"source": "Take 1 tablet once a day.",
+"target": "每天服用1片一次。"
+},
+{
+"id": "w61",
+"lang": "zh",
+"source": "Take 1 tablet twice a day.",
+"target": "每天服用1片2次。"
+},
+{
+"id": "w62",
+"lang": "zh",
+"source": "Take 1 tablet three times a day with food.",
+"target": "每天服用1片3次与食物。"
+},
+{
+"id": "w63",
+"lang": "zh",
+"source": "Take 2 tablets once a week.",
+"target": "每周服用2片一次。"
+},
+{
+"id": "w64",
+"lang": "zh",
+"source": "Take 1 tablet every other day.",
+"target": "每天服用一片药片。"
+},
+{
+"id": "w65",
+"lang": "zh",
+"source": "Take half a tablet at bedtime.",
+"target": "睡觉时服用一片半片。"
+},
+{
+"id": "w66",
+"lang": "zh",
+"source": "Take 1 and a half tablets in the morning.",
+"target": "早上服用一半的药片。"
+},
+{
+"id": "w67",
+"lang": "zh",
+"source": "Take 2 tablets in the morning and 1 tablet at bedtime.",
+"target": "早上服用2片,睡觉时服用1片。"
+},
+{
+"id": "w68",
+"lang": "zh",
+"source": "Take 1 capsule every 8 hours for 10 days.",
+"target": "每8小时服用1胶囊10天。"
+},
+{
+"id": "w69",
+"lang": "zh",
+"source": "Take 1 capsule every 12 hours until finished.",
+"target": "每12小时服用1胶囊,直到完成。"
+},
+{
+"id": "w70",
+"lang": "zh",
+"source": "Take 1 tablet every 6 hours as needed.",
+"target": "按需要每6小时服用1片。"
+},
+{
+"id": "w71",
+"lang": "zh",
+"source": "Take 1 to 2 tablets every 4 to 6 hours as needed. Do not take more than 8 doses in 24 hours.",
+"target": "服用1至2片每4至6小时,如需,不要在24小时内服用超过8剂量。"
+},
+{
+"id": "w72",
+"lang": "zh",
+"source": "Take 1 tablet on an empty stomach.",
+"target": "用空腹服用1片。"
+},
+{
+"id": "w73",
+"lang": "zh",
+"source": "Take 1 tablet before meals twice a day.",
+"target": "每天吃饭前服用1片2次。"
+},
+{
+"id": "w74",
+"lang": "zh",
+"source": "Take 1 tablet after meals three times a day.",
+"target": "吃饭后每天服用1片3次。"
+},
+{
+"id": "w75",
+"lang": "zh",
+"source": "Take 1 tablet daily. Do not drink alcohol while taking this medicine.",
+"target": "每天服用1片,不要在服用此药物时喝酒。"
+},
+{
+"id": "w76",
+"lang": "zh",
+"source": "Take 1 tablet at bedtime. Do not drive after taking this medicine.",
+"target": "睡觉时服用1片,在服用此药后不要开车。"
+},
+{
+"id": "w77",
+"lang": "zh",
+"source": "Take 1 tablet once a day. Do not crush or chew.",
+"target": "每天服用1片,不要切割或切割。"
+},
+{
+"id": "w78",
+"lang": "zh",
+"source": "Take 1 tablet once a day. Do not stop taking this medicine without asking your doctor.",
+"target": "每天服用1片,不要停止服用这种药物,而无需询问你的医生。"
+},
+{
+"id": "w79",
+"lang": "zh",
+"source": "Swallow 1 capsule whole once daily.",
+"target": "每天洗一次全胶囊。"
+},
+{
+"id": "w80",
+"lang": "zh",
+"source": "Put 1 drop in the left eye twice a day.",
+"target": "每天两次放入左眼1滴。"
+},
+{
+"id": "w81",
+"lang": "zh",
+"source": "Put 2 drops in the right ear 3 times a day for 7 days.",
+"target": "在右耳中放2滴,每天3次7天。"
+},
+{
+"id": "w82",
+"lang": "zh",
+"source": "Put 1 drop in both eyes at bedtime.",
+"target": "睡觉时将1滴放入两只眼睛。"
+},
+{
+"id": "w83",
+"lang": "zh",
+"source": "Put 1 drop in the right eye every 4 hours.",
+"target": "每4小时放入右眼1滴。"
+},
+{
+"id": "w84",
+"lang": "zh",
+"source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+"target": "按需要,每4到6小时注入2个泡沫。"
+},
+{
+"id": "w85",
+"lang": "zh",
+"source": "Inhale 1 puff twice a day.",
+"target": "注入1个泡沫,每天两次。"
+},
+{
+"id": "w86",
+"lang": "zh",
+"source": "Use 2 puffs in each nostril once daily.",
+"target": "每天使用2个泡沫在每个鼻子里一次。"
+},
+{
+"id": "w87",
+"lang": "zh",
+"source": "Take 5 mL by mouth every 6 hours.",
+"target": "每6小时服用口服5毫升。"
+},
+{
+"id": "w88",
+"lang": "zh",
+"source": "Take 10 mL twice a day for 5 days.",
+"target": "每天服用10毫升两次5天。"
+},
+{
+"id": "w89",
+"lang": "zh",
+"source": "Take 1 teaspoon every 8 hours.",
+"target": "每8小时喝1杯茶。"
+},
+{
+"id": "w90",
+"lang": "zh",
+"source": "Take 1 tablespoon at bedtime.",
+"target": "在睡眠时服用1杯。"
+},
+{
+"id": "w91",
+"lang": "zh",
+"source": "Give half a teaspoon twice a day with food.",
+"target": "每天用一杯半茶两次。"
+},
+{
+"id": "w92",
+"lang": "zh",
+"source": "Apply 1 patch to the skin once a week.",
+"target": "每周应用1次皮肤。"
+},
+{
+"id": "w93",
+"lang": "zh",
+"source": "Apply 1 patch to the skin in the morning.",
+"target": "早上在皮肤上应用1个粘贴。"
+},
+{
+"id": "w94",
+"lang": "zh",
+"source": "Place 1 tablet under the tongue as needed.",
+"target": "按需要按舌头放下1片。"
+},
+{
+"id": "w95",
+"lang": "zh",
+"source": "Take 4 tablets once weekly.",
+"target": "每周服用4片一次。"
+},
+{
+"id": "w96",
+"lang": "zh",
+"source": "Take 3 tablets once a day for 5 days.",
+"target": "每天服用3片一次5天。"
+},
+{
+"id": "w97",
+"lang": "zh",
+"source": "Take 1 tablet 4 times a day.",
+"target": "每天服用1片4次。"
+},
+{
+"id": "w98",
+"lang": "zh",
+"source": "Take 2 capsules 3 times a day for 14 days.",
+"target": "每天服用2胶囊3次14天。"
+},
+{
+"id": "w99",
+"lang": "zh",
+"source": "Take 1 tablet in the evening.",
+"target": "晚上服用1片。"
+},
+{
+"id": "w100",
+"lang": "zh",
+"source": "Take 1 tablet at noon.",
+"target": "下午服用一片药片。"
+},
+{
+"id": "w101",
+"lang": "zh",
+"source": "Take 1 tablet in the morning and half a tablet in the evening.",
+"target": "早上服用1片,晚上服用半片。"
+},
+{
+"id": "w102",
+"lang": "zh",
+"source": "Take 2 tablets at bedtime as needed.",
+"target": "在睡眠时间服用2片,如有必要。"
+},
+{
+"id": "w103",
+"lang": "zh",
+"source": "Take 1 tablet every 12 hours with food for 7 days.",
+"target": "每12小时服用1片食物7天。"
+},
+{
+"id": "w104",
+"lang": "zh",
+"source": "Take 1 tablet once a day for 30 days.",
+"target": "每天服用1片30天。"
+},
+{
+"id": "w105",
+"lang": "zh",
+"source": "Take 1 tablet once a day before breakfast.",
+"target": "每天在早餐前服用1片。"
+},
+{
+"id": "w106",
+"lang": "zh",
+"source": "Take 2 tablets twice a day until all the medicine is gone.",
+"target": "每天服用2片,直到所有的药物都消失。"
+},
+{
+"id": "w107",
+"lang": "zh",
+"source": "Take 1 capsule once a day in the morning.",
+"target": "每天早上服用1个胶囊。"
+},
+{
+"id": "w108",
+"lang": "zh",
+"source": "Take 1 tablet every 4 hours. No more than 6 doses per day.",
+"target": "每4小时服用1片,每天不超过6剂量。"
+},
+{
+"id": "w109",
+"lang": "zh",
+"source": "Take 1 tablet twice daily for 21 days.",
+"target": "每天服用1片2次21天。"
+},
+{
+"id": "w110",
+"lang": "zh",
+"source": "Take 1 capsule 3 times a day. Avoid alcohol.",
+"target": "每天服用1胶囊3次,避免酒精。"
+},
+{
+"id": "w111",
+"lang": "zh",
+"source": "Take 1 tablet every other day in the morning.",
+"target": "每天早上服用1片。"
+},
+{
+"id": "w112",
+"lang": "zh",
+"source": "Put 3 drops in the left ear at bedtime.",
+"target": "睡觉时将三滴放在左耳中。"
+},
+{
+"id": "w113",
+"lang": "zh",
+"source": "Take 2 teaspoons 4 times a day.",
+"target": "每天服用2杯4次。"
+},
+{
+"id": "w114",
+"lang": "zh",
+"source": "Take 15 mL once a day.",
+"target": "每天服用15毫升。"
+},
+{
+"id": "w115",
+"lang": "zh",
+"source": "Take 1 tablet once a day with a meal.",
+"target": "每天服用1片1餐。"
+},
+{
+"id": "w116",
+"lang": "zh",
+"source": "Take 1 tablet by mouth once a day.",
+"target": "每天服用口服1片。"
+},
+{
+"id": "w117",
+"lang": "zh",
+"source": "Take 1 tablet once a week on an empty stomach.",
+"target": "每周一次在空腹服用1片。"
+},
+{
+"id": "w118",
+"lang": "zh",
+"source": "Take 1 capsule twice a day. You may stop taking this medicine when you feel better.",
+"target": "每天服用1胶囊2次,当你感觉更好时,你可能会停止服用这种药物。"
+},
+{
+"id": "w119",
+"lang": "zh",
+"source": "Take 6 tablets once a week with food.",
+"target": "每周服用6片一次与食物。"
+},
+{
+"id": "w120",
+"lang": "ko",
+"source": "Take 1 tablet once a day.",
+"target": "하루에 한 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w121",
+"lang": "ko",
+"source": "Take 1 tablet twice a day.",
+"target": "하루에 두 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w122",
+"lang": "ko",
+"source": "Take 1 tablet three times a day with food.",
+"target": "식사와 함께 하루에 3 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w123",
+"lang": "ko",
+"source": "Take 2 tablets once a week.",
+"target": "일주일에 한 번 2 태블릿을 복용하십시오."
+},
+{
+"id": "w124",
+"lang": "ko",
+"source": "Take 1 tablet every other day.",
+"target": "다른 날마다 1 태블릿을 복용하십시오."
+},
+{
+"id": "w125",
+"lang": "ko",
+"source": "Take half a tablet at bedtime.",
+"target": "침대 시간에 약 반을 복용하십시오."
+},
+{
+"id": "w126",
+"lang": "ko",
+"source": "Take 1 and a half tablets in the morning.",
+"target": "아침에 약 1 반을 복용하십시오."
+},
+{
+"id": "w127",
+"lang": "ko",
+"source": "Take 2 tablets in the morning and 1 tablet at bedtime.",
+"target": "아침에 2 개의 태블릿과 잠자리에 1 개의 태블릿을 복용하십시오."
+},
+{
+"id": "w128",
+"lang": "ko",
+"source": "Take 1 capsule every 8 hours for 10 days.",
+"target": "10 일 동안 8 시간마다 1 캡슐을 복용하십시오."
+},
+{
+"id": "w129",
+"lang": "ko",
+"source": "Take 1 capsule every 12 hours until finished.",
+"target": "완료 될 때까지 12 시간마다 1 캡슐을 복용하십시오."
+},
+{
+"id": "w130",
+"lang": "ko",
+"source": "Take 1 tablet every 6 hours as needed.",
+"target": "필요한 경우 6 시간마다 1 태블릿을 복용하십시오."
+},
+{
+"id": "w131",
+"lang": "ko",
+"source": "Take 1 to 2 tablets every 4 to 6 hours as needed. Do not take more than 8 doses in 24 hours.",
+"target": "필요한 경우 4 ~ 6 시간마다 1 ~ 2 태블릿을 복용하십시오.24 시간 내에 8 개 이상 복용하지 마십시오."
+},
+{
+"id": "w132",
+"lang": "ko",
+"source": "Take 1 tablet on an empty stomach.",
+"target": "빈 뱃속에 1 태블릿을 섭취하십시오."
+},
+{
+"id": "w133",
+"lang": "ko",
+"source": "Take 1 tablet before meals twice a day.",
+"target": "식사 전에 하루에 두 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w134",
+"lang": "ko",
+"source": "Take 1 tablet after meals three times a day.",
+"target": "식사 후 1 태블릿을 하루에 3 번 복용하십시오."
+},
+{
+"id": "w135",
+"lang": "ko",
+"source": "Take 1 tablet daily. Do not drink alcohol while taking this medicine.",
+"target": "하루에 1 태블릿을 복용하십시오.이 약을 복용하는 동안 알콜을 마시지 마십시오."
+},
+{
+"id": "w136",
+"lang": "ko",
+"source": "Take 1 tablet at bedtime. Do not drive after taking this medicine.",
+"target": "침대 시간에 1 태블릿을 복용하십시오.이 약을 복용 한 후 운전하지 마십시오."
+},
+{
+"id": "w137",
+"lang": "ko",
+"source": "Take 1 tablet once a day. Do not crush or chew.",
+"target": "하루에 한 번 1 태블릿을 복용하십시오.그것을 찢거나 흔들지 마십시오."
+},
+{
+"id": "w138",
+"lang": "ko",
+"source": "Take 1 tablet once a day. Do not stop taking this medicine without asking your doctor.",
+"target": "하루에 한 번 약을 복용하십시오.이 약을 의사에게 물어보지 않고 복용을 중단하지 마십시오."
+},
+{
+"id": "w139",
+"lang": "ko",
+"source": "Swallow 1 capsule whole once daily.",
+"target": "하루에 한 번 전체 1 캡슐을 뿌리십시오."
+},
+{
+"id": "w140",
+"lang": "ko",
+"source": "Put 1 drop in the left eye twice a day.",
+"target": "하루에 두 번 왼쪽 눈에 1 방울을 넣으십시오."
+},
+{
+"id": "w141",
+"lang": "ko",
+"source": "Put 2 drops in the right ear 3 times a day for 7 days.",
+"target": "7 일 동안 하루에 3 번 오른쪽 귀에 2 방울을 넣으십시오."
+},
+{
+"id": "w142",
+"lang": "ko",
+"source": "Put 1 drop in both eyes at bedtime.",
+"target": "침대 시간에 두 눈에 1 방울을 넣으십시오."
+},
+{
+"id": "w143",
+"lang": "ko",
+"source": "Put 1 drop in the right eye every 4 hours.",
+"target": "4 시간마다 오른쪽 눈에 1 방울을 넣으십시오."
+},
+{
+"id": "w144",
+"lang": "ko",
+"source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+"target": "필요한 경우 4 ~ 6 시간마다 2 개의 냄비를 주입하십시오."
+},
+{
+"id": "w145",
+"lang": "ko",
+"source": "Inhale 1 puff twice a day.",
+"target": "하루에 두 번 1 개의 냄비를 뿌리십시오."
+},
+{
+"id": "w146",
+"lang": "ko",
+"source": "Use 2 puffs in each nostril once daily.",
+"target": "매일 한 번에 두 개의 노스트릴을 사용하십시오."
+},
+{
+"id": "w147",
+"lang": "ko",
+"source": "Take 5 mL by mouth every 6 hours.",
+"target": "6 시간마다 입으로 5 ml를 섭취하십시오."
+},
+{
+"id": "w148",
+"lang": "ko",
+"source": "Take 10 mL twice a day for 5 days.",
+"target": "5 일 동안 하루에 두 번 10 ml를 복용하십시오."
+},
+{
+"id": "w149",
+"lang": "ko",
+"source": "Take 1 teaspoon every 8 hours.",
+"target": "8 시간마다 1 잔을 섭취하십시오."
+},
+{
+"id": "w150",
+"lang": "ko",
+"source": "Take 1 tablespoon at bedtime.",
+"target": "침대 시간에 1 스푼을 섭취하십시오."
+},
+{
+"id": "w151",
+"lang": "ko",
+"source": "Give half a teaspoon twice a day with food.",
+"target": "식사와 함께 하루에 두 번 반 잔을 주십시오."
+},
+{
+"id": "w152",
+"lang": "ko",
+"source": "Apply 1 patch to the skin once a week.",
+"target": "일주일에 한 번 피부에 1 패치를 적용하십시오."
+},
+{
+"id": "w153",
+"lang": "ko",
+"source": "Apply 1 patch to the skin in the morning.",
+"target": "아침에 피부에 1 개의 패치를 적용하십시오."
+},
+{
+"id": "w154",
+"lang": "ko",
+"source": "Place 1 tablet under the tongue as needed.",
+"target": "필요한 경우 1 개의 태블릿을 혀 아래에 넣으십시오."
+},
+{
+"id": "w155",
+"lang": "ko",
+"source": "Take 4 tablets once weekly.",
+"target": "일주일에 한 번 4 태블릿을 복용하십시오."
+},
+{
+"id": "w156",
+"lang": "ko",
+"source": "Take 3 tablets once a day for 5 days.",
+"target": "5 일 동안 하루에 한 번 3 태블릿을 복용하십시오."
+},
+{
+"id": "w157",
+"lang": "ko",
+"source": "Take 1 tablet 4 times a day.",
+"target": "1 태블릿을 하루에 4 번 복용하십시오."
+},
+{
+"id": "w158",
+"lang": "ko",
+"source": "Take 2 capsules 3 times a day for 14 days.",
+"target": "14 일 동안 하루에 3 번 2 캡슐을 복용하십시오."
+},
+{
+"id": "w159",
+"lang": "ko",
+"source": "Take 1 tablet in the evening.",
+"target": "저녁에 1 태블릿을 섭취하십시오."
+},
+{
+"id": "w160",
+"lang": "ko",
+"source": "Take 1 tablet at noon.",
+"target": "점심 시간에 1 태블릿을 섭취하십시오."
+},
+{
+"id": "w161",
+"lang": "ko",
+"source": "Take 1 tablet in the morning and half a tablet in the evening.",
+"target": "아침에 1 태블릿을 복용하고 저녁에 반 태블릿을 복용하십시오."
+},
+{
+"id": "w162",
+"lang": "ko",
+"source": "Take 2 tablets at bedtime as needed.",
+"target": "필요한 경우 침대 시간에 2 태블릿을 복용하십시오."
+},
+{
+"id": "w163",
+"lang": "ko",
+"source": "Take 1 tablet every 12 hours with food for 7 days.",
+"target": "7 일 동안 음식과 함께 12 시간마다 1 태블릿을 복용하십시오."
+},
+{
+"id": "w164",
+"lang": "ko",
+"source": "Take 1 tablet once a day for 30 days.",
+"target": "30 일 동안 하루에 한 번 1 태블릿을 복용합니다."
+},
+{
+"id": "w165",
+"lang": "ko",
+"source": "Take 1 tablet once a day before breakfast.",
+"target": "아침 식사 전에 하루에 한 번 1 태블릿을 복용합니다."
+},
+{
+"id": "w166",
+"lang": "ko",
+"source": "Take 2 tablets twice a day until all the medicine is gone.",
+"target": "모든 약이 사라질 때까지 하루에 두 번 약을 복용하십시오."
+},
+{
+"id": "w167",
+"lang": "ko",
+"source": "Take 1 capsule once a day in the morning.",
+"target": "아침에 하루에 한 번 1 캡슐을 복용하십시오."
+},
+{
+"id": "w168",
+"lang": "ko",
+"source": "Take 1 tablet every 4 hours. No more than 6 doses per day.",
+"target": "4 시간마다 1 태블릿을 복용하십시오.하루에 6 복용량을 초과하지 마십시오."
+},
+{
+"id": "w169",
+"lang": "ko",
+"source": "Take 1 tablet twice daily for 21 days.",
+"target": "21 일 동안 하루에 두 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w170",
+"lang": "ko",
+"source": "Take 1 capsule 3 times a day. Avoid alcohol.",
+"target": "1 캡슐을 하루에 3 번 복용하십시오.알코올을 피하십시오."
+},
+{
+"id": "w171",
+"lang": "ko",
+"source": "Take 1 tablet every other day in the morning.",
+"target": "매일 아침에 1 태블릿을 복용하십시오."
+},
+{
+"id": "w172",
+"lang": "ko",
+"source": "Put 3 drops in the left ear at bedtime.",
+"target": "침대 시간에 왼쪽 귀에 3 방울을 넣으십시오."
+},
+{
+"id": "w173",
+"lang": "ko",
+"source": "Take 2 teaspoons 4 times a day.",
+"target": "하루에 4 번 2 잔을 섭취하십시오."
+},
+{
+"id": "w174",
+"lang": "ko",
+"source": "Take 15 mL once a day.",
+"target": "하루에 한 번 15ml을 복용하십시오."
+},
+{
+"id": "w175",
+"lang": "ko",
+"source": "Take 1 tablet once a day with a meal.",
+"target": "식사와 함께 하루에 한 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w176",
+"lang": "ko",
+"source": "Take 1 tablet by mouth once a day.",
+"target": "하루에 한 번 입으로 1 태블릿을 복용하십시오."
+},
+{
+"id": "w177",
+"lang": "ko",
+"source": "Take 1 tablet once a week on an empty stomach.",
+"target": "빈 뱃속에서 일주일에 한 번 1 태블릿을 복용하십시오."
+},
+{
+"id": "w178",
+"lang": "ko",
+"source": "Take 1 capsule twice a day. You may stop taking this medicine when you feel better.",
+"target": "하루에 두 번 1 캡슐을 복용하십시오.이 약을 복용하는 것을 멈출 수 있습니다."
+},
+{
+"id": "w179",
+"lang": "ko",
+"source": "Take 6 tablets once a week with food.",
+"target": "음식과 함께 일주일에 한 번 6 태블릿을 복용하십시오."
+},
+{
+"id": "w180",
+"lang": "ru",
+"source": "Take 1 tablet once a day.",
+"target": "Принимайте 1 таблетку один раз в день."
+},
+{
+"id": "w181",
+"lang": "ru",
+"source": "Take 1 tablet twice a day.",
+"target": "Принимайте 1 таблетку дважды в день."
+},
+{
+"id": "w182",
+"lang": "ru",
+"source": "Take 1 tablet three times a day with food.",
+"target": "Принимайте 1 таблетку 3 раза в день с едой."
+},
+{
+"id": "w183",
+"lang": "ru",
+"source": "Take 2 tablets once a week.",
+"target": "Принимайте 2 таблетки один раз в неделю."
+},
+{
+"id": "w184",
+"lang": "ru",
+"source": "Take 1 tablet every other day.",
+"target": "Принимайте 1 таблетку каждый другой день."
+},
+{
+"id": "w185",
+"lang": "ru",
+"source": "Take half a tablet at bedtime.",
+"target": "Принимайте половину таблетки во время сна."
+},
+{
+"id": "w186",
+"lang": "ru",
+"source": "Take 1 and a half tablets in the morning.",
+"target": "Принимайте 1 и пол таблеток утром."
+},
+{
+"id": "w187",
+"lang": "ru",
+"source": "Take 2 tablets in the morning and 1 tablet at bedtime.",
+"target": "Принимайте 2 таблетки утром и 1 таблетку во время сна."
+},
+{
+"id": "w188",
+"lang": "ru",
+"source": "Take 1 capsule every 8 hours for 10 days.",
+"target": "Принимайте 1 капсулу каждые 8 часов в течение 10 дней."
+},
+{
+"id": "w189",
+"lang": "ru",
+"source": "Take 1 capsule every 12 hours until finished.",
+"target": "Принимайте 1 капсулу каждые 12 часов до завершения."
+},
+{
+"id": "w190",
+"lang": "ru",
+"source": "Take 1 tablet every 6 hours as needed.",
+"target": "Принимайте 1 таблетку каждые 6 часов, как это необходимо."
+},
+{
+"id": "w191",
+"lang": "ru",
+"source": "Take 1 to 2 tablets every 4 to 6 hours as needed. Do not take more than 8 doses in 24 hours.",
+"target": "Принимайте 1–2 таблетки каждые 4–6 часов, как это необходимо.Не принимайте более 8 доз в течение 24 часов."
+},
+{
+"id": "w192",
+"lang": "ru",
+"source": "Take 1 tablet on an empty stomach.",
+"target": "Принимайте 1 таблетку на пустой желудок."
+},
+{
+"id": "w193",
+"lang": "ru",
+"source": "Take 1 tablet before meals twice a day.",
+"target": "Принимайте 1 таблетку перед едой дважды в день."
+},
+{
+"id": "w194",
+"lang": "ru",
+"source": "Take 1 tablet after meals three times a day.",
+"target": "Принимайте 1 таблетку после еды 3 раза в день."
+},
+{
+"id": "w195",
+"lang": "ru",
+"source": "Take 1 tablet daily. Do not drink alcohol while taking this medicine.",
+"target": "Принимайте 1 таблетку в день. не пьйте алкоголь во время приема этого препарата."
+},
+{
+"id": "w196",
+"lang": "ru",
+"source": "Take 1 tablet at bedtime. Do not drive after taking this medicine.",
+"target": "Принимайте 1 таблетку во время сна. Не ездите после приема этого препарата."
+},
+{
+"id": "w197",
+"lang": "ru",
+"source": "Take 1 tablet once a day. Do not crush or chew.",
+"target": "Принимайте 1 таблетку один раз в сутки. не расщепляйте или не расщепляйте."
+},
+{
+"id": "w198",
+"lang": "ru",
+"source": "Take 1 tablet once a day. Do not stop taking this medicine without asking your doctor.",
+"target": "Принимайте 1 таблетку один раз в день. не прекращайте принимать этот препарат без просьбы врача."
+},
+{
+"id": "w199",
+"lang": "ru",
+"source": "Swallow 1 capsule whole once daily.",
+"target": "Замыть 1 капсулу в полном раз в день."
+},
+{
+"id": "w200",
+"lang": "ru",
+"source": "Put 1 drop in the left eye twice a day.",
+"target": "Положите 1 капли в левое око дважды в день."
+},
+{
+"id": "w201",
+"lang": "ru",
+"source": "Put 2 drops in the right ear 3 times a day for 7 days.",
+"target": "Нанесите 2 капли в правое ухо 3 раза в день в течение 7 дней."
+},
+{
+"id": "w202",
+"lang": "ru",
+"source": "Put 1 drop in both eyes at bedtime.",
+"target": "Положите 1 капли в обе глазы во время сна."
+},
+{
+"id": "w203",
+"lang": "ru",
+"source": "Put 1 drop in the right eye every 4 hours.",
+"target": "Нанесите 1 капли в правое око каждые 4 часа."
+},
+{
+"id": "w204",
+"lang": "ru",
+"source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+"target": "Вдыхать 2 пузыря каждые 4-6 часов, как это необходимо."
+},
+{
+"id": "w205",
+"lang": "ru",
+"source": "Inhale 1 puff twice a day.",
+"target": "Ингаляция 1 пупка дважды в день."
+},
+{
+"id": "w206",
+"lang": "ru",
+"source": "Use 2 puffs in each nostril once daily.",
+"target": "Используйте 2 бутылки в каждом нострилле один раз в день."
+},
+{
+"id": "w207",
+"lang": "ru",
+"source": "Take 5 mL by mouth every 6 hours.",
+"target": "Принимайте 5 мл через рот каждые 6 часов."
+},
+{
+"id": "w208",
+"lang": "ru",
+"source": "Take 10 mL twice a day for 5 days.",
+"target": "Принимайте 10 мл дважды в день в течение 5 дней."
+},
+{
+"id": "w209",
+"lang": "ru",
+"source": "Take 1 teaspoon every 8 hours.",
+"target": "Принимайте 1 чайную ложку каждые 8 часов."
+},
+{
+"id": "w210",
+"lang": "ru",
+"source": "Take 1 tablespoon at bedtime.",
+"target": "Принимайте 1 столовую ложку во время сна."
+},
+{
+"id": "w211",
+"lang": "ru",
+"source": "Give half a teaspoon twice a day with food.",
+"target": "Дайте половину чайной ложки дважды в день с едой."
+},
+{
+"id": "w212",
+"lang": "ru",
+"source": "Apply 1 patch to the skin once a week.",
+"target": "Наносить 1 пачку на кожу раз в неделю."
+},
+{
+"id": "w213",
+"lang": "ru",
+"source": "Apply 1 patch to the skin in the morning.",
+"target": "Наносить 1 пачку на кожу утром."
+},
+{
+"id": "w214",
+"lang": "ru",
+"source": "Place 1 tablet under the tongue as needed.",
+"target": "Положите 1 таблетку под язык, как это необходимо."
+},
+{
+"id": "w215",
+"lang": "ru",
+"source": "Take 4 tablets once weekly.",
+"target": "Принимайте 4 таблетки один раз в неделю."
+},
+{
+"id": "w216",
+"lang": "ru",
+"source": "Take 3 tablets once a day for 5 days.",
+"target": "Принимайте 3 таблетки один раз в день в течение 5 дней."
+},
+{
+"id": "w217",
+"lang": "ru",
+"source": "Take 1 tablet 4 times a day.",
+"target": "Принимайте 1 таблетку 4 раза в день."
+},
+{
+"id": "w218",
+"lang": "ru",
+"source": "Take 2 capsules 3 times a day for 14 days.",
+"target": "Принимайте 2 капсулы 3 раза в день в течение 14 дней."
+},
+{
+"id": "w219",
+"lang": "ru",
+"source": "Take 1 tablet in the evening.",
+"target": "Принимайте 1 таблетку вечером."
+},
+{
+"id": "w220",
+"lang": "ru",
+"source": "Take 1 tablet at noon.",
+"target": "Принимайте 1 таблетку в обед."
+},
+{
+"id": "w221",
+"lang": "ru",
+"source": "Take 1 tablet in the morning and half a tablet in the evening.",
+"target": "Принимайте по 1 таблетке утром и по половине таблетки вечером."
+},
+{
+"id": "w222",
+"lang": "ru",
+"source": "Take 2 tablets at bedtime as needed.",
+"target": "Принимайте 2 таблетки в постельное время, как это необходимо."
+},
+{
+"id": "w223",
+"lang": "ru",
+"source": "Take 1 tablet every 12 hours with food for 7 days.",
+"target": "Принимайте 1 таблетку каждые 12 часов с едой в течение 7 дней."
+},
+{
+"id": "w224",
+"lang": "ru",
+"source": "Take 1 tablet once a day for 30 days.",
+"target": "Принимайте 1 таблетку один раз в день в течение 30 дней."
+},
+{
+"id": "w225",
+"lang": "ru",
+"source": "Take 1 tablet once a day before breakfast.",
+"target": "Принимайте 1 таблетку один раз в день до завтрака."
+},
+{
+"id": "w226",
+"lang": "ru",
+"source": "Take 2 tablets twice a day until all the medicine is gone.",
+"target": "Принимайте 2 таблетки дважды в день, пока весь препарат не исчезнет."
+},
+{
+"id": "w227",
+"lang": "ru",
+"source": "Take 1 capsule once a day in the morning.",
+"target": "Принимайте 1 капсулу один раз в день утром."
+},
+{
+"id": "w228",
+"lang": "ru",
+"source": "Take 1 tablet every 4 hours. No more than 6 doses per day.",
+"target": "Принимайте 1 таблетку каждые 4 часа. не более 6 доз в день."
+},
+{
+"id": "w229",
+"lang": "ru",
+"source": "Take 1 tablet twice daily for 21 days.",
+"target": "Принимайте 1 таблетку дважды в день в течение 21 дня."
+},
+{
+"id": "w230",
+"lang": "ru",
+"source": "Take 1 capsule 3 times a day. Avoid alcohol.",
+"target": "Принимайте 1 капсулу 3 раза в день. избегайте алкоголя."
+},
+{
+"id": "w231",
+"lang": "ru",
+"source": "Take 1 tablet every other day in the morning.",
+"target": "Принимайте 1 таблетку каждый день утром."
+},
+{
+"id": "w232",
+"lang": "ru",
+"source": "Put 3 drops in the left ear at bedtime.",
+"target": "Положите 3 капли в левое ухо во время сна."
+},
+{
+"id": "w233",
+"lang": "ru",
+"source": "Take 2 teaspoons 4 times a day.",
+"target": "Принимайте 2 чайных ложки 4 раза в день."
+},
+{
+"id": "w234",
+"lang": "ru",
+"source": "Take 15 mL once a day.",
+"target": "Принимайте 15 мл один раз в день."
+},
+{
+"id": "w235",
+"lang": "ru",
+"source": "Take 1 tablet once a day with a meal.",
+"target": "Принимайте 1 таблетку один раз в день с едой."
+},
+{
+"id": "w236",
+"lang": "ru",
+"source": "Take 1 tablet by mouth once a day.",
+"target": "Принимайте 1 таблетку через рот один раз в день."
+},
+{
+"id": "w237",
+"lang": "ru",
+"source": "Take 1 tablet once a week on an empty stomach.",
+"target": "Принимайте 1 таблетку один раз в неделю на пустой желудок."
+},
+{
+"id": "w238",
+"lang": "ru",
+"source": "Take 1 capsule twice a day. You may stop taking this medicine when you feel better.",
+"target": "Принимайте 1 капсулу дважды в день. Вы можете перестать принимать этот препарат, когда вы чувствуете себя лучше."
+},
+{
+"id": "w239",
+"lang": "ru",
+"source": "Take 6 tablets once a week with food.",
+"target": "Принимайте 6 таблеток один раз в неделю с едой."
+},
+{
+"id": "w240",
+"lang": "vi",
+"source": "Take 1 tablet once a day.",
+"target": "Hãy dùng 1 viên 1 lần mỗi ngày."
+},
+{
+"id": "w241",
+"lang": "vi",
+"source": "Take 1 tablet twice a day.",
+"target": "Hãy dùng 1 viên 2 lần một ngày."
+},
+{
+"id": "w242",
+"lang": "vi",
+"source": "Take 1 tablet three times a day with food.",
+"target": "Uống 1 viên 3 lần một ngày với thực phẩm."
+},
+{
+"id": "w243",
+"lang": "vi",
+"source": "Take 2 tablets once a week.",
+"target": "Hãy uống 2 viên 1 lần một tuần."
+},
+{
+"id": "w244",
+"lang": "vi",
+"source": "Take 1 tablet every other day.",
+"target": "Hãy uống 1 viên mỗi ngày."
+},
+{
+"id": "w245",
+"lang": "vi",
+"source": "Take half a tablet at bedtime.",
+"target": "Hãy uống một nửa viên thuốc vào lúc ngủ."
+},
+{
+"id": "w246",
+"lang": "vi",
+"source": "Take 1 and a half tablets in the morning.",
+"target": "Hãy uống một nửa viên vào buổi sáng."
+},
+{
+"id": "w247",
+"lang": "vi",
+"source": "Take 2 tablets in the morning and 1 tablet at bedtime.",
+"target": "Hãy uống 2 viên vào buổi sáng và 1 viên vào lúc ngủ."
+},
+{
+"id": "w248",
+"lang": "vi",
+"source": "Take 1 capsule every 8 hours for 10 days.",
+"target": "Hãy uống 1 viên mỗi 8 giờ trong 10 ngày."
+},
+{
+"id": "w249",
+"lang": "vi",
+"source": "Take 1 capsule every 12 hours until finished.",
+"target": "Hãy uống 1 viên mỗi 12 giờ cho đến khi hoàn thành."
+},
+{
+"id": "w250",
+"lang": "vi",
+"source": "Take 1 tablet every 6 hours as needed.",
+"target": "Sử dụng 1 viên mỗi 6 giờ nếu cần thiết."
+},
+{
+"id": "w251",
+"lang": "vi",
+"source": "Take 1 to 2 tablets every 4 to 6 hours as needed. Do not take more than 8 doses in 24 hours.",
+"target": "Hãy dùng 1 đến 2 viên mỗi 4 đến 6 giờ nếu cần.Đừng dùng nhiều hơn 8 liều trong 24 giờ."
+},
+{
+"id": "w252",
+"lang": "vi",
+"source": "Take 1 tablet on an empty stomach.",
+"target": "Hãy dùng 1 viên trên dạ dày trống rỗng."
+},
+{
+"id": "w253",
+"lang": "vi",
+"source": "Take 1 tablet before meals twice a day.",
+"target": "Hãy uống 1 viên trước bữa ăn 2 lần một ngày."
+},
+{
+"id": "w254",
+"lang": "vi",
+"source": "Take 1 tablet after meals three times a day.",
+"target": "Uống 1 viên sau bữa ăn 3 lần một ngày."
+},
+{
+"id": "w255",
+"lang": "vi",
+"source": "Take 1 tablet daily. Do not drink alcohol while taking this medicine.",
+"target": "Uống 1 viên mỗi ngày. đừng uống rượu trong khi dùng thuốc này."
+},
+{
+"id": "w256",
+"lang": "vi",
+"source": "Take 1 tablet at bedtime. Do not drive after taking this medicine.",
+"target": "Hãy dùng 1 viên vào lúc ngủ, đừng lái xe sau khi dùng thuốc này."
+},
+{
+"id": "w257",
+"lang": "vi",
+"source": "Take 1 tablet once a day. Do not crush or chew.",
+"target": "Hãy dùng 1 viên 1 lần/ngày, đừng cắn hoặc cắn."
+},
+{
+"id": "w258",
+"lang": "vi",
+"source": "Take 1 tablet once a day. Do not stop taking this medicine without asking your doctor.",
+"target": "Hãy uống 1 viên 1 lần/ngày.Đừng ngừng dùng thuốc này mà không hỏi bác sĩ."
+},
+{
+"id": "w259",
+"lang": "vi",
+"source": "Swallow 1 capsule whole once daily.",
+"target": "Ăn 1 viên nang 1 lần mỗi ngày."
+},
+{
+"id": "w260",
+"lang": "vi",
+"source": "Put 1 drop in the left eye twice a day.",
+"target": "Đặt 1 giọt vào mắt trái hai lần một ngày."
+},
+{
+"id": "w261",
+"lang": "vi",
+"source": "Put 2 drops in the right ear 3 times a day for 7 days.",
+"target": "Đặt 2 giọt vào tai phải 3 lần một ngày trong 7 ngày."
+},
+{
+"id": "w262",
+"lang": "vi",
+"source": "Put 1 drop in both eyes at bedtime.",
+"target": "Đặt 1 giọt vào cả hai mắt trong giờ ngủ."
+},
+{
+"id": "w263",
+"lang": "vi",
+"source": "Put 1 drop in the right eye every 4 hours.",
+"target": "Đặt 1 giọt vào mắt phải mỗi 4 giờ."
+},
+{
+"id": "w264",
+"lang": "vi",
+"source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+"target": "Ăn 2 muỗng mỗi 4 đến 6 giờ như cần thiết."
+},
+{
+"id": "w265",
+"lang": "vi",
+"source": "Inhale 1 puff twice a day.",
+"target": "Ăn 1 muỗng 2 lần một ngày."
+},
+{
+"id": "w266",
+"lang": "vi",
+"source": "Use 2 puffs in each nostril once daily.",
+"target": "Sử dụng 2 giọt trong mỗi nostril một lần mỗi ngày."
+},
+{
+"id": "w267",
+"lang": "vi",
+"source": "Take 5 mL by mouth every 6 hours.",
+"target": "Hãy uống 5 ml bằng miệng mỗi 6 giờ."
+},
+{
+"id": "w268",
+"lang": "vi",
+"source": "Take 10 mL twice a day for 5 days.",
+"target": "Hãy uống 10 ml hai lần một ngày trong 5 ngày."
+},
+{
+"id": "w269",
+"lang": "vi",
+"source": "Take 1 teaspoon every 8 hours.",
+"target": "1 muỗng cà phê mỗi 8 giờ."
+},
+{
+"id": "w270",
+"lang": "vi",
+"source": "Take 1 tablespoon at bedtime.",
+"target": "Lấy 1 muỗng cà phê trong giờ ngủ."
+},
+{
+"id": "w271",
+"lang": "vi",
+"source": "Give half a teaspoon twice a day with food.",
+"target": "Cho một nửa muỗng cà phê hai lần một ngày với thức ăn."
+},
+{
+"id": "w272",
+"lang": "vi",
+"source": "Apply 1 patch to the skin once a week.",
+"target": "Ứng dụng 1 patch trên da một lần một tuần."
+},
+{
+"id": "w273",
+"lang": "vi",
+"source": "Apply 1 patch to the skin in the morning.",
+"target": "Áp dụng 1 patch vào da vào buổi sáng."
+},
+{
+"id": "w274",
+"lang": "vi",
+"source": "Place 1 tablet under the tongue as needed.",
+"target": "Đặt 1 viên dưới lưỡi khi cần thiết."
+},
+{
+"id": "w275",
+"lang": "vi",
+"source": "Take 4 tablets once weekly.",
+"target": "Hãy uống 4 viên 1 lần một tuần."
+},
+{
+"id": "w276",
+"lang": "vi",
+"source": "Take 3 tablets once a day for 5 days.",
+"target": "Hãy uống 3 viên 1 lần mỗi ngày trong 5 ngày."
+},
+{
+"id": "w277",
+"lang": "vi",
+"source": "Take 1 tablet 4 times a day.",
+"target": "Uống 1 viên 4 lần một ngày."
+},
+{
+"id": "w278",
+"lang": "vi",
+"source": "Take 2 capsules 3 times a day for 14 days.",
+"target": "Hãy uống 2 viên 3 lần một ngày trong 14 ngày."
+},
+{
+"id": "w279",
+"lang": "vi",
+"source": "Take 1 tablet in the evening.",
+"target": "Ăn 1 viên vào buổi tối."
+},
+{
+"id": "w280",
+"lang": "vi",
+"source": "Take 1 tablet at noon.",
+"target": "Ăn 1 viên vào buổi trưa"
+},
+{
+"id": "w281",
+"lang": "vi",
+"source": "Take 1 tablet in the morning and half a tablet in the evening.",
+"target": "Hãy uống 1 viên vào buổi sáng và nửa viên vào buổi tối."
+},
+{
+"id": "w282",
+"lang": "vi",
+"source": "Take 2 tablets at bedtime as needed.",
+"target": "Ăn 2 viên vào lúc ngủ khi cần thiết."
+},
+{
+"id": "w283",
+"lang": "vi",
+"source": "Take 1 tablet every 12 hours with food for 7 days.",
+"target": "Hãy uống 1 viên mỗi 12 giờ với thực phẩm trong 7 ngày."
+},
+{
+"id": "w284",
+"lang": "vi",
+"source": "Take 1 tablet once a day for 30 days.",
+"target": "Hãy dùng 1 viên 1 lần mỗi ngày trong 30 ngày."
+},
+{
+"id": "w285",
+"lang": "vi",
+"source": "Take 1 tablet once a day before breakfast.",
+"target": "Hãy uống 1 viên 1 lần mỗi ngày trước bữa sáng."
+},
+{
+"id": "w286",
+"lang": "vi",
+"source": "Take 2 tablets twice a day until all the medicine is gone.",
+"target": "Uống 2 viên 2 lần một ngày cho đến khi tất cả các loại thuốc đã biến mất."
+},
+{
+"id": "w287",
+"lang": "vi",
+"source": "Take 1 capsule once a day in the morning.",
+"target": "Hãy uống 1 viên mỗi ngày một lần vào buổi sáng."
+},
+{
+"id": "w288",
+"lang": "vi",
+"source": "Take 1 tablet every 4 hours. No more than 6 doses per day.",
+"target": "Uống 1 viên mỗi 4 giờ. không quá 6 liều mỗi ngày."
+},
+{
+"id": "w289",
+"lang": "vi",
+"source": "Take 1 tablet twice daily for 21 days.",
+"target": "Uống 1 viên hai lần mỗi ngày trong 21 ngày."
+},
+{
+"id": "w290",
+"lang": "vi",
+"source": "Take 1 capsule 3 times a day. Avoid alcohol.",
+"target": "Uống 1 viên 3 lần một ngày. tránh rượu."
+},
+{
+"id": "w291",
+"lang": "vi",
+"source": "Take 1 tablet every other day in the morning.",
+"target": "Hãy uống 1 viên mỗi ngày vào buổi sáng."
+},
+{
+"id": "w292",
+"lang": "vi",
+"source": "Put 3 drops in the left ear at bedtime.",
+"target": "Đặt 3 giọt vào tai trái trong giờ ngủ."
+},
+{
+"id": "w293",
+"lang": "vi",
+"source": "Take 2 teaspoons 4 times a day.",
+"target": "Hãy uống 2 tách 4 lần một ngày."
+},
+{
+"id": "w294",
+"lang": "vi",
+"source": "Take 15 mL once a day.",
+"target": "Hãy uống 15 ml một lần một ngày."
+},
+{
+"id": "w295",
+"lang": "vi",
+"source": "Take 1 tablet once a day with a meal.",
+"target": "Hãy uống 1 viên 1 lần một ngày với một bữa ăn."
+},
+{
+"id": "w296",
+"lang": "vi",
+"source": "Take 1 tablet by mouth once a day.",
+"target": "Hãy uống 1 viên bằng miệng một lần mỗi ngày."
+},
+{
+"id": "w297",
+"lang": "vi",
+"source": "Take 1 tablet once a week on an empty stomach.",
+"target": "Hãy uống 1 viên 1 lần một tuần trên dạ dày trống rỗng."
+},
+{
+"id": "w298",
+"lang": "vi",
+"source": "Take 1 capsule twice a day. You may stop taking this medicine when you feel better.",
+"target": "Bạn có thể ngừng dùng thuốc này khi bạn cảm thấy tốt hơn."
+},
+{
+"id": "w299",
+"lang": "vi",
+"source": "Take 6 tablets once a week with food.",
+"target": "Hãy uống 6 viên 1 lần một tuần với thực phẩm."
+},
+{
+"id": "w300",
+"lang": "fa",
+"source": "Take 1 tablet once a day.",
+"target": "1 قرص را یک بار در روز مصرف کنید."
+},
+{
+"id": "w301",
+"lang": "fa",
+"source": "Take 1 tablet twice a day.",
+"target": "یک قرص دو بار در روز مصرف کنید."
+},
+{
+"id": "w302",
+"lang": "fa",
+"source": "Take 1 tablet three times a day with food.",
+"target": "یک قرص را سه بار در روز با غذا مصرف کنید."
+},
+{
+"id": "w303",
+"lang": "fa",
+"source": "Take 2 tablets once a week.",
+"target": "دو قرص را یک بار در هفته مصرف کنید."
+},
+{
+"id": "w304",
+"lang": "fa",
+"source": "Take 1 tablet every other day.",
+"target": "هر روز یک قرص مصرف کنید."
+},
+{
+"id": "w305",
+"lang": "fa",
+"source": "Take half a tablet at bedtime.",
+"target": "نیمی از قرص را در زمان خواب مصرف کنید."
+},
+{
+"id": "w306",
+"lang": "fa",
+"source": "Take 1 and a half tablets in the morning.",
+"target": "یک قرص و نیم در صبح مصرف کنید."
+},
+{
+"id": "w307",
+"lang": "fa",
+"source": "Take 2 tablets in the morning and 1 tablet at bedtime.",
+"target": "2 قرص در صبح و 1 قرص در هنگام خواب مصرف کنید."
+},
+{
+"id": "w308",
+"lang": "fa",
+"source": "Take 1 capsule every 8 hours for 10 days.",
+"target": "1 کپسول هر 8 ساعت برای 10 روز مصرف کنید."
+},
+{
+"id": "w309",
+"lang": "fa",
+"source": "Take 1 capsule every 12 hours until finished.",
+"target": "هر 12 ساعت یک کپسول مصرف کنید تا به پایان برسد."
+},
+{
+"id": "w310",
+"lang": "fa",
+"source": "Take 1 tablet every 6 hours as needed.",
+"target": "هر 6 ساعت یک قرص در صورت لزوم مصرف کنید."
+},
+{
+"id": "w311",
+"lang": "fa",
+"source": "Take 1 to 2 tablets every 4 to 6 hours as needed. Do not take more than 8 doses in 24 hours.",
+"target": "1 تا 2 قرص هر 4 تا 6 ساعت در صورت لزوم مصرف کنید.در 24 ساعت بیش از 8 دوز مصرف نکنید."
+},
+{
+"id": "w312",
+"lang": "fa",
+"source": "Take 1 tablet on an empty stomach.",
+"target": "1 قرص را روی معده خالی مصرف کنید."
+},
+{
+"id": "w313",
+"lang": "fa",
+"source": "Take 1 tablet before meals twice a day.",
+"target": "1 قرص را دو بار در روز قبل از غذا مصرف کنید."
+},
+{
+"id": "w314",
+"lang": "fa",
+"source": "Take 1 tablet after meals three times a day.",
+"target": "1 قرص بعد از غذا سه بار در روز مصرف کنید."
+},
+{
+"id": "w315",
+"lang": "fa",
+"source": "Take 1 tablet daily. Do not drink alcohol while taking this medicine.",
+"target": "1 قرص در روز مصرف کنید.در هنگام مصرف این دارو الکل نخورید."
+},
+{
+"id": "w316",
+"lang": "fa",
+"source": "Take 1 tablet at bedtime. Do not drive after taking this medicine.",
+"target": "1 قرص را در زمان خواب مصرف کنید پس از مصرف این دارو رانندگی نکنید."
+},
+{
+"id": "w317",
+"lang": "fa",
+"source": "Take 1 tablet once a day. Do not crush or chew.",
+"target": "1 قرص را یک بار در روز مصرف کنید و از آن استفاده نکنید."
+},
+{
+"id": "w318",
+"lang": "fa",
+"source": "Take 1 tablet once a day. Do not stop taking this medicine without asking your doctor.",
+"target": "1 قرص را یک بار در روز مصرف کنید.این دارو را بدون اینکه از پزشک خود بپرسید متوقف نکنید."
+},
+{
+"id": "w319",
+"lang": "fa",
+"source": "Swallow 1 capsule whole once daily.",
+"target": "1 کپسول کامل را یک بار در روز بشویید."
+},
+{
+"id": "w320",
+"lang": "fa",
+"source": "Put 1 drop in the left eye twice a day.",
+"target": "یک قطره را دو بار در روز در چشم چپ قرار دهید."
+},
+{
+"id": "w321",
+"lang": "fa",
+"source": "Put 2 drops in the right ear 3 times a day for 7 days.",
+"target": "2 قطره در گوش راست 3 بار در روز برای 7 روز قرار دهید."
+},
+{
+"id": "w322",
+"lang": "fa",
+"source": "Put 1 drop in both eyes at bedtime.",
+"target": "1 قطره را در هر دو چشم در زمان خواب قرار دهید."
+},
+{
+"id": "w323",
+"lang": "fa",
+"source": "Put 1 drop in the right eye every 4 hours.",
+"target": "هر 4 ساعت یک قطره را در چشم راست بمالید."
+},
+{
+"id": "w324",
+"lang": "fa",
+"source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+"target": "2 قاشق غذاخوری هر 4 تا 6 ساعت در صورت لزوم بجوشانید."
+},
+{
+"id": "w325",
+"lang": "fa",
+"source": "Inhale 1 puff twice a day.",
+"target": "1 قاشق غذاخوری دو بار در روز"
+},
+{
+"id": "w326",
+"lang": "fa",
+"source": "Use 2 puffs in each nostril once daily.",
+"target": "2 قاشق غذاخوری در هر قاشق یک بار در روز استفاده کنید."
+},
+{
+"id": "w327",
+"lang": "fa",
+"source": "Take 5 mL by mouth every 6 hours.",
+"target": "5 میلی لیتر در دهان هر 6 ساعت مصرف کنید."
+},
+{
+"id": "w328",
+"lang": "fa",
+"source": "Take 10 mL twice a day for 5 days.",
+"target": "10 میلی لیتر دو بار در روز برای 5 روز مصرف کنید."
+},
+{
+"id": "w329",
+"lang": "fa",
+"source": "Take 1 teaspoon every 8 hours.",
+"target": "هر 8 ساعت یک قاشق چایخوری مصرف کنید."
+},
+{
+"id": "w330",
+"lang": "fa",
+"source": "Take 1 tablespoon at bedtime.",
+"target": "1 قاشق غذاخوری در زمان خواب"
+},
+{
+"id": "w331",
+"lang": "fa",
+"source": "Give half a teaspoon twice a day with food.",
+"target": "نیم قاشق چایخوری دو بار در روز با غذا بخورید."
+},
+{
+"id": "w332",
+"lang": "fa",
+"source": "Apply 1 patch to the skin once a week.",
+"target": "یک بار در هفته یک پچ روی پوست بمالید."
+},
+{
+"id": "w333",
+"lang": "fa",
+"source": "Apply 1 patch to the skin in the morning.",
+"target": "صبح ها یک پچ روی پوست بمالید."
+},
+{
+"id": "w334",
+"lang": "fa",
+"source": "Place 1 tablet under the tongue as needed.",
+"target": "1 قرص زیر زبان را در صورت لزوم قرار دهید."
+},
+{
+"id": "w335",
+"lang": "fa",
+"source": "Take 4 tablets once weekly.",
+"target": "4 قرص یک بار در هفته مصرف کنید."
+},
+{
+"id": "w336",
+"lang": "fa",
+"source": "Take 3 tablets once a day for 5 days.",
+"target": "3 قرص را یک بار در روز برای 5 روز مصرف کنید."
+},
+{
+"id": "w337",
+"lang": "fa",
+"source": "Take 1 tablet 4 times a day.",
+"target": "1 قرص 4 بار در روز مصرف کنید."
+},
+{
+"id": "w338",
+"lang": "fa",
+"source": "Take 2 capsules 3 times a day for 14 days.",
+"target": "2 کپسول 3 بار در روز برای 14 روز مصرف کنید."
+},
+{
+"id": "w339",
+"lang": "fa",
+"source": "Take 1 tablet in the evening.",
+"target": "یک قرص در شب مصرف کنید."
+},
+{
+"id": "w340",
+"lang": "fa",
+"source": "Take 1 tablet at noon.",
+"target": "یک قرص در بعد از ظهر مصرف کنید."
+},
+{
+"id": "w341",
+"lang": "fa",
+"source": "Take 1 tablet in the morning and half a tablet in the evening.",
+"target": "1 قرص در صبح و نیم قرص در شب مصرف کنید."
+},
+{
+"id": "w342",
+"lang": "fa",
+"source": "Take 2 tablets at bedtime as needed.",
+"target": "2 قرص در زمان خواب در صورت لزوم مصرف کنید."
+},
+{
+"id": "w343",
+"lang": "fa",
+"source": "Take 1 tablet every 12 hours with food for 7 days.",
+"target": "1 قرص هر 12 ساعت با غذا برای 7 روز مصرف کنید."
+},
+{
+"id": "w344",
+"lang": "fa",
+"source": "Take 1 tablet once a day for 30 days.",
+"target": "1 قرص یک بار در روز برای 30 روز مصرف کنید."
+},
+{
+"id": "w345",
+"lang": "fa",
+"source": "Take 1 tablet once a day before breakfast.",
+"target": "1 قرص یک بار در روز قبل از صبحانه مصرف کنید."
+},
+{
+"id": "w346",
+"lang": "fa",
+"source": "Take 2 tablets twice a day until all the medicine is gone.",
+"target": "دو قرص دو بار در روز مصرف کنید تا تمام دارو از بین برود."
+},
+{
+"id": "w347",
+"lang": "fa",
+"source": "Take 1 capsule once a day in the morning.",
+"target": "1 کپسول را یک بار در روز در صبح مصرف کنید."
+},
+{
+"id": "w348",
+"lang": "fa",
+"source": "Take 1 tablet every 4 hours. No more than 6 doses per day.",
+"target": "1 قرص هر 4 ساعت مصرف کنید، نه بیشتر از 6 دوز در روز."
+},
+{
+"id": "w349",
+"lang": "fa",
+"source": "Take 1 tablet twice daily for 21 days.",
+"target": "یک قرص دو بار در روز برای 21 روز مصرف کنید."
+},
+{
+"id": "w350",
+"lang": "fa",
+"source": "Take 1 capsule 3 times a day. Avoid alcohol.",
+"target": "1 کپسول 3 بار در روز مصرف کنید.از الکل اجتناب کنید."
+},
+{
+"id": "w351",
+"lang": "fa",
+"source": "Take 1 tablet every other day in the morning.",
+"target": "هر روز صبح یک قرص مصرف کنید."
+},
+{
+"id": "w352",
+"lang": "fa",
+"source": "Put 3 drops in the left ear at bedtime.",
+"target": "3 قطره را در هنگام خواب در گوش چپ قرار دهید."
+},
+{
+"id": "w353",
+"lang": "fa",
+"source": "Take 2 teaspoons 4 times a day.",
+"target": "2 قاشق چایخوری 4 بار در روز مصرف کنید."
+},
+{
+"id": "w354",
+"lang": "fa",
+"source": "Take 15 mL once a day.",
+"target": "15 میلی لیتر یک بار در روز مصرف کنید."
+},
+{
+"id": "w355",
+"lang": "fa",
+"source": "Take 1 tablet once a day with a meal.",
+"target": "1 قرص را یک بار در روز با یک وعده غذایی مصرف کنید."
+},
+{
+"id": "w356",
+"lang": "fa",
+"source": "Take 1 tablet by mouth once a day.",
+"target": "1 قرص را یک بار در روز از طریق دهان مصرف کنید."
+},
+{
+"id": "w357",
+"lang": "fa",
+"source": "Take 1 tablet once a week on an empty stomach.",
+"target": "1 قرص را یک بار در هفته در معده خالی مصرف کنید."
+},
+{
+"id": "w358",
+"lang": "fa",
+"source": "Take 1 capsule twice a day. You may stop taking this medicine when you feel better.",
+"target": "1 کپسول را دو بار در روز مصرف کنید.شما ممکن است این دارو را متوقف کنید زمانی که احساس بهتری داشته باشید."
+},
+{
+"id": "w359",
+"lang": "fa",
+"source": "Take 6 tablets once a week with food.",
+"target": "6 قرص را یک بار در هفته با غذا مصرف کنید."
+}
+]

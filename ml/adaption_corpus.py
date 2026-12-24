@@ -38,11 +38,13 @@ numbered lines in the requested language and nothing else: no introduction, no n
 advice. Never correct, soften or complete a direction, because these lines are used to test label checkers."""
 
 
-def plan(rows: int, seed: int) -> None:
+def plan(rows: int, seed: int, file: str) -> None:
     rng = random.Random(seed)
     langs = [*LANGS, "en"]
     weights = [1.0] * len(LANGS) + [0.45]
-    seen: set[str] = set()
+    # Never repeat a (language, spec) row that an earlier plan already paid for.
+    seen = {f"{r['lang']}|{r['spec']}" for f in RAW.glob("plan*.jsonl") if f.name != file
+            for r in map(json.loads, f.read_text(encoding="utf-8").splitlines())}
     out = []
     while len(out) < rows:
         base = sample(rng)
@@ -55,22 +57,22 @@ def plan(rows: int, seed: int) -> None:
             seen.add(k)
             text = english(sp, rng)
             name = "plain English" if lang == "en" else LANGS[lang]
-            out.append({"row_id": f"r{len(out):05d}", "lang": lang, "spec": key(sp), "english": text,
+            out.append({"row_id": f"s{seed}-{len(out):05d}", "lang": lang, "spec": key(sp), "english": text,
                         "prompt": PROMPT.format(lang=name, text=text)})
     RAW.mkdir(parents=True, exist_ok=True)
     rng.shuffle(out)
-    (RAW / "plan.jsonl").write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in out), encoding="utf-8")
+    (RAW / file).write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in out), encoding="utf-8")
     print(len(out), "rows planned")
 
 
-def submit(max_rows: int, go: bool, skip: int) -> None:
+def submit(max_rows: int, go: bool, skip: int, file: str) -> None:
     from adaption import Adaption
 
     client = Adaption()
-    rows = [json.loads(x) for x in (RAW / "plan.jsonl").read_text(encoding="utf-8").splitlines()][skip : skip + max_rows]
-    path = RAW / f"upload_{skip}_{len(rows)}.jsonl"
+    rows = [json.loads(x) for x in (RAW / file).read_text(encoding="utf-8").splitlines()][skip : skip + max_rows]
+    path = RAW / f"upload_{file[:-6]}_{len(rows)}.jsonl"
     path.write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in rows), encoding="utf-8")
-    ds = client.datasets.upload_file(str(path), name=f"readback-directions-{skip}-{len(rows)}")
+    ds = client.datasets.upload_file(str(path), name=f"readback-directions-{file[:-6]}-{len(rows)}")
     import time
     for _ in range(40):
         st = client.datasets.get_status(ds.dataset_id)
@@ -114,11 +116,12 @@ if __name__ == "__main__":
     ap.add_argument("--max-rows", type=int, default=12)
     ap.add_argument("--skip", type=int, default=0)
     ap.add_argument("--go", action="store_true")
+    ap.add_argument("--file", default="plan.jsonl")
     ap.add_argument("--id")
     a = ap.parse_args()
     if a.cmd == "plan":
-        plan(a.rows, a.seed)
+        plan(a.rows, a.seed, a.file)
     elif a.cmd == "submit":
-        submit(a.max_rows, a.go, a.skip)
+        submit(a.max_rows, a.go, a.skip, a.file)
     else:
         fetch(a.id)

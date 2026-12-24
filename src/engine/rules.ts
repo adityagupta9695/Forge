@@ -1,0 +1,52 @@
+import type { Finding } from "./types.ts";
+import { clean } from "./tokenizer.ts";
+
+/** Strength units in every supported language, so 500 mg can be compared with 50 毫克. */
+const STRENGTH: [string, string][] = [
+  ["mcg", "mcg|µg|μg|мкг|微克|마이크로그램|میکروگرم|microgramos?|micrograms?"],
+  ["mg", "mg|мг|毫克|밀리그램|میلی ?گرم|miligramos?|milligrams?"],
+  ["units", "units?|IU|UI|unidades|ед|МЕ|单位|單位|단위|đơn vị|واحد"],
+];
+
+/** English direction words that should never survive in a finished translation. */
+const LEFTOVER = new Set(
+  ("take tablet tablets pill pills capsule capsules daily twice mouth every hours hour needed food meals with bedtime " +
+   "morning evening drops drop eye ear puff puffs teaspoon tablespoon weekly week day days times apply skin until finished " +
+   "alcohol-free drink crush chew").split(" "));
+
+function western(t: string): string {
+  return clean(t).replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0)).replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660));
+}
+
+export function strengths(text: string): string[] {
+  const t = western(text);
+  const out: string[] = [];
+  for (const [unit, pattern] of STRENGTH) {
+    const re = new RegExp(`(\\d+(?:[.,]\\d+)?)\\s*(?:${pattern})(?![\\p{L}])`, "giu");
+    for (const m of t.matchAll(re)) out.push(`${m[1].replace(",", ".").replace(/(\.\d*?)0+$/, "$1").replace(/\.$/, "")} ${unit}`);
+  }
+  return out.sort();
+}
+
+export function isEnglish(text: string): boolean {
+  const w = clean(text).toLowerCase().match(/[a-z]+/g) ?? [];
+  return w.length > 0 && w.filter((x) => LEFTOVER.has(x) || /^(the|a|in|at|to|for|of|and|do|not|is|you|your|this|by|as|once)$/.test(x)).length / w.length > 0.55;
+}
+
+/** Checks that need no model: exact strengths, and English words left in the translation. */
+export function ruleFindings(source: string, target: string): Finding[] {
+  const out: Finding[] = [];
+  const a = strengths(source), b = strengths(target);
+  if (a.join() !== b.join()) {
+    out.push({ id: "strength", severity: "critical", label: "Strength", prescribed: a.join(", ") || "not stated",
+      patient: b.join(", ") || "missing", confidence: 1, slots: [], words: b.map((x) => x.split(" ")[0]) });
+  }
+  if (!isEnglish(target)) {
+    const left = [...new Set((clean(target).match(/[A-Za-z]+/g) ?? []).filter((w) => LEFTOVER.has(w.toLowerCase())))];
+    if (left.length) {
+      out.push({ id: "leftover", severity: "serious", label: "Left in English", prescribed: "fully translated",
+        patient: left.map((w) => `“${w}”`).join(", "), confidence: 1, slots: [], words: left });
+    }
+  }
+  return out;
+}

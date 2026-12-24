@@ -1,0 +1,76 @@
+import type * as Ort from "onnxruntime-web";
+import { judge } from "./compare.ts";
+import { PAD, Tokenizer, clean, type Piece } from "./tokenizer.ts";
+import type { Finding, Meta, Reading, Report } from "./types.ts";
+
+type OrtModule = Pick<typeof Ort, "Tensor" | "InferenceSession">;
+
+export class Reader {
+  private names: string[];
+  private constructor(private ort: OrtModule, private session: Ort.InferenceSession, private tok: Tokenizer, readonly meta: Meta) {
+    this.names = Object.keys(meta.slots);
+  }
+
+  static async create(ort: OrtModule, model: Uint8Array, vocab: Piece[], meta: Meta): Promise<Reader> {
+    const session = await ort.InferenceSession.create(model, { executionProviders: ["wasm"], graphOptimizationLevel: "all" });
+    return new Reader(ort, session, new Tokenizer(vocab), meta);
+  }
+
+  /** Read each text on its own. Nothing about one text can influence another. */
+  async read(texts: string[]): Promise<Reading[]> {
+    const enc = texts.map((t) => this.tok.encode(t));
+    const len = Math.max(...enc.map((e) => e.length));
+    const ids = new BigInt64Array(texts.length * len).fill(BigInt(PAD));
+    const mask = new BigInt64Array(texts.length * len);
+    enc.forEach((e, r) => e.forEach((v, c) => { ids[r * len + c] = BigInt(v); mask[r * len + c] = 1n; }));
+    const dims = [texts.length, len];
+    const out = await this.session.run({
+      input_ids: new this.ort.Tensor("int64", ids, dims), attention_mask: new this.ort.Tensor("int64", mask, dims),
+    });
+    const logits = out.logits.data as Float32Array, scope = out.scope.data as Float32Array;
+    const width = logits.length / texts.length;
+    return texts.map((text, r) => {
+      const slots: Record<string, string> = {}, confidence: Record<string, number> = {};
+      let k = r * width;
+      for (const name of this.names) {
+        const classes = this.meta.slots[name];
+        const row = Array.from(logits.subarray(k, k + classes.length), (x) => x / this.meta.temperature);
+        k += classes.length;
+        const top = Math.max(...row);
+        const sum = row.reduce((s, x) => s + Math.exp(x - top), 0);
+        slots[name] = classes[row.indexOf(top)];
+        confidence[name] = 1 / sum;
+      }
+      return { text: clean(text), slots, confidence, scope: 1 / (1 + Math.exp(-scope[r])) };
+    });
+  }
+
+  async check(source: string, target: string, explain = true): Promise<Report> {
+    const [a, b] = await this.read([source, target]);
+    const report = judge(a, b, this.meta);
+    if (explain && report.verdict === "mismatch") await this.explain(report);
+    return report;
+  }
+
+  /** Remove each word in turn and re-read: the word whose loss moves the reading most is the cause. */
+  private async explain(report: Report): Promise<void> {
+    const text = report.target.text;
+    const words = segment(text).slice(0, 48);
+    const open = report.findings.filter((f) => !f.words && f.slots.length && f.severity !== "note");
+    if (!open.length || words.length < 2) return;
+    const without = words.map((w) => (text.slice(0, w.at) + " " + text.slice(w.at + w.text.length)).replace(/\s+/g, " "));
+    const readings = await this.read(without);
+    for (const f of open as Finding[]) {
+      const drop = readings.map((r) => Math.max(...f.slots.map((s) =>
+        report.target.slots[s] === "none" ? 0 : r.slots[s] === report.target.slots[s] ? report.target.confidence[s] - r.confidence[s] : 1)));
+      const best = Math.max(...drop);
+      if (best > 0.25) f.words = words.filter((_, i) => drop[i] >= best * 0.95).slice(0, 2).map((w) => w.text);
+    }
+  }
+}
+
+/** Words with offsets; Chinese has no spaces, so it is split with the platform's word breaker. */
+export function segment(text: string): { text: string; at: number }[] {
+  const seg = new Intl.Segmenter(/[\u4e00-\u9fff]/.test(text) ? "zh" : undefined, { granularity: "word" });
+  return [...seg.segment(text)].filter((s) => s.isWordLike).map((s) => ({ text: s.segment, at: s.index }));
+}

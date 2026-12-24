@@ -28,3 +28,6 @@ demo/raw/
 demo/*.mp4
 demo/*.wav
 *.log
+
+data/readback_votes.json
+data/dev_readings.json
