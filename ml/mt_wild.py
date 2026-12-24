@@ -1,7 +1,11 @@
-"""Translate 60 everyday directions with a real open translation model (M2M100, MIT licence).
+"""Translate everyday directions with a real open translation model (M2M100, MIT licence).
 
 No errors are injected. Whatever goes wrong here is a genuine machine translation mistake.
+
+  round 1  60 directions. Some rules and training wording were adjusted after reading its results.
+  round 2  40 other directions, written and judged before Readback was run on any of them.
 """
+import argparse
 import json
 
 import torch
@@ -71,19 +75,64 @@ Take 1 tablet once a week on an empty stomach.
 Take 1 capsule twice a day. You may stop taking this medicine when you feel better.
 Take 6 tablets once a week with food.""".splitlines()
 
+SECOND = """Take 2 tablets every morning.
+Take 1 capsule at bedtime for 14 days.
+Take 3 capsules twice a day with food.
+Take 1 tablet every 8 hours for 5 days.
+Take 2 tablets every 6 hours. Do not take more than 4 doses in 24 hours.
+Take 1 tablet at noon with food.
+Take 1 tablet in the morning and 1 tablet in the evening.
+Take half a tablet twice a day.
+Take 2 and a half tablets once a day.
+Take 1 tablet every other day with food.
+Take 5 tablets once a week on an empty stomach.
+Take 1 capsule in the morning before eating.
+Take 2 capsules after eating, 3 times a day.
+Take 1 tablet every 24 hours.
+Take 1 tablet as needed. Do not take more than 3 doses in 24 hours.
+Take 1 to 2 capsules at bedtime as needed.
+Take 1 tablet once a day until finished.
+Take 1 tablet twice a day. Do not drink alcohol.
+Take 1 tablet every night. Do not drive.
+Take 2 tablets once a day. Swallow whole. Do not crush or chew.
+Take 1 capsule 4 times a day for 10 days.
+Take 7.5 mL by mouth twice a day.
+Take 2.5 mL every 4 hours as needed.
+Take 20 mL at bedtime.
+Take 1 and a half teaspoons 3 times a day.
+Take 2 tablespoons in the morning.
+Give 1 teaspoon every 12 hours for 7 days.
+Put 2 drops in each eye 4 times a day.
+Put 1 drop in the left eye every morning.
+Put 4 drops in the right ear twice a day for 10 days.
+Put 3 drops in both ears once a day.
+Inhale 1 puff every 12 hours.
+Inhale 2 puffs 4 times a day.
+Spray 1 puff in each nostril twice a day.
+Apply 1 patch to the skin every day.
+Apply 2 patches to the skin at bedtime.
+Dissolve 1 tablet under the tongue every 5 minutes as needed. Do not take more than 3 doses.
+Take 1 tablet in the morning, 1 tablet at noon and 2 tablets at bedtime.
+Take 1 tablet 5 times a day for 7 days.
+Take 1 tablet once a day. Do not stop taking this medicine suddenly.""".splitlines()
+
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--round", type=int, default=1)
+    second = ap.parse_args().round == 2
+    sigs, file, prefix = (SECOND, "mt_fresh.json", "f") if second else (SIGS, "mt_wild.json", "w")
     name = "facebook/m2m100_418M"
     tok = M2M100Tokenizer.from_pretrained(name, src_lang="en")
     model = M2M100ForConditionalGeneration.from_pretrained(name, torch_dtype=torch.float16).cuda().eval()
     rows = []
     for lang in LANGS:
-        for k in range(0, len(SIGS), 30):
-            enc = tok(SIGS[k : k + 30], return_tensors="pt", padding=True).to("cuda")
+        for k in range(0, len(sigs), 30):
+            enc = tok(sigs[k : k + 30], return_tensors="pt", padding=True).to("cuda")
             out = model.generate(**enc, forced_bos_token_id=tok.get_lang_id(lang), num_beams=5, max_new_tokens=120)
-            for s, t in zip(SIGS[k : k + 30], tok.batch_decode(out, skip_special_tokens=True)):
-                rows.append({"id": f"w{len(rows)}", "lang": lang, "source": s, "target": norm(t)})
-    (DATA / "mt_wild.json").write_text(json.dumps(rows, ensure_ascii=False, indent=0), encoding="utf-8")
+            for s, t in zip(sigs[k : k + 30], tok.batch_decode(out, skip_special_tokens=True)):
+                rows.append({"id": f"{prefix}{len(rows)}", "lang": lang, "source": s, "target": norm(t)})
+    (DATA / file).write_text(json.dumps(rows, ensure_ascii=False, indent=0), encoding="utf-8")
     print(len(rows))
     for r in rows[::17]:
         print(r["lang"], r["source"], "=>", r["target"])
