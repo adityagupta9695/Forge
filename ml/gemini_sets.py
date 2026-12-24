@@ -22,7 +22,7 @@ from google import genai
 from google.genai import types
 
 from corpus import DATA, RAW, ROOT, gate, norm
-from spec import LANGS, SLOTS, english, full, is_board_schedule, key, mutate, sample
+from spec import LANGS, SLOTS, TIMES, english, full, is_board_schedule, key, mutate, sample
 
 load_dotenv(ROOT / ".env")
 CACHE = RAW / "gemini"
@@ -84,6 +84,27 @@ def scope() -> None:
     print(len(rows), "out-of-scope texts")
 
 
+def disagreements(want: dict, got: dict | None) -> list[str]:
+    """Slots where the checker truly read something else, ignoring equivalent ways to fill the form."""
+    if got is None:
+        return ["unchecked"]
+    g = {s: str(got.get(s, "none")) for s in SLOTS}
+    on = [t for t in TIMES if want[t] != "none"]
+    if all(g[t] == want[t] for t in TIMES) and on:
+        if g["per_day"] == str(len(on)):
+            g["per_day"] = want["per_day"]  # "morning and noon" is also "2 times a day"
+        g["amount"] = want["amount"]  # already checked per time of day
+    if want["cadence"] != "none" and g["per_day"] == "1":
+        g["per_day"] = "none"  # "once a week" contains "once"
+    if want["interval_h"].isdigit() and g["per_day"] == str(24 // int(want["interval_h"])):
+        g["per_day"] = "none"  # "every 8 hours" is also 3 times a day
+    if want["route"] == "none" and g["route"] in ("mouth", "skin", "inhale"):
+        g["route"] = "none"  # implied by the verb
+    if want["route"] in ("mouth", "skin", "inhale") and g["route"] == "none":
+        g["route"] = want["route"]
+    return [s for s in SLOTS if g[s] != want[s]]
+
+
 def test(pairs: int) -> None:
     rng = random.Random(2026)
     used = {json.loads(x)["spec"] for f in RAW.glob("plan*.jsonl") for x in f.read_text(encoding="utf-8").splitlines()}
@@ -143,7 +164,7 @@ def test(pairs: int) -> None:
     for x in done:
         want, got = full(x["spec"]), read.get(x["id"])
         why = gate(x["text"], x["lang"], x["spec"])
-        diff = ["unchecked"] if got is None else [s for s in SLOTS if str(got.get(s, "none")) != want[s]]
+        diff = disagreements(want, got)
         (drop if diff or why else keep).append({**x, "checker_diff": diff})
     DATA.mkdir(exist_ok=True)
     for r in keep:

@@ -30,7 +30,7 @@ def parse_key(k: str) -> dict[str, str]:
 
 
 def digits(t: str) -> list[str]:
-    return re.findall(r"\d+", norm(t))
+    return [str(int(d)) for d in re.findall(r"\d+", norm(t))]  # int() reads Persian digits too
 
 
 def expected_digits(spec: dict[str, str]) -> set[str]:

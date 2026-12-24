@@ -30,10 +30,13 @@ SWAP = {"amount": ["2", "3", "4", "5", "10", "11"], "per_day": ["2", "3", "4", "
         "max_per_day": ["2", "3", "4", "6", "8"]}
 
 
+PERSIAN = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+
+
 def swap_digit(row: dict, rng: random.Random) -> dict | None:
     """Change one digit string that maps to exactly one slot, and change the label with it."""
     f = full(row["spec"])
-    nums = re.findall(r"(?<!\d)\d+(?!\d)", row["text"])
+    nums = [str(int(d)) for d in re.findall(r"\d+", row["text"])]
     options = []
     for slot, vals in SWAP.items():
         v = f[slot]
@@ -50,7 +53,34 @@ def swap_digit(row: dict, rng: random.Random) -> dict | None:
     spec[slot] = new
     if slot == "amount":
         spec.update({t: new for t in TIMES if f[t] == v})
-    return {**row, "text": re.sub(rf"(?<!\d){v}(?!\d)", new, row["text"]), "spec": spec}
+
+
+    def put(m: re.Match) -> str:
+        if str(int(m[0])) != v:
+            return m[0]
+        return new.translate(PERSIAN) if m[0] >= "۰" else new
+
+    return {**row, "text": re.sub(r"\d+", put, row["text"]), "spec": spec}
+
+
+# "Once a day" is often written as plain "every day", with no count at all.
+DAILY = {
+    "es": (r"\b(una|1) (sola )?vez (al|por|cada) día\b", ["cada día", "todos los días", "al día", "a diario"]),
+    "zh": (r"(每天|每日|一天|一日) ?[一1] ?次", ["每天", "每日"]),
+    "ko": (r"(하루에|하루|매일|1일) ?(한|1) ?(번|회)", ["매일", "하루에"]),
+    "ru": (r"\b(один|1) раз в (день|сутки)\b", ["каждый день", "ежедневно", "в день"]),
+    "vi": (r"\b(một|1) lần (mỗi|một) ngày\b|\bmỗi ngày (một|1) lần\b|\bngày (một|1) lần\b", ["mỗi ngày", "hàng ngày", "hằng ngày"]),
+    "fa": (r"(روزی|روزانه|هر روز) (یک|۱|1) ?بار|(یک|۱|1) ?بار (در|هر) روز", ["هر روز", "روزانه", "در روز"]),
+}
+
+
+def daily_twin(row: dict, rng: random.Random) -> dict | None:
+    """Same meaning, same label, with the word for "once" left out."""
+    if row["lang"] not in DAILY or full(row["spec"])["per_day"] != "1":
+        return None
+    pattern, plain = DAILY[row["lang"]]
+    text, n = re.subn(pattern, rng.choice(plain), row["text"], count=1, flags=re.I)
+    return {**row, "text": text} if n else None
 
 
 def batches(rows, tok, size, rng, shuffle=True):
@@ -142,6 +172,7 @@ def main() -> None:
     for ep in range(a.epochs):
         model.train()
         aug = [x for r in rng.sample(tr, len(tr)) if (x := swap_digit(r, rng))][: len(tr) // 2]
+        aug += [x for r in tr if rng.random() < 0.6 and (x := daily_twin(r, rng))]
         tot, n = 0.0, 0
         for ids, mask, lab, inside in batches(tr + aug + neg * 2 + gen, tok, 64, rng):
             ids, mask, lab, inside = ids.cuda(), mask.cuda(), lab.cuda(), inside.cuda()
@@ -168,7 +199,7 @@ def main() -> None:
     print("dev by language", by_lang)
     CKPT.mkdir(parents=True, exist_ok=True)
     torch.save({"state": model.state_dict(), "config": enc.config.to_dict(), "vocab": voc, "args": vars(a),
-                "corpus": stats, "dev_exact": acc, "dev_by_lang": by_lang}, CKPT / f"{a.name}.pt")
+                "corpus": stats, "held": sorted(held), "dev_exact": acc, "dev_by_lang": by_lang}, CKPT / f"{a.name}.pt")
 
 
 if __name__ == "__main__":

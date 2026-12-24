@@ -84,10 +84,7 @@ def main() -> None:
 
     # The same held-out groups as training used for its dev split.
     rows, _ = load_adapted(sorted(RAW.glob("adapted_*.jsonl")))
-    rng = random.Random(ck["args"]["seed"])
-    groups = sorted({r["group"] for r in rows})
-    rng.shuffle(groups)
-    held = set(groups[: max(1, len(groups) // 10)])
+    held = set(ck["held"])
     dev = [r for r in rows if r["group"] in held]
     opts = ort.SessionOptions()
     opts.intra_op_num_threads = 6

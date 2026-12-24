@@ -24,10 +24,9 @@ dist/
 .cache/
 ml/checkpoints/
 ml/raw/
-demo/raw/
-demo/*.mp4
-demo/*.wav
+demo/
 *.log
 
 data/readback_votes.json
 data/dev_readings.json
+handoff/
