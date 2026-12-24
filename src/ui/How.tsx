@@ -23,7 +23,7 @@ export function How() {
         </div>
         <div>
           <h3>What it can’t do</h3>
-          <p>It is a second check, not a translator and not medical advice. It reads fixed dosing directions, not tapers, sliding scales or full discharge notes. It does not know whether a dose is right for a patient or a drug, only whether the two labels agree. It handles six languages today, and no clinic has tested it yet.</p>
+          <p>It is a second check, not a translator and not medical advice. It reads fixed dosing directions, not tapers, sliding scales or full discharge notes. Amounts its form has no line for, such as 20 mL, go to a person. It does not know whether a dose is right for a patient or a drug, only whether the two labels agree. It handles six languages today and declines the rest. No clinic has tested it yet.</p>
         </div>
       </div>
     </section>

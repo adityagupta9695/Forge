@@ -23,4 +23,6 @@ export function calm(text: string): string {
   return t[0].toUpperCase() + t.slice(1);
 }
 
-export const hasWords = (text: string) => /\p{L}{2}|\p{Script=Han}|\p{Script=Hangul}/u.test(text);
+/** Some words, and no script that belongs only to a language Readback doesn't read. */
+export const readable = (text: string) =>
+  /\p{L}{2}|\p{Script=Han}|\p{Script=Hangul}/u.test(text) && !/[^\p{Script=Latin}\p{Script=Han}\p{Script=Hangul}\p{Script=Cyrillic}\p{Script=Arabic}\p{Script=Common}\p{Script=Inherited}μ\P{L}]/u.test(text);

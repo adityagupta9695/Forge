@@ -1,6 +1,6 @@
 import type * as Ort from "onnxruntime-web";
 import { judge } from "./compare.ts";
-import { calm, expand, hasWords } from "./prepare.ts";
+import { calm, expand, readable } from "./prepare.ts";
 import { PAD, Tokenizer, clean, type Piece } from "./tokenizer.ts";
 import type { Finding, Meta, Reading, Report } from "./types.ts";
 
@@ -46,7 +46,7 @@ export class Reader {
         confidence[name] = 1 / sum;
         table[name] = row.map((x) => x - top - Math.log(sum));
       }
-      const reading = { text: clean(text), slots, confidence, scope: hasWords(text) ? 1 / (1 + Math.exp(-scope[r])) : 0 };
+      const reading = { text: clean(text), slots, confidence, scope: readable(text) ? 1 / (1 + Math.exp(-scope[r])) : 0 };
       this.tables.set(reading, table);
       return reading;
     });

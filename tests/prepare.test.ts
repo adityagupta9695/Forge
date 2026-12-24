@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { calm, expand, hasWords } from "../src/engine/prepare.ts";
+import { calm, expand, readable } from "../src/engine/prepare.ts";
 
 describe("pharmacy shorthand", () => {
   test.each([
@@ -19,7 +19,10 @@ test("labels printed in capitals are read as normal text", () => {
 });
 
 test("text with no words is not a direction", () => {
-  expect(hasWords("1 2 .")).toBe(false);
-  expect(hasWords("Tome 1")).toBe(true);
-  expect(hasWords("睡前")).toBe(true);
+  expect(readable("1 2 .")).toBe(false);
+  expect(readable("Tome 1")).toBe(true);
+  expect(readable("睡前")).toBe(true);
+  expect(readable("1日2回1錠を服用してください。")).toBe(false);
+  expect(readable("दिन में दो बार 1 गोली लें।")).toBe(false);
+  expect(readable("Tomar ½ tableta, 5 µg")).toBe(true);
 });

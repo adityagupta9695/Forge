@@ -13,6 +13,7 @@ import time
 
 import numpy as np
 import torch
+from opencc import OpenCC
 from torch import nn
 from transformers import AutoModel
 
@@ -164,11 +165,14 @@ def main() -> None:
     held = set(groups[: max(1, len(groups) // 10)])
     dev = [r for r in rows if r["group"] in held]
     tr = [r for r in rows if r["group"] not in held] + english_rows(a.english, a.seed + 11)
+    # The corpus is written in Simplified Chinese, but many labels are in Traditional.
+    to_traditional = OpenCC("s2t").convert
+    tr += [{**r, "text": t} for r in tr if r["lang"] == "zh" and (t := to_traditional(r["text"])) != r["text"] and rng.random() < 0.6]
     neg_path = DATA / "out_of_scope.json"
     neg = json.loads(neg_path.read_text(encoding="utf-8")) if neg_path.exists() else []
     neg = [{"text": n["text"], "lang": n["lang"], "spec": None} for n in neg if n["split"] == "train"]
     neg += [{"text": n["text"], "lang": n["lang"], "spec": None} for n in json.loads((DATA / "other_languages.json").read_text(encoding="utf-8"))
-            if n["split"] == "train"]
+            if n["split"] == "train" and n["lang"] != "ja"]  # Japanese is spotted by its kana, in code
     gen = [{"text": t, "lang": l, "spec": None} for l in [*LANGS, "en"] for t in general(l, 500, 70000)]
     print(f"train {len(tr)} | dev {len(dev)} | negatives {len(neg)}+{len(gen)}")
 

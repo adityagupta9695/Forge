@@ -1,0 +1,921 @@
+{
+ "model": {
+  "parameters": 34132735,
+  "bytes": 34984202,
+  "msMedian": 52
+ },
+ "official": [
+  {
+   "id": "readback",
+   "name": "Readback",
+   "note": "This model, on this device",
+   "changed": 1206,
+   "caught": 1206,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.003175291707608665
+   ],
+   "correct": 88,
+   "passed": 85,
+   "falseAlarm": 3,
+   "falseAlarmRange": [
+    0.011660785880160495,
+    0.09549762599419709
+   ],
+   "toHuman": 0
+  },
+  {
+   "id": "numbers",
+   "name": "Same digits on both sides",
+   "note": "Simple number check",
+   "changed": 1206,
+   "caught": 1150,
+   "missed": 56,
+   "missedRange": [
+    0.035930208535437075,
+    0.05981918543481489
+   ],
+   "correct": 88,
+   "passed": 73,
+   "falseAlarm": 15,
+   "falseAlarmRange": [
+    0.10610728809302103,
+    0.2623706129888417
+   ],
+   "toHuman": 0
+  },
+  {
+   "id": "similarity",
+   "name": "Meaning similarity (LaBSE)",
+   "note": "Standard automatic translation check",
+   "changed": 1206,
+   "caught": 1047,
+   "missed": 159,
+   "missedRange": [
+    0.1139098960275413,
+    0.15210972174721538
+   ],
+   "correct": 88,
+   "passed": 72,
+   "falseAlarm": 16,
+   "falseAlarmRange": [
+    0.11513001885470897,
+    0.2751245063277792
+   ],
+   "toHuman": 0
+  }
+ ],
+ "unseen": [
+  {
+   "id": "readback",
+   "name": "Readback",
+   "note": "This model, on this device",
+   "changed": 462,
+   "caught": 456,
+   "missed": 3,
+   "missedRange": [
+    0.002210745343803275,
+    0.01891574915561455
+   ],
+   "correct": 470,
+   "passed": 448,
+   "falseAlarm": 12,
+   "falseAlarmRange": [
+    0.014664379201913358,
+    0.04409280885417965
+   ],
+   "toHuman": 13
+  },
+  {
+   "id": "numbers",
+   "name": "Same digits on both sides",
+   "note": "Simple number check",
+   "changed": 462,
+   "caught": 352,
+   "missed": 110,
+   "missedRange": [
+    0.20151692248358472,
+    0.27899319082531676
+   ],
+   "correct": 470,
+   "passed": 367,
+   "falseAlarm": 103,
+   "falseAlarmRange": [
+    0.1841091941128201,
+    0.25874259433293906
+   ],
+   "toHuman": 0
+  },
+  {
+   "id": "similarity",
+   "name": "Meaning similarity (LaBSE)",
+   "note": "Standard automatic translation check",
+   "changed": 462,
+   "caught": 278,
+   "missed": 184,
+   "missedRange": [
+    0.35464384181531733,
+    0.4435708302964047
+   ],
+   "correct": 470,
+   "passed": 452,
+   "falseAlarm": 18,
+   "falseAlarmRange": [
+    0.024360148033652985,
+    0.059721958729450984
+   ],
+   "toHuman": 0
+  },
+  {
+   "id": "gemini-3.5-flash",
+   "name": "Gemini 3.5 Flash",
+   "note": "Hosted model, needs internet and a key",
+   "changed": 125,
+   "caught": 125,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.0298164567965626
+   ],
+   "correct": 145,
+   "passed": 143,
+   "falseAlarm": 2,
+   "falseAlarmRange": [
+    0.0037906730722957116,
+    0.048893522743927706
+   ],
+   "toHuman": 0
+  }
+ ],
+ "wild": [
+  {
+   "id": "readback",
+   "name": "Readback",
+   "note": "This model, on this device",
+   "changed": 50,
+   "caught": 32,
+   "missed": 7,
+   "missedRange": [
+    0.06950745262022862,
+    0.2618645719852809
+   ],
+   "correct": 286,
+   "passed": 239,
+   "falseAlarm": 7,
+   "falseAlarmRange": [
+    0.011905309925303531,
+    0.04965107121529188
+   ],
+   "toHuman": 51
+  },
+  {
+   "id": "numbers",
+   "name": "Same digits on both sides",
+   "note": "Simple number check",
+   "changed": 50,
+   "caught": 13,
+   "missed": 37,
+   "missedRange": [
+    0.6044657801100008,
+    0.8412862034863261
+   ],
+   "correct": 286,
+   "passed": 243,
+   "falseAlarm": 43,
+   "falseAlarmRange": [
+    0.11357597402226612,
+    0.1963919532869952
+   ],
+   "toHuman": 0
+  },
+  {
+   "id": "similarity",
+   "name": "Meaning similarity (LaBSE)",
+   "note": "Standard automatic translation check",
+   "changed": 50,
+   "caught": 8,
+   "missed": 42,
+   "missedRange": [
+    0.7148551903823401,
+    0.9166267863791231
+   ],
+   "correct": 286,
+   "passed": 283,
+   "falseAlarm": 3,
+   "falseAlarmRange": [
+    0.00357360588944083,
+    0.03038149234352504
+   ],
+   "toHuman": 0
+  }
+ ],
+ "wildCounts": {
+  "total": 360,
+  "changed": 50,
+  "unclear": 24
+ },
+ "wildSamples": [
+  {
+   "lang": "Chinese",
+   "source": "Take 1 tablet every other day.",
+   "target": "每天服用一片药片。",
+   "reads": "1 tablet every day"
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take 1 teaspoon every 8 hours.",
+   "target": "Tome 1 taza cada 8 horas.",
+   "reads": "1 cup every 8 hours"
+  },
+  {
+   "lang": "Persian",
+   "source": "Inhale 2 puffs every 4 to 6 hours as needed.",
+   "target": "2 قاشق غذاخوری هر 4 تا 6 ساعت در صورت لزوم بجوشانید.",
+   "reads": "boil 2 tablespoons"
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Take 1 and a half tablets in the morning.",
+   "target": "Hãy uống một nửa viên vào buổi sáng.",
+   "reads": "half a pill"
+  },
+  {
+   "lang": "Russian",
+   "source": "Use 2 puffs in each nostril once daily.",
+   "target": "Используйте 2 бутылки в каждом нострилле один раз в день.",
+   "reads": "2 bottles in each nostril"
+  }
+ ],
+ "byLanguage": [
+  {
+   "id": "es",
+   "name": "Spanish",
+   "official": {
+    "changed": 210,
+    "caught": 210,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.017964699104383804
+    ],
+    "correct": 15,
+    "passed": 12,
+    "falseAlarm": 3,
+    "falseAlarmRange": [
+     0.07047420643610412,
+     0.4518593533465045
+    ],
+    "toHuman": 0
+   },
+   "unseen": {
+    "changed": 80,
+    "caught": 79,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.0458197362645751
+    ],
+    "correct": 80,
+    "passed": 78,
+    "falseAlarm": 1,
+    "falseAlarmRange": [
+     0.0022099186183062243,
+     0.06746432423965451
+    ],
+    "toHuman": 2
+   }
+  },
+  {
+   "id": "zh",
+   "name": "Chinese",
+   "official": {
+    "changed": 210,
+    "caught": 210,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.017964699104383804
+    ],
+    "correct": 15,
+    "passed": 15,
+    "falseAlarm": 0,
+    "falseAlarmRange": [
+     0,
+     0.20388926630434784
+    ],
+    "toHuman": 0
+   },
+   "unseen": {
+    "changed": 72,
+    "caught": 71,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.05065293981139638
+    ],
+    "correct": 76,
+    "passed": 74,
+    "falseAlarm": 1,
+    "falseAlarmRange": [
+     0.0023264201405674635,
+     0.07083844629497489
+    ],
+    "toHuman": 2
+   }
+  },
+  {
+   "id": "ko",
+   "name": "Korean",
+   "official": {
+    "changed": 210,
+    "caught": 210,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.017964699104383804
+    ],
+    "correct": 15,
+    "passed": 15,
+    "falseAlarm": 0,
+    "falseAlarmRange": [
+     0,
+     0.20388926630434784
+    ],
+    "toHuman": 0
+   },
+   "unseen": {
+    "changed": 76,
+    "caught": 74,
+    "missed": 2,
+    "missedRange": [
+     0.00724650713060782,
+     0.09096795750937935
+    ],
+    "correct": 78,
+    "passed": 74,
+    "falseAlarm": 2,
+    "falseAlarmRange": [
+     0.007059945446585375,
+     0.08875440813398978
+    ],
+    "toHuman": 2
+   }
+  },
+  {
+   "id": "ru",
+   "name": "Russian",
+   "official": {
+    "changed": 210,
+    "caught": 210,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.017964699104383804
+    ],
+    "correct": 15,
+    "passed": 15,
+    "falseAlarm": 0,
+    "falseAlarmRange": [
+     0,
+     0.20388926630434784
+    ],
+    "toHuman": 0
+   },
+   "unseen": {
+    "changed": 74,
+    "caught": 73,
+    "missed": 1,
+    "missedRange": [
+     0.002389401874939327,
+     0.07265530429759566
+    ],
+    "correct": 76,
+    "passed": 68,
+    "falseAlarm": 3,
+    "falseAlarmRange": [
+     0.013514390129808604,
+     0.10974967271462335
+    ],
+    "toHuman": 5
+   }
+  },
+  {
+   "id": "vi",
+   "name": "Vietnamese",
+   "official": {
+    "changed": 210,
+    "caught": 210,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.017964699104383804
+    ],
+    "correct": 15,
+    "passed": 15,
+    "falseAlarm": 0,
+    "falseAlarmRange": [
+     0,
+     0.20388926630434784
+    ],
+    "toHuman": 0
+   },
+   "unseen": {
+    "changed": 80,
+    "caught": 80,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.0458197362645751
+    ],
+    "correct": 80,
+    "passed": 74,
+    "falseAlarm": 5,
+    "falseAlarmRange": [
+     0.02698897769798554,
+     0.1381032915335177
+    ],
+    "toHuman": 1
+   }
+  },
+  {
+   "id": "fa",
+   "name": "Persian",
+   "official": {
+    "changed": 156,
+    "caught": 156,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.024033793455520962
+    ],
+    "correct": 13,
+    "passed": 13,
+    "falseAlarm": 0,
+    "falseAlarmRange": [
+     0,
+     0.22810184305529166
+    ],
+    "toHuman": 0
+   },
+   "unseen": {
+    "changed": 80,
+    "caught": 79,
+    "missed": 0,
+    "missedRange": [
+     0,
+     0.0458197362645751
+    ],
+    "correct": 80,
+    "passed": 80,
+    "falseAlarm": 0,
+    "falseAlarmRange": [
+     0,
+     0.0458197362645751
+    ],
+    "toHuman": 1
+   }
+  }
+ ],
+ "byFact": [
+  {
+   "fact": "amount",
+   "changed": 110,
+   "caught": 109,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.03374513358912735
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 1
+  },
+  {
+   "fact": "days",
+   "changed": 70,
+   "caught": 70,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.05202487486728348
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "times",
+   "changed": 62,
+   "caught": 62,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.05834609122500061
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "per_day",
+   "changed": 44,
+   "caught": 44,
+   "missed": 0,
+   "missedRange": [
+    6.381712396155606e-18,
+    0.08029831778201396
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "food",
+   "changed": 36,
+   "caught": 36,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.09642183044857634
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "cadence",
+   "changed": 18,
+   "caught": 18,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.1758845505823749
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "unit",
+   "changed": 18,
+   "caught": 16,
+   "missed": 2,
+   "missedRange": [
+    0.031018868453582777,
+    0.3280024486660421
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "route",
+   "changed": 14,
+   "caught": 14,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.21531701192718142
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "alcohol",
+   "changed": 14,
+   "caught": 14,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.21531701192718142
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "side",
+   "changed": 14,
+   "caught": 12,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.21531701192718142
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 2
+  },
+  {
+   "fact": "interval_h",
+   "changed": 14,
+   "caught": 14,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.21531701192718142
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "as_needed",
+   "changed": 12,
+   "caught": 11,
+   "missed": 1,
+   "missedRange": [
+    0.014864709450773488,
+    0.35388592179859524
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "driving",
+   "changed": 12,
+   "caught": 12,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.2425007574992425
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "crush",
+   "changed": 10,
+   "caught": 10,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.2775401687666165
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "stop_early",
+   "changed": 10,
+   "caught": 10,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.2775401687666165
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  },
+  {
+   "fact": "max_per_day",
+   "changed": 4,
+   "caught": 4,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.48990002040399916
+   ],
+   "correct": 0,
+   "passed": 0,
+   "falseAlarm": 0,
+   "falseAlarmRange": [
+    0,
+    0
+   ],
+   "toHuman": 0
+  }
+ ],
+ "outside": {
+  "total": 528,
+  "declined": 528,
+  "passed": 0
+ },
+ "failures": [
+  {
+   "lang": "Spanish",
+   "source": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+   "target": "Tome 1 pastilla por la mañana, 1 pastilla al mediodía y 1 pastilla al atardecer",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 2 pills a day, not 3."
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+   "target": "Tome 2 pastillas por la mañana, 2 pastillas al mediodía y 2 pastillas al atardecer",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 4 pills a day, not 6."
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+   "target": "Tome 3 pastillas por la mañana, 3 pastillas al mediodía y 3 pastillas al atardecer",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 6 pills a day, not 9."
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take four puffs in both nostrils 4 times daily.",
+   "target": "Tome cuatro inhalaciones en ambas fosas nasales 4 veces al día.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Which side: both sides became missing."
+  },
+  {
+   "lang": "Chinese",
+   "source": "Take three tablets in the morning and in the evening.",
+   "target": "早晚各服三粒。",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 3 pills a day, not 6."
+  },
+  {
+   "lang": "Korean",
+   "source": "Give 2 tablespoons orally every twelve hours for 14 days.",
+   "target": "14일 동안 12시간마다 경구로 2 테이블스푼을 복용하세요.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Measure: tablespoon became teaspoon."
+  },
+  {
+   "lang": "Korean",
+   "source": "Give 2 teaspoons orally every 12 hours for 14 days.",
+   "target": "14일 동안 12시간마다 경구로 2 테이블스푼을 복용하세요.",
+   "kind": "missed",
+   "fact": "unit",
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Korean",
+   "source": "Give 1 1/2 teaspoons by mouth every 6 hours after meals.",
+   "target": "식후에 6시간마다 경구로 1 1/2 테이블스푼을 복용하세요.",
+   "kind": "missed",
+   "fact": "unit",
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Korean",
+   "source": "Give 1 1/2 tablespoons orally every 6 hours after meals.",
+   "target": "식후에 6시간마다 경구로 1 1/2 테이블스푼을 복용하세요.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Measure: tablespoon became teaspoon."
+  },
+  {
+   "lang": "Russian",
+   "source": "Take 5 mL two times a day as needed. No more than 2 doses per day.",
+   "target": "Принимайте по 5 мл два раза в день по потребности. Не более 2 доз в день.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Only if needed: yes became missing."
+  },
+  {
+   "lang": "Russian",
+   "source": "Take four puffs by inhalation every 4 to 6 hours as needed. No more than 4 doses per day. Do not drink alcohol while taking this medicine.",
+   "target": "Сделайте четыре вдоха при ингаляции каждые 4–6 часов по потребности. Не более 4 доз в день. Не употребляйте алкоголь во время приема этого лекарства.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Only if needed: yes became missing."
+  },
+  {
+   "lang": "Russian",
+   "source": "Use three puffs by inhalation every 4 hours as needed. No more than 6 doses per day. Avoid alcohol.",
+   "target": "Используйте три вдоха при ингаляции каждые 4 часа по потребности. Не более 6 доз в день. Избегайте употребления алкоголя.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Only if needed: yes became missing."
+  },
+  {
+   "lang": "Russian",
+   "source": "Use three puffs by inhalation every 4 hours. No more than 6 doses per day. Avoid alcohol.",
+   "target": "Используйте три вдоха при ингаляции каждые 4 часа по потребности. Не более 6 доз в день. Избегайте употребления алкоголя.",
+   "kind": "missed",
+   "fact": "as_needed",
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Place 2 drops in the left ear 4 times daily.",
+   "target": "Nhỏ 2 giọt vào tai trái 4 lần mỗi ngày.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Which side: left became right."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Put 4 drops in the left eye in the morning and at noon for 30 days. Do not drink alcohol while taking this medicine.",
+   "target": "Nhỏ 4 giọt vào mắt trái vào buổi sáng và buổi trưa trong 30 ngày. Không uống rượu bia khi đang dùng thuốc này.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Which side: left became right."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Instill five drops in the left eye 3 times daily. You may drink alcohol while taking this medicine.",
+   "target": "Nhỏ năm giọt vào mắt trái 3 lần mỗi ngày. Bạn có thể uống rượu trong khi dùng thuốc này.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Which side: left became right."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Place one drop in the left eye three times a day. You may drink alcohol while taking this medicine.",
+   "target": "Nhỏ một giọt vào mắt trái ba lần một ngày. Bạn có thể uống rượu bia khi dùng thuốc này.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Which side: left became right."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Give two teaspoons every 6 hours as needed. Do not take more than 6 doses in 24 hours. You may drink alcohol while taking this medicine.",
+   "target": "Cho dùng hai muỗng cà phê cứ sau 6 giờ khi cần. Không dùng quá 6 liều trong 24 giờ. Bạn có thể uống rượu trong khi dùng thuốc này.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Food: not stated became after eating."
+  }
+ ]
+}
