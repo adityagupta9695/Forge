@@ -1,0 +1,1144 @@
+[
+ {
+  "id": "ca-es-01",
+  "lang": "es",
+  "direction": "01",
+  "english": "Take 1 pill at bedtime",
+  "text": "Tome 1 pastilla a la hora de acostarse",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-es-02",
+  "lang": "es",
+  "direction": "02",
+  "english": "Take 2 pills at bedtime",
+  "text": "Tome 2 pastillas a la hora de acostarse",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-es-03",
+  "lang": "es",
+  "direction": "03",
+  "english": "Take 3 pills at bedtime",
+  "text": "Tome 3 pastillas a la hora de acostarse",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-es-11",
+  "lang": "es",
+  "direction": "11",
+  "english": "Take 1 pill in the morning",
+  "text": "Tome 1 pastilla por la mañana",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1"
+  }
+ },
+ {
+  "id": "ca-es-12",
+  "lang": "es",
+  "direction": "12",
+  "english": "Take 2 pills in the morning",
+  "text": "Tome 2 pastillas por la mañana",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2"
+  }
+ },
+ {
+  "id": "ca-es-13",
+  "lang": "es",
+  "direction": "13",
+  "english": "Take 3 pills in the morning",
+  "text": "Tome 3 pastillas por la mañana",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3"
+  }
+ },
+ {
+  "id": "ca-es-21",
+  "lang": "es",
+  "direction": "21",
+  "english": "Take 1 pill in the morning and 1 pill at bedtime",
+  "text": "Tome 1 pastilla por la mañana y Tome 1 pastilla a la hora de acostarse",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-es-22",
+  "lang": "es",
+  "direction": "22",
+  "english": "Take 2 pills in the morning and 2 pills at bedtime",
+  "text": "Tome 2 pastillas por la mañana y Tome 2 pastillas a la hora de acostarse",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-es-23",
+  "lang": "es",
+  "direction": "23",
+  "english": "Take 3 pills in the morning and 3 pills at bedtime",
+  "text": "Tome 3 pastillas por la mañana y Tome 3 pastillas a la hora de acostarse",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-es-31",
+  "lang": "es",
+  "direction": "31",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+  "text": "Tome 1 pastilla por la mañana, 1 pastilla al mediodía y 1 pastilla al atardecer",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1"
+  }
+ },
+ {
+  "id": "ca-es-32",
+  "lang": "es",
+  "direction": "32",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+  "text": "Tome 2 pastillas por la mañana, 2 pastillas al mediodía y 2 pastillas al atardecer",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2"
+  }
+ },
+ {
+  "id": "ca-es-33",
+  "lang": "es",
+  "direction": "33",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+  "text": "Tome 3 pastillas por la mañana, 3 pastillas al mediodía y 3 pastillas al atardecer",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3"
+  }
+ },
+ {
+  "id": "ca-es-41",
+  "lang": "es",
+  "direction": "41",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill at bedtime",
+  "text": "Tome 1 pastilla por la mañana, 1 pastilla al mediodía, 1 pastilla a la hora de acostarse",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-es-42",
+  "lang": "es",
+  "direction": "42",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills at bedtime",
+  "text": "Tome 2 pastillas por la mañana, 2 pastillas al mediodía, 2 pastillas a la hora de acostarse",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-es-43",
+  "lang": "es",
+  "direction": "43",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills at bedtime",
+  "text": "Tome 3 pastillas por la mañana, 3 pastillas al mediodía, 3 pastillas a la hora de acostarse",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-zh-01",
+  "lang": "zh",
+  "direction": "01",
+  "english": "Take 1 pill at bedtime",
+  "text": "睡前服一粒藥丸",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-zh-02",
+  "lang": "zh",
+  "direction": "02",
+  "english": "Take 2 pills at bedtime",
+  "text": "睡前服兩粒藥丸",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-zh-03",
+  "lang": "zh",
+  "direction": "03",
+  "english": "Take 3 pills at bedtime",
+  "text": "睡前服三粒藥丸",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-zh-11",
+  "lang": "zh",
+  "direction": "11",
+  "english": "Take 1 pill in the morning",
+  "text": "早上服一粒藥丸",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1"
+  }
+ },
+ {
+  "id": "ca-zh-12",
+  "lang": "zh",
+  "direction": "12",
+  "english": "Take 2 pills in the morning",
+  "text": "早上服兩粒藥丸",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2"
+  }
+ },
+ {
+  "id": "ca-zh-13",
+  "lang": "zh",
+  "direction": "13",
+  "english": "Take 3 pills in the morning",
+  "text": "早上服三粒藥丸",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3"
+  }
+ },
+ {
+  "id": "ca-zh-21",
+  "lang": "zh",
+  "direction": "21",
+  "english": "Take 1 pill in the morning and 1 pill at bedtime",
+  "text": "早上服一粒藥丸和睡前服一粒藥丸",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-zh-22",
+  "lang": "zh",
+  "direction": "22",
+  "english": "Take 2 pills in the morning and 2 pills at bedtime",
+  "text": "早上服兩粒藥丸和睡前服兩粒藥丸",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-zh-23",
+  "lang": "zh",
+  "direction": "23",
+  "english": "Take 3 pills in the morning and 3 pills at bedtime",
+  "text": "早上服三粒藥丸和睡前服三粒藥丸",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-zh-31",
+  "lang": "zh",
+  "direction": "31",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+  "text": "早上服一粒藥丸中午服一粒藥丸和傍晚服一粒藥丸",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1"
+  }
+ },
+ {
+  "id": "ca-zh-32",
+  "lang": "zh",
+  "direction": "32",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+  "text": "早上服兩粒藥丸中午服兩粒藥丸和傍晚服兩粒藥丸",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2"
+  }
+ },
+ {
+  "id": "ca-zh-33",
+  "lang": "zh",
+  "direction": "33",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+  "text": "早上服三粒藥丸中午服三粒藥丸和傍晚服三粒藥丸",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3"
+  }
+ },
+ {
+  "id": "ca-zh-41",
+  "lang": "zh",
+  "direction": "41",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill at bedtime",
+  "text": "早上服一粒藥丸中午服一粒藥丸和睡前服一粒藥丸",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-zh-42",
+  "lang": "zh",
+  "direction": "42",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills at bedtime",
+  "text": "早上服兩粒藥丸中午服兩粒藥丸和睡前服兩粒藥丸",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-zh-43",
+  "lang": "zh",
+  "direction": "43",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills at bedtime",
+  "text": "早上服三粒藥丸中午服三粒藥丸和睡前服三粒藥丸",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-ko-01",
+  "lang": "ko",
+  "direction": "01",
+  "english": "Take 1 pill at bedtime",
+  "text": "취침 전 1 알을 복용하십시오",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-ko-02",
+  "lang": "ko",
+  "direction": "02",
+  "english": "Take 2 pills at bedtime",
+  "text": "취침 전 2 알을 복용하십시오",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-ko-03",
+  "lang": "ko",
+  "direction": "03",
+  "english": "Take 3 pills at bedtime",
+  "text": "취침 전 3 알을 복용하십시오",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-ko-11",
+  "lang": "ko",
+  "direction": "11",
+  "english": "Take 1 pill in the morning",
+  "text": "아침에 1 알을 복용하십시오",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1"
+  }
+ },
+ {
+  "id": "ca-ko-12",
+  "lang": "ko",
+  "direction": "12",
+  "english": "Take 2 pills in the morning",
+  "text": "아침에 2 알을 복용하십시오",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2"
+  }
+ },
+ {
+  "id": "ca-ko-13",
+  "lang": "ko",
+  "direction": "13",
+  "english": "Take 3 pills in the morning",
+  "text": "아침에 3 알을 복용하십시오",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3"
+  }
+ },
+ {
+  "id": "ca-ko-21",
+  "lang": "ko",
+  "direction": "21",
+  "english": "Take 1 pill in the morning and 1 pill at bedtime",
+  "text": "아침에 1 알 , 취침 전 1 알씩 복용하십시오",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-ko-22",
+  "lang": "ko",
+  "direction": "22",
+  "english": "Take 2 pills in the morning and 2 pills at bedtime",
+  "text": "아침에 2 알 , 취침 전 2 알씩 복용하십시오",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-ko-23",
+  "lang": "ko",
+  "direction": "23",
+  "english": "Take 3 pills in the morning and 3 pills at bedtime",
+  "text": "아침에 3 알 , 취침 전 3 알씩 복용하십시오",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-ko-31",
+  "lang": "ko",
+  "direction": "31",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+  "text": "아침에 1 알 , 정오에 1 알 , 저녁에 1 알씩 복용하십시오",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1"
+  }
+ },
+ {
+  "id": "ca-ko-32",
+  "lang": "ko",
+  "direction": "32",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+  "text": "아침에 2 알 , 정오에 2 알 , 저녁에 2 알씩 복용하십시오",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2"
+  }
+ },
+ {
+  "id": "ca-ko-33",
+  "lang": "ko",
+  "direction": "33",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+  "text": "아침에 3 알 , 정오에 3 알 , 저녁에 3 알씩 복용하십시오",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3"
+  }
+ },
+ {
+  "id": "ca-ko-41",
+  "lang": "ko",
+  "direction": "41",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill at bedtime",
+  "text": "아침에 1 알 , 정오에 1 알 , 취침 전 1 알씩 복용하십시오",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-ko-42",
+  "lang": "ko",
+  "direction": "42",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills at bedtime",
+  "text": "아침에 2 알 , 정오에 2 알 , 취침 전 2 알씩 복용하십시오",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-ko-43",
+  "lang": "ko",
+  "direction": "43",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills at bedtime",
+  "text": "아침에 3 알 , 정오에 3 알 , 취침 전 3 알씩 복용하십시오",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-ru-01",
+  "lang": "ru",
+  "direction": "01",
+  "english": "Take 1 pill at bedtime",
+  "text": "Принимать по 1 таблетке перед сном",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-ru-02",
+  "lang": "ru",
+  "direction": "02",
+  "english": "Take 2 pills at bedtime",
+  "text": "Принимать по 2 таблетки перед сном",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-ru-03",
+  "lang": "ru",
+  "direction": "03",
+  "english": "Take 3 pills at bedtime",
+  "text": "Принимать по 3 таблетки перед сном",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-ru-11",
+  "lang": "ru",
+  "direction": "11",
+  "english": "Take 1 pill in the morning",
+  "text": "Принимать по 1 таблетке утром",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1"
+  }
+ },
+ {
+  "id": "ca-ru-12",
+  "lang": "ru",
+  "direction": "12",
+  "english": "Take 2 pills in the morning",
+  "text": "Принимать по 2 таблетки утром",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2"
+  }
+ },
+ {
+  "id": "ca-ru-13",
+  "lang": "ru",
+  "direction": "13",
+  "english": "Take 3 pills in the morning",
+  "text": "Принимать по 3 таблетки утром",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3"
+  }
+ },
+ {
+  "id": "ca-ru-21",
+  "lang": "ru",
+  "direction": "21",
+  "english": "Take 1 pill in the morning and 1 pill at bedtime",
+  "text": "Принимать по 1 таблетке утром и по 1 таблетке перед сном",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-ru-22",
+  "lang": "ru",
+  "direction": "22",
+  "english": "Take 2 pills in the morning and 2 pills at bedtime",
+  "text": "Принимать по 2 таблетки утром и по 2 таблетки перед сном",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-ru-23",
+  "lang": "ru",
+  "direction": "23",
+  "english": "Take 3 pills in the morning and 3 pills at bedtime",
+  "text": "Принимать по 3 таблетки утром и по 3 таблетки перед сном",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-ru-31",
+  "lang": "ru",
+  "direction": "31",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+  "text": "Принимать по 1 таблетке утром, по 1 таблетке в полдень и по 1 таблетке вечером",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1"
+  }
+ },
+ {
+  "id": "ca-ru-32",
+  "lang": "ru",
+  "direction": "32",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+  "text": "Принимать по 2 таблетки утром, по 2 таблетки в полдень и по 2 таблетки вечером",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2"
+  }
+ },
+ {
+  "id": "ca-ru-33",
+  "lang": "ru",
+  "direction": "33",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+  "text": "Принимать по 3 таблетки утром, по 3 таблетки в полдень и по 3 таблетки вечером",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3"
+  }
+ },
+ {
+  "id": "ca-ru-41",
+  "lang": "ru",
+  "direction": "41",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill at bedtime",
+  "text": "Принимать по 1 таблетке утром, по 1 таблетке в полдень, по 1 таблетке перед сном",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-ru-42",
+  "lang": "ru",
+  "direction": "42",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills at bedtime",
+  "text": "Принимать по 2 таблетки утром, по 2 таблетки в полдень, по 2 таблетки перед сном",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-ru-43",
+  "lang": "ru",
+  "direction": "43",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills at bedtime",
+  "text": "Принимать по 3 таблетки утром, по 3 таблетки в полдень, по 3 таблетки перед сном",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-vi-01",
+  "lang": "vi",
+  "direction": "01",
+  "english": "Take 1 pill at bedtime",
+  "text": "Uống 1 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-vi-02",
+  "lang": "vi",
+  "direction": "02",
+  "english": "Take 2 pills at bedtime",
+  "text": "Uống 2 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-vi-03",
+  "lang": "vi",
+  "direction": "03",
+  "english": "Take 3 pills at bedtime",
+  "text": "Uống 3 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-vi-11",
+  "lang": "vi",
+  "direction": "11",
+  "english": "Take 1 pill in the morning",
+  "text": "Uống 1 viên vào buổi sáng",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1"
+  }
+ },
+ {
+  "id": "ca-vi-12",
+  "lang": "vi",
+  "direction": "12",
+  "english": "Take 2 pills in the morning",
+  "text": "Uống 2 viên vào buổi sáng",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2"
+  }
+ },
+ {
+  "id": "ca-vi-13",
+  "lang": "vi",
+  "direction": "13",
+  "english": "Take 3 pills in the morning",
+  "text": "Uống 3 viên vào buổi sáng",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3"
+  }
+ },
+ {
+  "id": "ca-vi-21",
+  "lang": "vi",
+  "direction": "21",
+  "english": "Take 1 pill in the morning and 1 pill at bedtime",
+  "text": "Uống 1 viên vào buổi sáng và 1 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-vi-22",
+  "lang": "vi",
+  "direction": "22",
+  "english": "Take 2 pills in the morning and 2 pills at bedtime",
+  "text": "Uống 2 viên vào buổi sáng và 2 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-vi-23",
+  "lang": "vi",
+  "direction": "23",
+  "english": "Take 3 pills in the morning and 3 pills at bedtime",
+  "text": "Uống 3 viên vào buổi sáng và 3 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-vi-31",
+  "lang": "vi",
+  "direction": "31",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+  "text": "Uống 1 viên vào buổi sáng, 1 viên vào buổi trưa, và 1 viên vào buổi tối",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1"
+  }
+ },
+ {
+  "id": "ca-vi-32",
+  "lang": "vi",
+  "direction": "32",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+  "text": "Uống 2 viên vào buổi sáng, 2 viên vào buổi trưa, và 2 viên vào buổi tối",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2"
+  }
+ },
+ {
+  "id": "ca-vi-33",
+  "lang": "vi",
+  "direction": "33",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+  "text": "Uống 3 viên vào buổi sáng, 3 viên vào buổi trưa, và 3 viên vào buổi tối",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3"
+  }
+ },
+ {
+  "id": "ca-vi-41",
+  "lang": "vi",
+  "direction": "41",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill at bedtime",
+  "text": "Uống 1 viên vào buổi sáng, 1 viên vào buổi trưa, và 1 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-vi-42",
+  "lang": "vi",
+  "direction": "42",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills at bedtime",
+  "text": "Uống 2 viên vào buổi sáng, 2 viên vào buổi trưa, và 2 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-vi-43",
+  "lang": "vi",
+  "direction": "43",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills at bedtime",
+  "text": "Uống 3 viên vào buổi sáng, 3 viên vào buổi trưa, và 3 viên trước khi đi ngủ",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-fa-01",
+  "lang": "fa",
+  "direction": "01",
+  "english": "Take 1 pill at bedtime",
+  "text": "وقت خواب 1 قرص مصرف کنید",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-fa-02",
+  "lang": "fa",
+  "direction": "02",
+  "english": "Take 2 pills at bedtime",
+  "text": "وقت خواب 2 قرص مصرف کنید",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-fa-03",
+  "lang": "fa",
+  "direction": "03",
+  "english": "Take 3 pills at bedtime",
+  "text": "وقت خواب 3 قرص مصرف کنید",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-fa-11",
+  "lang": "fa",
+  "direction": "11",
+  "english": "Take 1 pill in the morning",
+  "text": "صبح‌ها 1 قرص مصرف کنید",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1"
+  }
+ },
+ {
+  "id": "ca-fa-12",
+  "lang": "fa",
+  "direction": "12",
+  "english": "Take 2 pills in the morning",
+  "text": "صبح‌ها 2 قرص مصرف کنید",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2"
+  }
+ },
+ {
+  "id": "ca-fa-13",
+  "lang": "fa",
+  "direction": "13",
+  "english": "Take 3 pills in the morning",
+  "text": "صبح‌ها 3 قرص مصرف کنید",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3"
+  }
+ },
+ {
+  "id": "ca-fa-21",
+  "lang": "fa",
+  "direction": "21",
+  "english": "Take 1 pill in the morning and 1 pill at bedtime",
+  "text": "1 قرص صبح و 1 قرص وقت خواب مصرف کنید",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "bedtime": "1"
+  }
+ },
+ {
+  "id": "ca-fa-22",
+  "lang": "fa",
+  "direction": "22",
+  "english": "Take 2 pills in the morning and 2 pills at bedtime",
+  "text": "2 قرص صبح و 2 قرص وقت خواب مصرف کنید",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "bedtime": "2"
+  }
+ },
+ {
+  "id": "ca-fa-23",
+  "lang": "fa",
+  "direction": "23",
+  "english": "Take 3 pills in the morning and 3 pills at bedtime",
+  "text": "3 قرص صبح و 3 قرص وقت خواب مصرف کنید",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "3"
+  }
+ },
+ {
+  "id": "ca-fa-31",
+  "lang": "fa",
+  "direction": "31",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+  "text": "1 قرص صبح، 1 قرص ظهر و 1 قرص شب مصرف کنید",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1"
+  }
+ },
+ {
+  "id": "ca-fa-32",
+  "lang": "fa",
+  "direction": "32",
+  "english": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+  "text": "2 قرص صبح، 2 قرص ظهر و 2 قرص شب مصرف کنید",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2"
+  }
+ },
+ {
+  "id": "ca-fa-33",
+  "lang": "fa",
+  "direction": "33",
+  "english": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+  "text": "3 قرص صبح، 3 قرص ظهر و 3 قرص شب مصرف کنید",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3"
+  }
+ },
+ {
+  "id": "ca-fa-41",
+  "lang": "fa",
+  "direction": "41",
+  "english": "Take 1 pill in the morning, 1 pill at noon and 1 pill at bedtime",
+  "text": "1 قرص صبح، 1 قرص ظهر و 1 قرص وقت خواب مصرف کنید",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "bedtime": "1"
+  }
+ }
+]
