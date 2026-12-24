@@ -44,6 +44,8 @@ export interface Report {
   findings: Finding[];
   source: Reading;
   target: Reading;
+  /** Numbers or words on either side that the form has no line for. When there are any, the readings are incomplete. */
+  unread: string[];
   /** Weakest confidence over every fact in both readings. */
   floor: number;
 }

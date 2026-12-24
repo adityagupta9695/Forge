@@ -4,9 +4,9 @@ interface Score { changed: number; caught: number; missed: number; correct: numb
 interface Row extends Score { id: string; name: string; note: string }
 interface Results {
   model: { parameters: number; bytes: number; msMedian: number };
-  official: Row[]; unseen: Row[]; wild: Row[];
-  wildCounts: { total: number; changed: number; unclear: number };
-  wildSamples: { lang: string; source: string; target: string; reads: string }[];
+  official: Row[]; unseen: Row[]; wild: Row[]; fresh: Row[];
+  translated: { directions: number; total: number; changed: number; unclear: number };
+  samples: { lang: string; source: string; target: string; reads: string }[];
   byLanguage: { id: string; name: string; official: Score; unseen: Score }[];
   outside: { total: number; declined: number; passed: number };
   failures: { lang: string; source: string; target: string; kind: string; fact: string | null; said: string }[];
@@ -54,7 +54,7 @@ export function Evidence() {
   const varied = (kind: string, n: number) =>
     results.failures.filter((f, i, all) => f.kind === kind && all.findIndex((g) => g.kind === kind && g.lang === f.lang) === i).slice(0, n);
   const missed = varied("missed", 3), alarms = varied("false alarm", 3);
-  const { wildCounts: w } = results;
+  const { translated: w } = results;
   const clear = w.total - w.unclear;
   return (
     <section className="evidence" id="evidence">
@@ -70,13 +70,14 @@ export function Evidence() {
       <p className="lead">California’s pharmacy board publishes 15 standard directions translated by people. Each was checked against every other in the same language. None of these schedules appear in training.</p>
       <ScoreTable rows={results.official} caption="Official translations, California State Board of Pharmacy" />
       <h3>On a real translator, with no planted errors</h3>
-      <p className="lead">60 common directions went through M2M100, a free translation model, in six languages. Of the {clear} results with a clear meaning, {w.changed} changed what the patient would do. That is 1 in {Math.round(clear / w.changed)}.</p>
+      <p className="lead">{w.directions} everyday directions went through M2M100, a free translation model, in six languages. Of the {clear} results with a clear meaning, {w.changed} changed what the patient would do. That is 1 in {Math.round(clear / w.changed)}.</p>
       <ul className="failures means">
-        {results.wildSamples.map((s) => (
+        {results.samples.map((s) => (
           <li key={s.target}><b>{s.lang}: “{s.reads}”</b><span>{s.source}</span><span dir="auto">{s.target}</span></li>
         ))}
       </ul>
-      <ScoreTable rows={results.wild} caption="Unedited M2M100 output, judged line by line by the project, not by certified translators" />
+      <p className="lead">The scores below use the {results.fresh[0].changed + results.fresh[0].correct} clear results that were judged before Readback saw any of them. Real mistakes are messier than planted ones, and this is where it has the most room to improve.</p>
+      <ScoreTable rows={results.fresh} caption="Unedited M2M100 output, judged line by line by the project, not by certified translators" />
       <h3>By language</h3>
       <div className="scroll" tabIndex={0} role="region" aria-label="Results by language">
         <table className="sheet">

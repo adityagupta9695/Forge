@@ -1,3 +1,4 @@
+import { unread } from "./numbers.ts";
 import { ruleFindings } from "./rules.ts";
 import { TIMES, dailyTotal, timesPerDay } from "./schedule.ts";
 import type { Finding, Meta, Reading, Report, Severity, Slots } from "./types.ts";
@@ -104,13 +105,19 @@ export function differences(a: Reading, b: Reading): Finding[] {
 export function judge(source: Reading, target: Reading, meta: Meta): Report {
   const rules = ruleFindings(source.text, target.text);
   const cup = rules.some((f) => f.id === "cup");
-  const all = [...rules, ...differences(source, target).filter((f) => !(cup && f.id === "unit"))];
+  const oddA = unread(source), oddB = unread(target);
+  if (oddA.length && oddB.length && oddA.join() !== oddB.join()) {
+    rules.push({ id: "number", severity: "critical", label: "Number", prescribed: oddA.join(", "), patient: oddB.join(", "), confidence: 1, slots: [], words: oddB });
+  }
+  const odd = [...new Set([...oddA, ...oddB])];
+  // If a side was not fully read, its amounts and times are nearest guesses. Only the exact rules can be trusted.
+  const all = odd.length ? rules : [...rules, ...differences(source, target).filter((f) => !(cup && f.id === "unit"))];
   const order = { critical: 0, serious: 1, note: 2 };
   all.sort((x, y) => order[x.severity] - order[y.severity] || y.confidence - x.confidence);
   const real = all.filter((f) => f.severity !== "note");
   const certain = real.filter((f) => f.confidence >= meta.mismatchFloor);
   const floor = Math.min(...Object.values(source.confidence), ...Object.values(target.confidence));
-  const base = { findings: all, source, target, floor };
+  const base = { findings: all, source, target, floor, unread: odd };
   const a = dailyTotal(source.slots), b = dailyTotal(target.slots);
 
   if (source.scope < meta.scopeFloor || target.scope < meta.scopeFloor) {
@@ -129,6 +136,7 @@ export function judge(source: Reading, target: Reading, meta: Meta): Report {
       reason: `${certain.length === 1 ? "One fact" : `${certain.length} facts`} changed between the prescription and the translation.`,
     };
   }
+  if (odd.length) return { ...base, verdict: "unsure", headline: "Send this one to a translator.", reason: `Readback has no line on its form for “${odd.join("”, “")}”, so it won’t guess.` };
   if (real.length) return { ...base, verdict: "unsure", headline: "Something may have changed.", reason: "Readback saw a possible difference but is not sure enough to call it. Ask a translator." };
   if (floor < meta.matchFloor) return { ...base, verdict: "unsure", headline: "Probably fine, but not certain.", reason: "No difference found, but part of the text was hard to read. Ask a translator." };
   return { ...base, verdict: "match", headline: "The translation says the same thing.", reason: "Every fact Readback checks came back the same." };

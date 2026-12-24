@@ -14,9 +14,13 @@ const LEFTOVER = new Set(
    "morning evening drops drop eye ear puff puffs teaspoon tablespoon weekly week day days times apply skin until finished " +
    "alcohol-free drink crush chew").split(" "));
 
-function western(t: string): string {
+/** NFKC text with Persian and Arabic digits written as 0 to 9. */
+export function western(t: string): string {
   return clean(t).replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0)).replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660));
 }
+
+/** Printed strengths. "Units" are left out because they are how much to take, as with insulin. */
+export const STRENGTH_RE = new RegExp(`\\d+(?:[.,]\\d+)?\\s*(?:${STRENGTH.filter(([u]) => u !== "units").map(([, p]) => p).join("|")})(?![\\p{L}])`, "giu");
 
 export function strengths(text: string): string[] {
   const t = western(text);

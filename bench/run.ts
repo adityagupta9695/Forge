@@ -10,7 +10,7 @@ const sets = json<Record<string, Pair[]>>("data/pairs.json");
 type Votes = Record<string, Verdict>;
 const readback: Votes = {};
 const detail = new Map<string, string>();
-for (const name of ["official", "unseen", "scope"]) {
+for (const name of ["official", "unseen", "wild", "fresh", "scope"]) {
   const map = await readAll(reader, sets[name]);
   for (const p of sets[name]) {
     const r = judge(map.get(p.source)!, map.get(p.target)!, reader.meta);
@@ -52,14 +52,18 @@ const table = (set: string) => methods.filter((m) => sets[set].some((p) => m.vot
 const facts = [...new Set(sets.unseen.map((p) => p.fact).filter(Boolean))] as string[];
 const meta = json<{ parameters: number; bytes: number; devExact: number }>("public/model/meta.json");
 const outside = sets.scope;
+interface Judged { id: string; lang: string; source: string; target: string; label: string; reads_as?: string }
+const translated = [...json<Judged[]>("data/mt_wild.json"), ...json<Judged[]>("data/mt_fresh.json")];
 const results = {
   model: { parameters: meta.parameters, bytes: statSync(`${root}public/model/reader.onnx`).size, msMedian: Math.round(times[30]) },
-  official: table("official"), unseen: table("unseen"),
+  official: table("official"), unseen: table("unseen"), wild: table("wild"), fresh: table("fresh"),
+  translated: { directions: new Set(translated.map((w) => w.source)).size, total: translated.length, changed: translated.filter((w) => w.label === "changed").length, unclear: translated.filter((w) => w.label === "unclear").length },
+  samples: ["w64", "w29", "f105", "w324", "f153"].map((id) => translated.find((w) => w.id === id)!).map((w) => ({ lang: LANG[w.lang], source: w.source, target: w.target, reads: w.reads_as })),
   byLanguage: Object.entries(LANG).map(([id, name]) => ({
     id, name, official: score(sets.official.filter((p) => p.lang === id), readback), unseen: score(sets.unseen.filter((p) => p.lang === id), readback) })),
   byFact: facts.map((f) => ({ fact: f, ...score(sets.unseen.filter((p) => p.fact === f), readback) })).sort((a, b) => b.changed - a.changed),
   outside: { total: outside.length, declined: outside.filter((p) => readback[p.id] === "unsure").length, passed: outside.filter((p) => readback[p.id] === "match").length },
-  failures: [...sets.official, ...sets.unseen].filter((p) => (p.same ? readback[p.id] === "mismatch" : readback[p.id] === "match"))
+  failures: [...sets.fresh, ...sets.unseen, ...sets.official].filter((p) => (p.same ? readback[p.id] === "mismatch" : readback[p.id] === "match"))
     .map((p) => ({ lang: LANG[p.lang], source: p.source, target: p.target, kind: p.same ? "false alarm" : "missed", fact: p.fact ?? null, said: detail.get(p.id) })),
 };
 mkdirSync(`${root}src/data`, { recursive: true });
@@ -82,6 +86,19 @@ ${md(results.official)}
 
 ${md(results.unseen)}
 
+## Real machine translations, no planted errors
+
+Unedited M2M100 output for ${results.translated.directions} everyday directions in six languages, judged line by line with AI help and not by certified translators.
+Of ${results.translated.total - results.translated.unclear} clear results, ${results.translated.changed} changed what a patient would do.
+
+Round 2 is the clean test: its judgements were committed before the reader saw it, and nothing was tuned on it.
+
+${md(results.fresh)}
+
+Round 1 was read while building. The teaspoon-to-cup rule, the missing-unit rule and extra "every day" wording came from it, so treat it as development data.
+
+${md(results.wild)}
+
 ## By language (Readback, unseen directions)
 
 | Language | Caught | Let through | Wrongly rejected | Sent to a person |
@@ -95,5 +112,5 @@ ${results.outside.declined} of ${results.outside.total} health texts that are no
 console.log(readBack());
 function readBack() {
   const f = (r: ReturnType<typeof table>[number]) => `${r.name.padEnd(26)} caught ${pct(r.caught, r.changed)} missed ${r.missed}/${r.changed} falseAlarm ${r.falseAlarm}/${r.correct} human ${pct(r.toHuman, r.changed + r.correct)}`;
-  return ["OFFICIAL", ...results.official.map(f), "UNSEEN", ...results.unseen.map(f), ...results.byLanguage.map((l) => `  ${l.name.padEnd(11)} official missed ${l.official.missed} fa ${l.official.falseAlarm} human ${l.official.toHuman} | unseen missed ${l.unseen.missed}/${l.unseen.changed} fa ${l.unseen.falseAlarm}/${l.unseen.correct} human ${l.unseen.toHuman}`), `OUTSIDE declined ${results.outside.declined}/${results.outside.total} passed ${results.outside.passed}`, `median ${results.model.msMedian} ms, ${(results.model.bytes / 1e6).toFixed(1)} MB`, `failures ${results.failures.length}`].join("\n");
+  return ["OFFICIAL", ...results.official.map(f), "UNSEEN", ...results.unseen.map(f), "ROUND 1", ...results.wild.map(f), "ROUND 2", ...results.fresh.map(f), ...results.byLanguage.map((l) => `  ${l.name.padEnd(11)} official missed ${l.official.missed} fa ${l.official.falseAlarm} human ${l.official.toHuman} | unseen missed ${l.unseen.missed}/${l.unseen.changed} fa ${l.unseen.falseAlarm}/${l.unseen.correct} human ${l.unseen.toHuman}`), `OUTSIDE declined ${results.outside.declined}/${results.outside.total} passed ${results.outside.passed}`, `median ${results.model.msMedian} ms, ${(results.model.bytes / 1e6).toFixed(1)} MB`, `failures ${results.failures.length}`].join("\n");
 }
