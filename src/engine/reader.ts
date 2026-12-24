@@ -7,6 +7,8 @@ type OrtModule = Pick<typeof Ort, "Tensor" | "InferenceSession">;
 
 export class Reader {
   private names: string[];
+  /** Full log-probabilities, kept beside each reading so reports stay plain data that a worker can send. */
+  private tables = new WeakMap<Reading, Record<string, number[]>>();
   private constructor(private ort: OrtModule, private session: Ort.InferenceSession, private tok: Tokenizer, readonly meta: Meta) {
     this.names = Object.keys(meta.slots);
   }
@@ -43,11 +45,14 @@ export class Reader {
         confidence[name] = 1 / sum;
         table[name] = row.map((x) => x - top - Math.log(sum));
       }
-      return {
-        text: clean(text), slots, confidence, scope: 1 / (1 + Math.exp(-scope[r])),
-        logp: (slot, value) => table[slot][this.meta.slots[slot].indexOf(value)],
-      };
+      const reading = { text: clean(text), slots, confidence, scope: 1 / (1 + Math.exp(-scope[r])) };
+      this.tables.set(reading, table);
+      return reading;
     });
+  }
+
+  private logp(r: Reading, slot: string, value: string): number {
+    return this.tables.get(r)![slot][this.meta.slots[slot].indexOf(value)];
   }
 
   async check(source: string, target: string, explain = true): Promise<Report> {
@@ -73,12 +78,12 @@ export class Reader {
       const facts = f.id === "frequency" ? ["per_day", "interval_h", "cadence"] : f.slots;
       const slots = facts.filter((s) => now.slots[s] !== "none");
       if (!slots.length) continue;
-      const drop = readings.map((r) => Math.max(...slots.map((s) => now.logp!(s, now.slots[s]) - r.logp!(s, now.slots[s]))));
+      const drop = readings.map((r) => Math.max(...slots.map((s) => this.logp(now, s, now.slots[s]) - this.logp(r, s, now.slots[s]))));
       const best = Math.max(...drop);
       if (best < 0.7) continue;
       const cause = words.filter((_, i) => drop[i] > Math.max(0.7, best * 0.45)).slice(0, 6);
       if (cause.length > 1) {
-        const alone = (await this.read(cause.map((w) => w.text))).map((r) => Math.max(...slots.map((s) => r.logp!(s, now.slots[s]))));
+        const alone = (await this.read(cause.map((w) => w.text))).map((r) => Math.max(...slots.map((s) => this.logp(r, s, now.slots[s]))));
         f.words = [cause[alone.indexOf(Math.max(...alone))].text];
       } else f.words = [cause[0].text];
     }

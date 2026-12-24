@@ -25,11 +25,17 @@ function Stack({ n, unit, at }: { n: number; unit: string; at: number }) {
 const noun = (unit: string, n: number) => {
   if (unit === "none") return n === 1 ? "dose" : "doses";
   if (unit === "ml") return "mL";
-  const one = unit === "pill" ? "tablet" : unit;
+  const one = unit;
   return n <= 1 ? one : one === "patch" ? "patches" : `${one}s`;
 };
 
-export function Strip({ slots, side, title, compact }: { slots: Slots; side: "prescribed" | "patient"; title: string; compact?: boolean }) {
+export const skipsDays = (slots: Slots) => !week(slots).every(Boolean);
+
+/** How tall the tallest stack is, so two strips side by side can share one height. */
+export const rows = (slots: Slots) =>
+  Math.max(1, ...day(slots).map((d) => (["ml", "teaspoon", "tablespoon", "puff"].includes(slots.unit) || d.units > 5 ? 2.4 : Math.ceil(d.units))));
+
+export function Strip({ slots, side, title, tall, showWeek }: { slots: Slots; side: "prescribed" | "patient"; title: string; tall?: number; showWeek?: boolean }) {
   const doses = day(slots);
   const total = dailyTotal(slots);
   const days = week(slots);
@@ -37,9 +43,9 @@ export function Strip({ slots, side, title, compact }: { slots: Slots; side: "pr
   const summary = total === null || total === 0 ? "No schedule stated"
     : `${say(String(total))} ${noun(slots.unit, total)} ${everyDay ? "a day" : "on each dose day"}${slots.as_needed === "yes" ? ", at most, if needed" : ""}`;
   return (
-    <div className={`strip ${side}${compact ? " compact" : ""}`}>
+    <div className={`strip ${side}`}>
       <div className="strip-head"><span>{title}</span><strong>{summary}</strong></div>
-      <div className="track" role="img" aria-label={`${title}: ${summary}`}>
+      <div className="track" style={{ "--rows": tall ?? rows(slots) } as React.CSSProperties} role="img" aria-label={`${title}: ${summary}`}>
         {HOURS.map(([label, h]) => <span key={h} className="tick" style={{ left: `${(h / 24) * 100}%` }}><i>{label}</i></span>)}
         {doses.map((d, i) => (
           <span key={`${i}-${d.hour}-${d.units}-${doses.length}`} className="dose" style={{ left: `${(d.hour / 24) * 100}%` }}>
@@ -47,7 +53,7 @@ export function Strip({ slots, side, title, compact }: { slots: Slots; side: "pr
           </span>
         ))}
       </div>
-      {!everyDay && (
+      {(showWeek ?? !everyDay) && total !== null && (
         <div className="week" role="img" aria-label={`${days.filter(Boolean).length} of 7 days`}>
           {DAYS.map((d, i) => <span key={d} className={days[i] ? "on" : ""}>{d}</span>)}
         </div>

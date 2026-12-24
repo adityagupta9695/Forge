@@ -1,6 +1,8 @@
 import { Batch } from "./Batch.tsx";
 import { Bench } from "./Bench.tsx";
+import { Evidence } from "./Evidence.tsx";
 import { Hero } from "./Hero.tsx";
+import { How } from "./How.tsx";
 
 export const REPO = "https://github.com/adityagupta9695/Forge";
 
@@ -24,7 +26,13 @@ export function App() {
         <Hero />
         <Bench />
         <Batch />
+        <Evidence />
+        <How />
       </main>
+      <footer>
+        <p>Readback is a research prototype. A qualified translator should confirm any label before a patient uses it.</p>
+        <p>Built by Aditya Gupta. <a href={REPO}>Code, data and full benchmark</a></p>
+      </footer>
     </>
   );
 }

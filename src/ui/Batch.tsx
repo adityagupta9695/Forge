@@ -18,7 +18,7 @@ export function Batch() {
 
   const check = async (input: string) => {
     const pairs = parsePairs(input);
-    if (!pairs.length) { setMessage("No pairs found. Use two columns: the original direction, then its translation."); setRows([]); return; }
+    if (!pairs.length) { setMessage(input.trim() ? "No pairs found. Use two columns: the original direction, then its translation." : "Paste some rows first, or use the sample sheet."); setRows([]); return; }
     const mine = ++run.current;
     const some = pairs.slice(0, LIMIT);
     setMessage(pairs.length > LIMIT ? `Checking the first ${LIMIT} of ${pairs.length} rows.` : "");
@@ -54,7 +54,7 @@ export function Batch() {
         <textarea aria-label="Original and translation, one pair per line" value={text} onChange={(e) => setText(e.target.value)} rows={5} spellCheck={false}
           placeholder={"Take 1 tablet once a day.,Tome 1 tableta una vez al día.\nTake 2 capsules at bedtime.,Принимать по 2 капсулы перед сном."} />
         <div className="actions">
-          <button className="button" onClick={() => check(text)} disabled={!text.trim() || !!progress}>Check all rows</button>
+          <button className="button" onClick={() => check(text)} disabled={!!progress}>Check all rows</button>
           <button className="quiet" onClick={() => file.current?.click()}>Open a CSV</button>
           <button className="quiet" onClick={() => load(SHEET)}>Use a sample sheet</button>
           <input ref={file} type="file" accept=".csv,.tsv,.txt,text/csv" hidden onChange={async (e) => {

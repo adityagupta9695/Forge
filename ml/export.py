@@ -5,6 +5,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import random
 
@@ -105,7 +106,7 @@ def main() -> None:
         return -np.log(p[np.arange(len(dev))[:, None], off + want] + 1e-9).mean()
 
     temp = min(np.arange(0.4, 2.6, 0.05), key=nll)
-    meta = {"file": "reader.onnx", "bytes": target.stat().st_size, "slots": SLOTS, "temperature": round(float(temp), 2),
+    meta = {"file": "reader.onnx", "version": hashlib.sha256(target.read_bytes()).hexdigest()[:10], "bytes": target.stat().st_size, "slots": SLOTS, "temperature": round(float(temp), 2),
             "matchFloor": 0.5, "mismatchFloor": 0.5, "scopeFloor": 0.5, "languages": LANGS,
             "devExact": round(acc, 4), "parameters": sum(p.numel() for p in model.parameters())}
     (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")

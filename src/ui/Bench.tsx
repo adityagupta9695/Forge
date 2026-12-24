@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import type { Finding, Report, Verdict } from "../engine/types.ts";
 import { EXAMPLES } from "./examples.ts";
 import { Label } from "./Label.tsx";
-import { Strip } from "./Strip.tsx";
+import { rows, skipsDays, Strip } from "./Strip.tsx";
 import { useCheck, useStatus, type Checked } from "./useReader.ts";
 
 export const VERDICT: Record<Verdict, string> = { mismatch: "Do not use", unsure: "Ask a translator", match: "Matches" };
@@ -53,6 +53,8 @@ function Result({ checked, busy }: { checked: Checked; busy: boolean }) {
     setCopied(true);
     setTimeout(() => setCopied(false), 1800);
   };
+  const tall = Math.max(rows(r.source.slots), rows(r.target.slots));
+  const weekly = skipsDays(r.source.slots) || skipsDays(r.target.slots);
   const readable = r.verdict !== "unsure" || r.floor > 0.5;
   return (
     <div className={`result ${r.verdict}${busy ? " busy" : ""}`} aria-live="polite">
@@ -63,8 +65,8 @@ function Result({ checked, busy }: { checked: Checked; busy: boolean }) {
       </div>
       {readable && (
         <div className="strips">
-          <Strip slots={r.source.slots} side="prescribed" title="As prescribed" />
-          <Strip slots={r.target.slots} side="patient" title="As the patient will read it" />
+          <Strip slots={r.source.slots} side="prescribed" title="As prescribed" tall={tall} showWeek={weekly} />
+          <Strip slots={r.target.slots} side="patient" title="As the patient will read it" tall={tall} showWeek={weekly} />
         </div>
       )}
       <Facts findings={r.findings} />
@@ -80,7 +82,8 @@ export function Bench() {
   const [pick, setPick] = useState(0);
   const [source, setSource] = useState(EXAMPLES[0].source);
   const [target, setTarget] = useState(EXAMPLES[0].target);
-  const { result, busy } = useCheck(source, target);
+  const { result, busy, problem } = useCheck(source, target);
+  const status = useStatus();
   const marks = useMemo(
     () => (result && result.report.target.text === target.trim() ? result.report.findings.flatMap((f) => (f.severity === "note" ? [] : f.words ?? [])) : []),
     [result, target]);
@@ -102,6 +105,7 @@ export function Bench() {
         <Label id="target" title="Translation" hint="what the patient gets" value={target} onChange={edit(setTarget)} marks={marks} />
       </div>
       <Loading />
+      {problem && status.state === "ready" && <p className="status failed" role="alert">This label could not be checked: {problem}. Edit it to try again.</p>}
       {result ? <Result checked={result} busy={busy} /> : !source.trim() || !target.trim()
         ? <p className="status">Add both the original direction and its translation to check them.</p> : null}
     </section>

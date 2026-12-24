@@ -3,9 +3,11 @@ import wasmUrl from "onnxruntime-web/ort-wasm-simd-threaded.wasm?url";
 import { Reader } from "./reader.ts";
 
 ort.env.wasm.wasmPaths = { wasm: wasmUrl };
-ort.env.wasm.numThreads = self.crossOriginIsolated ? Math.min(4, navigator.hardwareConcurrency || 1) : 1;
+// One thread is enough for a model this small, and helper threads would re-run this bundled file.
+ort.env.wasm.numThreads = 1;
 
-const CACHE = "readback-model-v1";
+/** The version in the address changes with the model, so an old copy is never reused. */
+const CACHE = "readback-model";
 
 async function download(url: string, onProgress: (done: number, total: number) => void): Promise<Uint8Array> {
   const cache = "caches" in self ? await caches.open(CACHE).catch(() => null) : null;
@@ -27,15 +29,18 @@ async function download(url: string, onProgress: (done: number, total: number) =
   const all = new Uint8Array(done);
   let at = 0;
   for (const p of parts) { all.set(p, at); at += p.length; }
-  await cache?.put(url, new Response(all)).catch(() => undefined);
+  if (cache) {
+    for (const old of await cache.keys()) await cache.delete(old);
+    await cache.put(url, new Response(all)).catch(() => undefined);
+  }
   return all;
 }
 
 const ready = (async () => {
-  const meta = await (await fetch("/model/meta.json")).json();
+  const meta = await (await fetch("/model/meta.json", { cache: "no-cache" })).json();
   const [vocab, model] = await Promise.all([
-    fetch("/model/vocab.json").then((r) => r.json()),
-    download(`/model/${meta.file}`, (done, total) => self.postMessage({ type: "progress", done, total: total || meta.bytes })),
+    fetch(`/model/vocab.json?v=${meta.version}`).then((r) => r.json()),
+    download(`/model/${meta.file}?v=${meta.version}`, (done, total) => self.postMessage({ type: "progress", done, total: total || meta.bytes })),
   ]);
   const reader = await Reader.create(ort, model, vocab, meta);
   await reader.check("Take 1 tablet once a day.", "Take 1 tablet once a day.", false);

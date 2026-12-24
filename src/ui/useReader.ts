@@ -50,17 +50,19 @@ export function useStatus(): Status {
 export function useCheck(source: string, target: string) {
   const [result, setResult] = useState<Checked | null>(null);
   const [busy, setBusy] = useState(false);
+  const [problem, setProblem] = useState("");
   const turn = useRef(0);
   const run = useCallback(async () => {
     const mine = ++turn.current;
     if (!source.trim() || !target.trim()) { setResult(null); setBusy(false); return; }
     setBusy(true);
+    setProblem("");
     try {
       const r = await checkPair(source, target);
       if (mine === turn.current) setResult(r);
-    } catch { if (mine === turn.current) setResult(null); }
+    } catch (e) { if (mine === turn.current) { setResult(null); setProblem((e as Error).message); } }
     if (mine === turn.current) setBusy(false);
   }, [source, target]);
   useEffect(() => { const t = setTimeout(run, 220); return () => clearTimeout(t); }, [run]);
-  return { result, busy };
+  return { result, busy, problem };
 }
