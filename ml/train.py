@@ -83,6 +83,24 @@ def daily_twin(row: dict, rng: random.Random) -> dict | None:
     return {**row, "text": text} if n else None
 
 
+# "Do not take 1 tablet twice a day" is not the same direction with a small change. It is not a direction to take anything.
+NEGATE = {
+    "en": (r"^(Take|Put|Apply|Inhale|Use|Give|Place|Swallow|Spray)\b", lambda m: "Do not " + m[0].lower()),
+    "es": (r"^(Tome|Tomar|Ponga|Póngase|Aplique|Inhale|Use|Utilice|Administre|Coloque|Ingiera)\b", lambda m: "No " + m[0].lower()),
+    "ru": (r"^(Принимайте|Принимать|Закапывайте|Наклеивайте|Вдыхайте|Используйте|Капайте|Рассасывайте)\b", lambda m: "Не " + m[0].lower()),
+    "vi": (r"^(Uống|Nhỏ|Dùng|Hít|Dán|Ngậm|Xịt)\b", lambda m: "Không " + m[0].lower()),
+    "zh": (r"(服用|口服|吸入|滴入|贴)", lambda m: "不要" + m[0]),
+    "ko": (r"(하십시오|하세요)", lambda m: "하지 마십시오"),
+    "fa": (r"(مصرف|میل|استفاده) (کنید|نمایید|شود)", lambda m: m[1] + (" نشود" if m[2] == "شود" else " نکنید")),
+}
+
+
+def negated(row: dict) -> dict | None:
+    pattern, put = NEGATE[row["lang"]]
+    text, n = re.subn(pattern, put, row["text"], count=1)
+    return {**row, "text": text, "spec": None} if n else None
+
+
 def batches(rows, tok, size, rng, shuffle=True):
     order = list(range(len(rows)))
     if shuffle:
@@ -149,6 +167,8 @@ def main() -> None:
     neg_path = DATA / "out_of_scope.json"
     neg = json.loads(neg_path.read_text(encoding="utf-8")) if neg_path.exists() else []
     neg = [{"text": n["text"], "lang": n["lang"], "spec": None} for n in neg if n["split"] == "train"]
+    neg += [{"text": n["text"], "lang": n["lang"], "spec": None} for n in json.loads((DATA / "other_languages.json").read_text(encoding="utf-8"))
+            if n["split"] == "train"]
     gen = [{"text": t, "lang": l, "spec": None} for l in [*LANGS, "en"] for t in general(l, 500, 70000)]
     print(f"train {len(tr)} | dev {len(dev)} | negatives {len(neg)}+{len(gen)}")
 
@@ -173,6 +193,7 @@ def main() -> None:
         model.train()
         aug = [x for r in rng.sample(tr, len(tr)) if (x := swap_digit(r, rng))][: len(tr) // 2]
         aug += [x for r in tr if rng.random() < 0.6 and (x := daily_twin(r, rng))]
+        aug += [x for r in tr if rng.random() < 0.08 and (x := negated(r))]
         tot, n = 0.0, 0
         for ids, mask, lab, inside in batches(tr + aug + neg * 2 + gen, tok, 64, rng):
             ids, mask, lab, inside = ids.cuda(), mask.cuda(), lab.cuda(), inside.cuda()

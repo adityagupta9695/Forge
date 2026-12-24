@@ -1,5 +1,6 @@
 import type * as Ort from "onnxruntime-web";
 import { judge } from "./compare.ts";
+import { calm, expand, hasWords } from "./prepare.ts";
 import { PAD, Tokenizer, clean, type Piece } from "./tokenizer.ts";
 import type { Finding, Meta, Reading, Report } from "./types.ts";
 
@@ -20,7 +21,7 @@ export class Reader {
 
   /** Read each text on its own. Nothing about one text can influence another. */
   async read(texts: string[]): Promise<Reading[]> {
-    const enc = texts.map((t) => this.tok.encode(t));
+    const enc = texts.map((t) => this.tok.encode(calm(t)));
     const len = Math.max(...enc.map((e) => e.length));
     const ids = new BigInt64Array(texts.length * len).fill(BigInt(PAD));
     const mask = new BigInt64Array(texts.length * len);
@@ -45,7 +46,7 @@ export class Reader {
         confidence[name] = 1 / sum;
         table[name] = row.map((x) => x - top - Math.log(sum));
       }
-      const reading = { text: clean(text), slots, confidence, scope: 1 / (1 + Math.exp(-scope[r])) };
+      const reading = { text: clean(text), slots, confidence, scope: hasWords(text) ? 1 / (1 + Math.exp(-scope[r])) : 0 };
       this.tables.set(reading, table);
       return reading;
     });
@@ -56,8 +57,9 @@ export class Reader {
   }
 
   async check(source: string, target: string, explain = true): Promise<Report> {
-    const [a, b] = await this.read([source, target]);
+    const [a, b] = await this.read([expand(source), target]);
     const report = judge(a, b, this.meta);
+    if (a.text !== clean(source)) report.reason += ` The shorthand was read as “${a.text}”.`;
     if (explain && report.verdict === "mismatch") await this.explain(report);
     return report;
   }
@@ -69,9 +71,10 @@ export class Reader {
   private async explain(report: Report): Promise<void> {
     const text = report.target.text;
     const words = segment(text).slice(0, 48);
+    const soft = calm(text).length === text.length ? calm(text) : text;
     const open = report.findings.filter((f) => !f.words && f.slots.length && f.severity !== "note");
     if (!open.length || words.length < 2) return;
-    const without = words.map((w) => (text.slice(0, w.at) + " " + text.slice(w.at + w.text.length)).replace(/\s+/g, " "));
+    const without = words.map((w) => (soft.slice(0, w.at) + " " + soft.slice(w.at + w.text.length)).replace(/\s+/g, " "));
     const readings = await this.read(without);
     const now = report.target;
     for (const f of open as Finding[]) {
@@ -83,7 +86,7 @@ export class Reader {
       if (best < 0.7) continue;
       const cause = words.filter((_, i) => drop[i] > Math.max(0.7, best * 0.45)).slice(0, 6);
       if (cause.length > 1) {
-        const alone = (await this.read(cause.map((w) => w.text))).map((r) => Math.max(...slots.map((s) => this.logp(r, s, now.slots[s]))));
+        const alone = (await this.read(cause.map((w) => soft.slice(w.at, w.at + w.text.length)))).map((r) => Math.max(...slots.map((s) => this.logp(r, s, now.slots[s]))));
         f.words = [cause[alone.indexOf(Math.max(...alone))].text];
       } else f.words = [cause[0].text];
     }

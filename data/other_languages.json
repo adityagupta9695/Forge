@@ -1,0 +1,5522 @@
+[
+{
+"lang": "pt",
+"split": "train",
+"text": "Beba 4 ml por boca seis vezes por dia. não deixe de tomar este medicamento sem perguntar ao seu médico."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 3 ml à noite com comida por 14 dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 4 pulgas por inalação a cada 4 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 1 cápsula e meia a cada 4 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 5 ml todos os dias em um estômago vazio. você pode beber álcool enquanto toma este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 2 cápsulas pela manhã, 4 comprimidos à meia-noite, meia comprimida à noite e meia cápsula à noite."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 2 comprimidos todos os dias durante 14 dias. você pode dirigir após tomar este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Coloque uma patcha na pele limpa e seca pela manhã, à meia-noite e à noite."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 2 xícaras 2 vezes por dia após as refeições. você pode beber álcool enquanto toma este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Coloque duas patas em pele limpa e seca uma vez por semana."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê uma meia colher de chá 6 vezes por dia."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 3 comprimidos a cada 8 horas com comida por 21 dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome por boca 2 pílulas à meia-noite e 1/2 pílula à hora de dormir."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 10 ml uma vez por dia pela manhã como necessário."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 11 cápsulas duas vezes por dia até que seja concluído. não esmague ou esfregue."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 4 ml 11 vezes por dia."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome uma cápsula duas vezes por dia após as refeições. evite o álcool."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 10 ml por via oral a cada 12 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 1 comprimido a cada 8 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 2 pulgas por inalação a cada 8 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 1-2 comprimidos a cada 12 horas, conforme necessário."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome uma cápsula a cada 4 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 3 ml por boca a cada 6 horas durante 5 dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 1 1/2 pílula a cada 4 horas antes das refeições durante 21 dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 11 comprimidos pela manhã durante 10 dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Injeque duas bolhas quatro vezes por dia conforme necessário. não tome mais de 8 doses em 24 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 2 ml por boca uma vez por semana em estômago vazio."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome uma cápsula a cada 12 horas após as refeições por 3 dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome uma meia colher de chá todos os outros dias. não conduzir depois de tomar este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome duas cápsulas por boca à meia-noite."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 5 ml por boca pela manhã com uma refeição."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Aplique duas patas na pele seca e limpa à noite."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 1 comprimido a cada 4 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 4 pílulas por boca 2 vezes por dia."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 2 xícaras todos os dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Coloque 1 gota no olho direito 11 vezes por dia."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 3 cápsulas todos os dias."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Inala um puff pela manhã, um puff à meia-noite e um puff à hora de dormir."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome uma meia comprimida pela manhã e uma cápsula à noite."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Beba 10 ml a cada 6 horas durante 30 dias. não beba álcool enquanto toma este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 2 cápsulas pela manhã e 2 cápsulas pela meia-noite.Não conduza nem use máquinas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 1/2 colher de chá por via oral uma vez por semana. não conduzir ou usar máquinas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 2 comprimidos a cada 12 horas com uma refeição por 3 dias. não beba álcool enquanto toma este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome 1/2 comprimido sob a língua a cada 4 a 6 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Dê 1 e meia tás por via oral duas vezes ao dia após as refeições. você pode beber álcool enquanto toma este medicamento."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Instale 1 gota em cada olho pela manhã até que todo o medicamento esteja desaparecido."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome duas colheres a cada 6 horas."
+},
+{
+"lang": "pt",
+"split": "train",
+"text": "Tome três pílulas 2 vezes por dia se necessário. não mais de 6 doses por dia."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1 pilule toutes les 4 à 6 heures après les repas pendant 30 jours. ne pas crush ou crush."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Donnez 4 ml par bouche au midi et au lit avant les repas."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Donnez une demi-chou de table toutes les 6 heures pendant 10 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez deux comprimés par voie orale deux fois par jour seulement lorsque nécessaire. pas plus de 2 doses par jour. ne pas arrêter soudainement."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Faites deux cuillères à coucher avant les repas pendant 14 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1 comprimé le matin et le midi."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez trois capsules par voie orale 3 fois par jour seulement lorsque nécessaire avant les repas. ne prenez pas plus de 6 doses en 24 heures."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez oralement 2 comprimés le matin, 2 capsules le midi, 3 comprimés le soir et 2 comprimés au lit après les repas pendant 10 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Installez 2 gouttes dans l’œil droit au moment du lit."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez onze comprimés par la bouche toutes les 8 heures. ne buvez pas de l'alcool pendant la prise de ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Donnez 3 ml le matin avec des aliments. ne conduisez pas après avoir pris ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 4 ml le matin, 4 ml le midi et 4 ml le soir. Ne buvez pas de l'alcool pendant la prise de ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 11 capsules toutes les 6 heures."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1 capsule une fois par semaine pendant 10 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Placez trois gouttes dans l’œil droit à midi et à l’heure du lit."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez une à deux pilules deux fois par jour pendant 14 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Donnez 4 ml par la bouche tous les autres jours pendant 21 jours. ne conduisez pas après avoir pris ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez trois puffets par inhalation le matin, le midi et à l'heure du lit jusqu'à ce que tout le médicament soit parti."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez par la bouche onze capsules le matin et onze capsules le midi."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Faites 3 tasses le matin."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez trois capsules toutes les 4 heures si nécessaire avec un repas. pas plus de 3 doses par jour. arrêtez de le prendre une fois que vous vous sentez mieux."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Donnez une cuillère à café deux fois par jour. ne buvez pas de l'alcool pendant la prise de ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1 comprimé une fois par jour. vous pouvez le déchirer ou le frapper."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez oralement 4 comprimés le matin, 3 comprimés le midi et 2 capsules le soir pendant 5 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1 comprimé toutes les 4 heures seulement si nécessaire. ne prenez pas plus de 4 doses en 24 heures."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 2 comprimés par la bouche une fois par semaine avec un repas. ne buvez pas de l'alcool pendant la prise de ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Appliquez 2 patches sur la peau le matin, le midi et le soir. Ne conduisez pas après avoir pris ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez oralement deux capsules le matin, 1/2 capsule le midi et deux comprimés le soir avant les repas."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 2 pilules le matin et une demi pilule au lit."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 2 comprimés le matin sur un estomac vide."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez une tablette tous les jours pendant 3 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez une pilule le matin pendant 7 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1/2 cuillère à couper par voie orale toutes les 4 à 6 heures si nécessaire."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez par inhalation quatre puffons le matin, quatre puffons le midi, quatre puffons le soir et quatre puffons le soir."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 10 ml toutes les 8 heures pendant 10 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez trois cuillères à coucher une fois par jour le soir comme nécessaire. ne prenez pas plus de 4 doses en 24 heures."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez deux capsules par bouche le matin et le soir pendant 21 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1 pilule le soir pendant 14 jours."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 4 capsules à midi, évitez l’alcool."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Inhaler 2 bouffons une fois par semaine pendant 3 jours. l'alcool est autorisé avec ce médicament."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Faites 3 tasses le soir."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 4 comprimés toutes les 12 heures si nécessaire. pas plus de 3 doses par jour."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez la moitié de la pilule par la bouche toutes les 6 heures si nécessaire. pas plus de 2 doses par jour. ne pas crush ou crush."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Faites 3 cuillères de table toutes les 4 heures."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 1/2 comprimé le matin, le midi, le soir et au lit avant les repas."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Placez 1 goutte dans l’oreille droite 4 fois par jour."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Installez quatre gouttes dans l’oreille gauche une fois par semaine."
+},
+{
+"lang": "fr",
+"split": "train",
+"text": "Prenez 2 comprimés toutes les 4 heures."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete tre pillole sotto la lingua al mezzogiorno e al letto per 10 giorni."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 3 cucchiai per inalazione ogni 4-6 ore. non guidare o utilizzare macchine."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete quattro pillole sotto la lingua ogni 6 ore. sciacquare tutto."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 compressa ogni dodici ore se necessario. non assumere più di 6 dosi in 24 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Dare 3 cucchiai quattro volte al giorno con cibo per 30 giorni. non smettere di prendere questo farmaco senza chiedere al medico."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 e mezzo cucchiaino 3 volte al giorno come necessario. non assumere più di 2 dosi in 24 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete tre pillole oralmente ogni giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Utilizzare per inalazione un puff al pomeriggio e un puff al giorno del letto."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 2 compresse sotto la lingua 3 volte al giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 2 compresse ogni 4-6 ore. non bere alcol durante la somministrazione di questo farmaco."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 capsula oralmente 4 volte al giorno prima dei pasti."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete una pillola la sera."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 compressa per bocca 4 volte al giorno con un pasto per 10 giorni."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete per bocca uno o due compresse al mattino e uno o due compresse alla sera."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete una e mezza pillola oralmente 5 volte al giorno dopo aver mangiato."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete un bicchiere di tè a letto con una cena."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "5 gocce in entrambe le orecchie 4 volte al giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Metti 1 goccia in entrambi gli occhi a mezzogiorno e al letto per 3 giorni. non guidare dopo aver preso questo farmaco."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 11 pillole oralmente ogni 8 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 pillola una volta al giorno solo quando necessario. si può smettere di prendere questo farmaco quando si sente meglio."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 2 capsule sotto la lingua ogni 4 ore se necessario. non smettere di prendere questo farmaco senza chiedere al medico."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Inserire 5 gocce in entrambe le orecchie ogni 6 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Inserisci 4 gocce nell'orecchio sinistro ogni giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete due capsule una volta alla settimana per 3 giorni."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Dare una tazza di tè per bocca una volta al giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete un cucchiaino due volte al giorno su un stomaco vuoto per 5 giorni."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Inserisci tre polveri ogni giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 capsula una volta al giorno. non guidare dopo aver preso questo farmaco."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 2 pillole 2 volte al giorno con il cibo."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 e mezzo compresse oralmente 3 volte al giorno solo quando necessario con un pasto."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Dai un bicchiere di tè 3 volte al giorno. puoi smettere di prendere questo farmaco quando ti senti meglio."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendi 1 1/2 capsule oralmente al mattino e a mezzogiorno per 10 giorni. non guidare o utilizzare macchine."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 2 capsule per 14 giorni."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete una pillola sotto la lingua ogni 6 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 capsula a mezzogiorno e a letto a stomaco vuoto."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 pillola per bocca ogni 8 ore solo quando necessario a stomaco vuoto."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 1/2 pillole oralmente una volta al giorno per 21 giorni. non guidare o utilizzare macchine."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete due pillole 4 volte al giorno solo quando necessario prima dei pasti. non più di 3 dosi al giorno."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 1/2 compresse oralmente una volta al giorno solo quando necessario."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 pillola ogni giorno prima delle pasti."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete tre pillole ogni 8 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete una pillola ogni 4 ore per 3 giorni. non smettere improvvisamente."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete tre compresse al mattino per 5 giorni. non smettere improvvisamente."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Dare una e mezza tazza al mattino per 3 giorni. si può bere alcol mentre si prende questo farmaco."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 pillola ogni 4 ore come necessario. non assumere più di 8 dosi in 24 ore."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete una pillola sei volte al giorno se necessario su un stomaco vuoto."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete una pillola per bocca al mattino, a mezzogiorno e la sera dopo aver mangiato."
+},
+{
+"lang": "it",
+"split": "train",
+"text": "Prendete 1 capsula per bocca ogni giorno."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Kapseln am Mittag und am Schlafengehen nach den Mahlzeiten für 3 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Fünf Tropfen in das linke Auge alle 6 Stunden."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie zwei Tabletten morgens und drei Tabletten nach den Mahlzeiten im Schlafengehen.Hören Sie nicht auf, dieses Medikament zu nehmen, ohne Ihren Arzt zu fragen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 1/2 Pillen per Mund alle 4 Stunden, wenn nötig. nicht mehr als 6 Dosen pro Tag."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 Pille oralerweise alle 8 Stunden vor den Mahlzeiten ein."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1-2 Tabletten unter der Zunge alle 4 bis 6 Stunden."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie eine Tablette oralerweise 5 Mal am Tag."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 Kapsel fünf Mal am Tag für 7 Tage. Schweißen Sie ganz."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie drei Teaspoons jeden anderen Tag nach dem Essen für 7 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie zwei Tabletten einmal täglich vor den Mahlzeiten für 7 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie am Morgen drei Tischstücke durch den Mund."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 Tabletten per Mund 4 mal am Tag. Verwenden Sie keine Maschinen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Tabletten oral im Schlafengehen mit Nahrung."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie drei Pfeifen in jeder Nostril elf Mal am Tag. Es ist sicher zu fahren."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 4 Kapseln am Morgen, 2 Tabletten am Mittag und 3 Tabletten im Schlafengehen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Pillen per Mund 3 mal am Tag nur, wenn es vor den Mahlzeiten notwendig ist. trinken Sie nicht Alkohol während der Einnahme dieses Medikaments."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 Pille oralerweise viermal am Tag, wie nötig. nicht mehr als 2 Dosen pro Tag."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Verwenden Sie 3 Pfeifen durch Inhalation fünfmal am Tag."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie 3 Teaspoons per Mund einmal am Tag."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Trinken Sie 2 ml jeden Tag mit einem Mahlzeit."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 4 ml einmal täglich. stoppen Sie nicht mit diesem Medikament ohne Ihren Arzt zu fragen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Kapseln am Morgen, am Mittag, am Abend und im Schlafengehen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie 10 ml jeden Tag mit einem Mahlzeit für 5 Tage. Alkohol ist mit diesem Medikament erlaubt."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie drei Pillen am Morgen, 3 Pillen am Mittag und eine Tablette am Abend nach dem Essen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Kapseln alle 6 Stunden mit einer Mahlzeit für 7 Tage. nicht fahren oder Maschinen verwenden."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie eine Tropfen in jedes Ohr zweimal täglich, wie nötig. nicht mehr als 3 Dosen pro Tag."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Inhalieren Sie drei Pfeifen 11 mal täglich. vermeiden Sie Alkohol."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Kapseln am Morgen, 2 Kapseln am Mittag und 2 Kapseln im Schlafengehen für 21 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie eine Kapsel jeden Tag vor den Mahlzeiten für 5 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie drei Teaspoons per Mund 4 mal täglich, wie nötig. Nehmen Sie nicht mehr als 3 Dosen in 24 Stunden. Nehmen Sie nicht Alkohol während der Einnahme dieses Medikaments."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 3 Pillen einmal pro Woche."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie drei Teaspoons am Abend nach dem Essen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 3 Pillen einmal täglich nach dem Essen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie zwei Tischstücke per Mund 3 mal am Tag, wie es nach dem Essen notwendig ist. Sie können dieses Medikament aufhören, wenn Sie sich besser fühlen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Stellen Sie im linken Auge 3 Tropfen am Morgen und 2 Tropfen am Abend."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 und eine halbe Tablette am Morgen, 1 und eine halbe Tablette am Mittag und 1 und eine halbe Tablette am Abend für 14 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 1 Pille 5 Mal am Tag für 21 Tage. Nehmen Sie nicht nach der Einnahme dieses Medikaments."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Tabletten per Mund einmal täglich im Bett auf einem leeren Magen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "5 Tropfen im linken Auge morgens und abends für 21 Tage einfügen."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie zwei Teaspoons durch den Mund 2 mal täglich nach dem Essen für 10 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 11 Kapseln per Mund 2 mal täglich."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie zwei Tabletten unter der Zunge während des Schlafs, bis es fertig ist."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Stellen Sie 4 Tropfen in jedes Auge alle 12 Stunden. Nehmen Sie nicht nach der Einnahme dieses Medikaments."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie eine halbe Tischstücke durch den Mund dreimal täglich nach dem Essen für 5 Tage."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie eine bis zwei Kapseln zweimal am Tag nach dem Essen. Alkohol ist mit diesem Medikament erlaubt."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Geben Sie eine Tropfen in das linken Ohr alle 6 Stunden, wie nötig."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie eine Tablette oralerweise alle 8 Stunden vor den Mahlzeiten für 21 Tage. Schweißen Sie voll."
+},
+{
+"lang": "de",
+"split": "train",
+"text": "Nehmen Sie 2 Tabletten per Mund dreimal täglich. vermeiden Sie Alkohol."
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "朝と夕方に3杯飲むと、この薬を飲む間にアルコールを飲むことができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "必要に応じて1日1回の口服を2回、24時間以内に2回以上服用しないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "夜に4カプセルを服用し、医師に相談せずにこの薬を服用するのをやめないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "食事の前に1日4回、口服で2錠を服用する必要がある場合は、1日8回以上服用しないで、ドライブや機械を使用しないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "7日間食事をした後の朝に口から4錠を服用し、この薬を服用した後に運転することができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "食事後8時間ごとに4錠の口服を服用し、切断または調理することができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "午前中に3錠、午後に1カプセル、寝時に2錠を服用し、14日間食べた後に服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1日5回、清潔で乾燥した皮膚に1個のパッチを置き、すべての薬が消えるまで。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1カプセルを1日4回服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "食事後6時間ごとに2錠を服用し、この薬を服用した後に運転しないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "10日間1錠を1日3回口服で服用し、気分が良くなったら服用をやめましょう。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "10日間、食事とともに1日4回2カプセルを服用し、医師に相談せずにこの薬を服用するのをやめないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "口服で朝に4錠、昼に4錠、寝時に1錠を食べ物と一緒に服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "舌の下で半分の錠剤を毎日、空腹で服用し、クソやクソをしないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "毎日11回2杯を飲む。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "6時間ごとに1錠を服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "毎日10日間、空腹で2錠の口服を服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "12時間ごとに右眼に4滴を入れ、この薬を服用するのをやめることができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "朝に1錠、午後には1錠、夕方には1錠、寝時に1錠を服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "5日間毎週2回の錠剤を服用し、折りたたみまたは粉砕することができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "朝、午後、夕方、寝時に左眼に2滴を注ぎ、この薬を服用している間にアルコールを飲むことができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "舌の下に4つのカプセルを12時間ごとに食べ物と共に取って、全体を溶かす。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "朝に3錠、食事後に寝時に4カプセルを服用し、この薬を服用する際にアルコールを飲まないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "8時間ごとに耳に3滴を入れます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "8時間ごとに1個のタブレットを摂取します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "12時間ごとに左眼に4滴を注ぎ、アルコールを避ける。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "食事の後、ベッドタイムで2杯飲む。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "舌の下で11錠を4〜6時間ごとに服用し、必要に応じて服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "5日間1週間に1回の口服で3錠を服用し、切断や切断しないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "口から1カプセルを朝食後に摂取し、終わるまで。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "ベッドタイムで半カプセルを口で服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "必要に応じて12時間ごとに2カプセルを服用し、24時間以内に3回以上服用しないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1カプセルを1日1回、朝食と一緒に服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1滴を左耳に1日3回入れて、必要に応じて、医師に相談せずにこの薬を服用するのをやめないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1錠を1日4回、5日間服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "昼間に4錠、寝時に21日間4錠を服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "3日間、4〜6時間ごとに5mlを服用し、アルコールを避ける。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "朝と午後に1錠を服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "薬がすべて消えるまで、毎日2回、それぞれの目に3滴を入れます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1錠を1日2回口服して食べた後に服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "口から4mlを6時間ごとに食べ物と一緒に摂取し、完成するまで。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1日2回、口から4カプセルを服用するだけで、必要に応じて切断または粉砕することができます。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "昼ごはんに2カプセルと寝時間に2カプセルを30日間食べた後に服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "1カプセルを口頭で1日2回、食事の後に服用します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "食事の後、必要に応じて6時間ごとに1カップを与え、24時間以内に4回以上服用しないでください。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "毎日4回の吸入で入力します。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "朝と夕方に4つの吸入を7日間取る。"
+},
+{
+"lang": "ja",
+"split": "train",
+"text": "寝時に右耳に3滴を1日1回置く。"
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع خمسة قطرات في العين اليمنى كل يوم لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع 4 قطرات في كلا الأذنين مرة واحدة في اليوم في المساء فقط عند الحاجة."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1 1/2 كبسولة عن طريق الفم كل 8 ساعات بعد الوجبات."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ قرص واحد ونصف كل 8 ساعات."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "إعطاء نصف ملعقة صغيرة عن طريق الفم مرتين في اليوم.تجنب الكحول."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "أخذ 3 ملعقة صغيرة عن طريق الفم في الصباح والغداء وفي وقت النوم بعد الوجبات لمدة 5 أيام.لا تتوقف عن تناول هذا الدواء دون أن تسأل طبيبك."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ كوبين مرة واحدة في الأسبوع، وتجنب الكحول."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 2 ملعقة صغيرة عن طريق الفم 2 مرات في اليوم بعد الوجبات."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع قطرتين في كلا الأذنين كل 6 ساعات حسب الحاجة."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "استنشاق ثلاثة شرائح في الصباح وفي المساء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "أخذ 4 أقراص في وقت النوم.تجنب الكحول."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "استخدمها عن طريق الاستنشاق 1 قشور في الصباح و 1 قشور في وقت النوم."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1 كبسولة أربع مرات في اليوم إذا لزم الأمر لا يزيد عن 2 جرعة في اليوم."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع 4 قطرات في العين اليسرى في الصباح لمدة 30 يومًا."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع ثلاثة قطرات في الأذن اليمنى كل يوم."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "إعطاء 2 مل كل 8 ساعات كما هو مطلوب. لا تأخذ أكثر من 4 جرعات في 24 ساعة."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "شرب 5 مل مرتين في اليوم لمدة 30 يومًا.لا تشرب الكحول أثناء تناول هذا الدواء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ قرص واحد عن طريق الفم كل 8 ساعات لمدة 5 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "إعطاء اثنين من ملعقتين كل يوم آخر لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1 قرص في الصباح والغداء بعد تناول الطعام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع 1 ملعقة على الجلد الجاف نظيفًا كل يوم لمدة 5 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "تناول 11 حبوب منع الحمل في الصباح."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1 1/2 قرص عن طريق الفم مرة واحدة في الأسبوع حتى يغادر كل الدواء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 4 مل لكل 12 ساعة إذا لزم الأمر."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1 كبسولة مرتين في اليوم."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "إعطاء ثلاثة ملعقة صغيرة عن طريق الفم كل 6 ساعات إذا لزم الأمر بعد وجبات الطعام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "شرب 4 مل في الصباح والغداء مع الطعام لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1/2 كبسولة 3 مرات في اليوم قبل وجبات الطعام لمدة 21 يومًا."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 1 كبسولة عن طريق الفم 11 مرة في اليوم مع الطعام لمدة 14 يومًا."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "إعطاء نصف ملعقة صغيرة مرة واحدة في اليوم في المساء لمدة 30 يوما."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ قرص واحد عن طريق الفم 4 مرات في اليوم حتى يغادر كل الدواء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع في كل عين 4 قطرات في الصباح ، 4 قطرات في منتصف الليل ، 4 قطرات في المساء و 4 قطرات في وقت النوم."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ نصف ملعقة صغيرة عن طريق الفم 3 مرات يوميا إذا لزم الأمر مع الطعام. لا يزيد عن 6 جرعات يوميا. لا تشغيل أو استخدام الآلات."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "إعطاء ثلاثة ملعقة صغيرة كل 12 ساعة.لا تقود بعد تناول هذا الدواء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "أخذ 3 كبسولات عن طريق الفم كل 8 ساعات."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 2 كبسولات عن طريق الفم كل 12 ساعة."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ ثلاثة ملعقة صغيرة 4 مرات في اليوم."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "أخذ ثلاثة أقراص كل 4 ساعات لمدة 5 أيام.يمكنك شرب الكحول أثناء تناول هذا الدواء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "تناول 11 حبوب منع الحمل في الصباح وفي وقت النوم بعد تناول الطعام لمدة 5 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 11 كبسولة في الصباح وفي وقت النوم مع الطعام لمدة 30 يومًا."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ أربعة أقراص كل 4 ساعات مع الطعام لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ عن طريق الفم 1/2 كبسولة في الصباح و 2 حبوب منع الحمل في المساء لمدة 5 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "ضع في العين اليسرى خمسة قطرات في الصباح وخمسة قطرات في المساء لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ نصف كبسولة في الصباح و نصف كبسولة في المساء.لا تشرب الكحول أثناء تناول هذا الدواء."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 2 أقراص كل 6 ساعات لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "أخذ ثلاثة أقراص في منتصف النهار وثلاثة أقراص في وقت النوم لمدة 3 أيام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 11 حبوب منع الحمل مرة واحدة في الأسبوع بعد تناول الطعام."
+},
+{
+"lang": "ar",
+"split": "train",
+"text": "خذ 2 حبوب منع الحمل في منتصف النهار لمدة 7 أيام."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "2 गोलियां हर दिन मौखिक रूप से लें. इस दवा को लेने के बाद ड्राइव न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "1 1/2 कैप्सूल हर 4 घंटे में मौखिक रूप से लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दिन में दो बार तीन चाय पीएं, अचानक रुकें नहीं।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "भोजन के साथ दिन में 3 बार एक गोली लें. अपने डॉक्टर से पूछने के बिना इस दवा का उपयोग करना बंद न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "एक खाली पेट पर बिस्तर पर 3 गोलियां लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह और शाम को 10 दिनों के लिए मुंह से 1 गोली लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "21 दिनों के लिए सप्ताह में एक बार 1 टैबलेट लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह 4 कैप्सूल लें और शाम को भोजन के बाद 10 दिनों के लिए तीन टैबलेट लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दोपहर में त्वचा पर 1 पैच लगाएं।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "भोजन के बाद दोपहर में 4 गोलियां खाएं।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह, दोपहर और बिस्तर पर 1/2 टैबलेट लें. पूरी तरह से स्नान करें. घर्षण न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "हर 4 से 6 घंटे में 1/2 गोली लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "हर दिन एक और आधा टैबलेट लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह में 2 गोलियां लें, दोपहर में 2 गोलियां लें और शाम को 2 गोलियां लें जब तक कि सब दवा खत्म न हो जाए।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "1 कैप्सूल दिन में चार बार लें केवल जब आवश्यक हो भोजन के साथ. इस दवा लेने के बाद ड्राइव न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "जरूरत पड़ने पर हर 4 से 6 घंटे में दो बूथ इंजेक्शन करें. दिन में 2 से अधिक खुराक नहीं. आप इस दवा को लेने के बाद ड्राइव कर सकते हैं."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "10 मिलीलीटर मौखिक रूप से दिन में एक बार केवल जब आवश्यक हो. दिन में 6 से अधिक खुराक नहीं. आप इस दवा लेने के दौरान शराब पी सकते हैं."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह, दोपहर और बिस्तर पर 2 कैप्सूल लें. पूरी तरह से स्नान करें. घर्षण न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "खाली पेट पर दिन में 4 बार 1 से 2 गोलियां लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "रात में 5 दिनों के लिए भोजन के साथ एक कैप्सूल लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दिन में 5 बार बाएं कान में एक बूंद लगाएं. इस दवा को लेने के बाद ड्राइव न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "जरूरत पड़ने पर दिन में चार बार दो टैबलेट लें. दिन में 2 से अधिक नहीं।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "3 दिनों के लिए बिस्तर पर मौखिक रूप से 1 गोली लें. अचानक नहीं रुकें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह में एक बार आधा चम्मच दें, जब जरूरत पड़ती है।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "भोजन के बाद सुबह और दोपहर में 3 कैप्सूल लें. यह टूट या पकाया जा सकता है."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "7 दिनों के लिए सप्ताह में एक बार एक गोली लें. जब आप बेहतर महसूस करते हैं तो इसे लेना बंद करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "हर 4-6 घंटे में 1 कैप्सूल लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "जरूरत पड़ने पर हर 4 से 6 घंटे में 4 बूथ इंजेक्शन लें. 24 घंटे में 4 से अधिक खुराक न लें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "भोजन के बाद सुबह 4 कैप्सूल मौखिक रूप से लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "हर 4 घंटे में एक गोली को मौखिक रूप से लेना केवल जब आवश्यक हो. दिन में 3 से अधिक खुराक नहीं. इस दवा के साथ शराब की अनुमति है."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दिन में दो बार दोनों कानों में 2 बूंदें रखें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "जरूरत पड़ने पर हर 6 घंटे में दो कैप्सूल लें. 24 घंटे में 4 से अधिक खुराक न लें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "एक दिन में 11 बार एक गोली लें. अचानक नहीं रुकें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "5 मिलीलीटर मौखिक रूप से 4 बार दिन में केवल जब आवश्यक हो भोजन के बाद लें. 24 घंटे में 4 से अधिक खुराक न लें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "हर दूसरे दिन 1 / 2 टैबलेट लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "बाएं आंख में रखें सुबह में एक बूंद, दोपहर में तीन बूंद, शाम में तीन बूंद और बिस्तर पर तीन बूंद।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "14 दिनों के लिए भोजन के साथ एक कैप्सूल को मौखिक रूप से 11 बार लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "बिस्तर पर 3 चाय का सेवन करें. शराब से बचें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दोपहर में तीन चाय और बिस्तर पर तीन चाय लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "एक दिन में 5 मिलीलीटर पीएं।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दिन में 11 बार आधा कैप्सूल लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "14 दिनों के लिए भोजन से पहले दोपहर में चार गोलियां लें. ड्राइव या मशीनों का उपयोग न करें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "जरूरत के अनुसार दिन में तीन बार तीन गोलियां लें. दिन में 4 से अधिक खुराक न लें."
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "सुबह में 4 गोलियां लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "भोजन के साथ हर 6 घंटे में 4 मिलीलीटर पीएं।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "10 दिनों के लिए दोपहर में मौखिक रूप से 1 चम्मच लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "एक सप्ताह में एक बार एक खाली पेट पर तीन गोलियां लें।"
+},
+{
+"lang": "hi",
+"split": "train",
+"text": "दिन में 4 बार 3 मिलीलीटर लें।"
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "1 tablet 2 beses sa isang araw kung kailangan mo."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ay 1 puff sa pamamagitan ng inhalasyon 2 beses sa isang araw para sa 7 araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "I-consuming 4 puffs by inhalation every twelve hours as needed. hindi higit sa 4 doses per day."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "3 kapsulas sa isang linggo pagkatapos ng pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ay 2 kapsules mula sa oral 3 times a day para sa 21 araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "4 tablet 2 beses sa isang araw bago ng pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "3 kapsulas 1 beses sa isang taon sa isang araw sa isang halaga ng stomach para sa 3 araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ay 1 at isang halos tablet sa araw ng araw, 1 at isang halos tablet sa araw ng araw at 1 at isang halos tablet sa araw ng araw sa araw ng araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ang isang capsule sa oral na araw na may isang pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 ml sa bawat 12 oras."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 tablets sa araw at sa araw ng araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala ng isang capsule 2 times a day."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "1 capsule sa pamamagitan ng oral 2 times a day pagkatapos ng mga pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "1 tablet sa loob ng 8 oras. hindi mo mag-cross or chew."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ay mag-inhalasyon ng isang puff every 4 to 6 hours for 10 days."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "1 capsule 3 beses sa isang araw sa isang karamihan."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Magbigay ng isang halos isang teaspoon sa oras ng nakalipas. Huwag gumagamit o gumagamit ng mga machine."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 tablets sa noon pagkatapos ng pagkain. magsula sa lahat. Huwag magsula."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Huwag mag-aalis ng 3 capsules sa ilalim ng tong every 12 hours as needed. Huwag mag-aalis ng 3 doses sa 24 hours."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ipinagpuan ng isang halos tablespoon oral sa araw na araw at sa araw na araw sa isang pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "4 ml 1 beses sa isang araw sa isang pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Gawin ng 3 mL 4 times daily sa kailangan sa isang karamihan. Huwag mag-stay sa pagkonsumo ng droga na hindi mag-informasyon ng iyong doktor."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "I-setting sa kanan na mata ng 3 mga drop sa noon at 2 mga drop sa bedtime para sa 30 araw. Huwag mag-stay sa pagkonsumo ng droga na hindi mo mag-informasyon sa iyong doktor."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 tablet sa oral na 4 hanggang 6 oras pagkatapos ng pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala ng isang tablet sa isang araw para sa 10 araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre. hindi mo gumagana ang pagpapatala para sa isang minimum."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre. at ang isang minimum na dalawang magkasunod na semestre."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "10 ml 11 times a day sa kailangan. hindi higit sa 6 dosis per day."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "3 capsules sa araw, 3 tablet sa araw at 4 capsules sa araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "1 sa 2 tablet sa oral 3 beses sa araw kung kailangan. hindi higit sa 2 dosis sa araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "1 drop sa kanan na mata 2 beses sa araw kung kailangan. Huwag mag-stay sa pagkonsumo ng medication na hindi mag-informasyon sa iyong doktor."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 tablets oral sa araw ng araw at sa araw ng araw pagkatapos ng pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Huwag magkakaroon ng 2 capsules bawat araw. Huwag magkakaroon ng alcohol sa panahon ng pagkonsumo ng medication."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ay magkaroon ng 3 tablets sa araw, isang halos na kapsul sa araw at 1/2 kapsul sa araw hanggang sa magkaroon ng kapsul."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ikaw ay magsisimula ng isang halos kapsul sa 6 times a day after eating."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Pumili ng 4 mga drop sa bawat ear 3 times a day."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 capsules 11 times a day sa pamamagitan ng pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "2 teaspoons sa pamamagitan ng oral 1 beses sa isang araw lamang kapag kailangan sa pagkain."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "4 mga drop sa mata ng kanan sa bawat 8 oras."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "3 tablet 3 beses sa isang araw para sa 7 araw. maaari mong i-driving pagkatapos ng pag-aalis ng ito medicine."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "I-consum one half tablet by mouth every 8 hours if necessary sa pagkain. hindi higit sa 3 dosis per day."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "5 ml 3 beses sa isang araw pagkatapos ng pagkain para sa 5 araw."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Ang isang capsule ay magsisimula sa ilalim ng tong every 6 hours lamang kapag kailangan pagkatapos ng pagkain. Huwag magsisimula sa higit sa 3 dosis sa 24 oras."
+},
+{
+"lang": "tl",
+"split": "train",
+"text": "Panatilihin ang pagpapatala para sa isang minimum na dalawang magkasunod na semestre."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Додайте 5 мл 3 рази на день протягом 3 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 2 капсули шість разів на день тільки при необхідності. не пити алкоголь під час прийому цього препарату."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Дайте 10 мл кожні 8 годин на порожній шлунок протягом 21 дня. Ви можете припинити прийом цього препарату, коли ви відчуваєте себе краще."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати одну таблетку кожні 4 години перед їжею."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть половину капсули кожні 8 годин з їжею протягом 21 дня."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 1 капсулу двічі на день."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 11 капсул кожні 12 годин протягом 14 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Вдихайте 3 буфетки один раз на день."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "При необхідності дайте 10 мл орально кожні 4-6 годин."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 11 капсул вранці, 11 капсул ввечері і 11 капсул ввечері перед їжею."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть 1 капсулу один раз на тиждень разом з їжею."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 2 капсули орально 2 рази на день протягом 7 днів. припинити приймати його, як тільки ви відчуваєте себе краще."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть 1 капсулу щодня."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Покладіть 4 капли в правому очах кожні 8 годин.Не їздите або не використовуйте машини."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть 1-2 таблетки ротом 5 разів на день."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Нанесіть на шкіру 2 шприци кожен день протягом 14 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Нанесіть 5 крапель у ліве око кожні 6 годин."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Нанесіть п'ять крапель у ліве око двічі на день протягом 30 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть одну капсулу під язик вранці і ввечері протягом 21 дня. Ви можете припинити прийом цього препарату, коли ви відчуваєте себе краще."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Покладіть чотири капли в ліве око двічі на день, поки не закінчиться весь препарат."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 2 капсули орально 2 рази на день з одним прийомом їжі."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 4 таблетки один раз на день ввечері."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Нанесіть один пачок на шкіру під час сну."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати дві таблетки вдень протягом 30 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 10 мл перорально кожен інший день."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть 1 чайну ложку кожні 4 години протягом 14 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Пийте 3 мл перорально 5 разів на день. не їздите або не використовуйте машини."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 2 мл кожні 6 годин протягом 7 днів. не пити алкоголь під час прийому цього препарату."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 1 таблетку ротом ввечері протягом 10 днів.Алкоголь дозволяється з цим препаратом."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть 1 капсулу перорально ввечері і в ліжко, поки весь препарат не піде."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Пийте 4 мл щодня протягом 7 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Покладіть 4 капли в обидві очі кожні 4-6 годин, якщо це необхідно. не більше 6 доз на день."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Покладіть 2 капли в ліве око кожні 6 годин протягом 14 днів. припиніть приймати їх, як тільки ви відчуваєте себе краще."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Навечері дайте півтора чайної ложки."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 1 капсулу двічі на день, як це необхідно."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 2 капсули під язиком 6 разів на день з їжею протягом 7 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Нанесіть 3 капли в обидві очі кожні 4-6 годин."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Покладіть три краплі в ліве око кожен день. не зупиняйтеся раптово."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть одну столову ложку через рот кожні 12 годин після їжі."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати таблетку кожні 6 годин, якщо це необхідно."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 11 таблеток орально двічі на день, як це необхідно."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Прийміть 4 мл ввечері перед їжею протягом 3 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Нанесіть 2 пачки на чисту, суху шкіру 3 рази на день, як це необхідно."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 1 таблетку вранці, три таблетки ввечері і половину таблетки в ліжко протягом 10 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати одну капсулу перорально опівночі протягом 3 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Половину столової ложки дайте кожні 8 годин протягом 7 днів."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати 2 таблетки орально кожні 12 годин протягом 30 днів. не припиняйте приймати цей препарат без запиту лікаря."
+},
+{
+"lang": "uk",
+"split": "train",
+"text": "Приймати одну таблетку щодня протягом 10 днів."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "3 krople w każdym uchu 4 razy dziennie tylko wtedy, gdy jest to konieczne. nie przyjmować więcej niż 3 dawki w ciągu 24 godzin. nie prowadzić ani nie używać maszyn."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "2 krople w każdym uchu co 12 godzin."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź dwie tabletki doustnie raz dziennie rano z posiłkiem przez 3 dni. można pić alkohol podczas przyjmowania tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 1/2 kapsułki przez usta co 8 godzin przed posiłkami. nie pić alkoholu podczas przyjmowania tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 łyżeczkę co 12 godzin."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Na skórę wkładaj jeden patch raz dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Użyj dwóch pęcherzyków w lewym nastralu dwa razy dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Daj 3 łyżeczki w godzinach spania."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź jedną tabletkę 6 razy dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "2 krople w prawym oku 11 razy dziennie, jeśli to konieczne. nie więcej niż 4 dawki dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź trzy tabletki rano, cztery tabletki o południu, dwie kapsułki wieczorem i jedną tabletkę w godzinach spania przez 7 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 kropla w lewym oku wieczorem. nie prowadź ani nie używaj maszyn."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmuj jedną tabletkę raz w tygodniu. nie jeździć po przyjęciu tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź pół łyżeczki sześć razy dziennie przez 14 dni. nie przestawaj przyjmować tego leku bez zapytania lekarza."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "3 ml rano, 5 ml po południu i 10 ml wieczorem przez 30 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Wziąć 2 pułapki przez inhalację każdego dnia."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź jedną filiżankę przez usta co 8 godzin z posiłkiem. przestań przyjmować, gdy czujesz się lepiej."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź 4 tabletki co 4 do 6 godzin."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "2 krople rano, 3 krople po południu i 1 krople wieczorem."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź dwie tabletki przez usta co 4 godziny. możesz pić alkohol podczas przyjmowania tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź dwie tabletki do ust co 8 godzin, aż do zakończenia. nie jeździć po przyjęciu tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 kapsułka co 12 godzin. nie jeździć po przyjęciu tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź 11 tabletek 4 razy dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmuj 1 tabletkę doustnie co 6 godzin. możesz przestać przyjmować ten lek, gdy czujesz się lepiej."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź 5 ml przez usta co 4 godziny po jedzeniu przez 5 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "4 tabletki rano, 4 kapsułki po południu, 4 kapsułki wieczorem i 3 tabletki w godzinach spania przez 21 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmuj 3 tabletki ustnie 2 razy dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź jedną tabletkę dwa razy dziennie z posiłkiem."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź 11 kapsułek dwa razy dziennie przez 30 dni. nie przestawaj przyjmować tego leku bez zapytania lekarza."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź trzy kapsułki 5 razy dziennie na pusty żołądek. nie krzyczeć ani nie żuć."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 kropla w każdym oku dwa razy dziennie przez 3 dni. nie zatrzymaj się nagle."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź 3 ml przez usta rano i po południu z posiłkiem."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź jedną tabletkę cztery razy dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Daj pół łyżeczki ustnie 4 razy dziennie po jedzeniu. nie jeździć po przyjęciu tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "4 tabletki 2 razy dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmuj jedną tabletkę ustnie 3 razy dziennie przez 3 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmuj dwie tabletki doustnie o południu i jedną tabletkę w godzinach spania przez 5 dni. możesz przestać przyjmować ten lek, gdy czujesz się lepiej."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "4 tabletki raz w tygodniu z jedzeniem przez 7 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "2 tabletki rano, 1 tabletka po południu i 1 tabletka wieczorem."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmij go ustnie 1/2 kapsułki o południu i 1/2 kapsułki w godzinach spania po posiłku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 tabletkę przez usta codziennie przez 3 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "1 tabletkę pięć razy dziennie, unikać alkoholu."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź połowę kapsułki co 4 do 6 godzin. Możesz pić alkohol podczas przyjmowania tego leku."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Wlać 4 krople do każdego oka 2 razy dziennie, aż do zakończenia."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Przyjmuj dwie tabletki 11 razy dziennie, jeśli to konieczne. nie więcej niż 6 dawek dziennie."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź jedną i pół pigułki raz w tygodniu przed posiłkami."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Pij 10 ml co 12 godzin przez 5 dni."
+},
+{
+"lang": "pl",
+"split": "train",
+"text": "Weź 11 kapsułek rano i 11 kapsułek o południu. możesz przestać przyjmować ten lek, gdy czujesz się lepiej."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "7 gün boyunca yatakta sol gözün içine 2 damla koyun."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "21 gün boyunca cildinize iki patch uygulayın. bu ilacı aldıktan sonra araba kullanmayın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah yarım kapsül, öğleden sonra bir kapsül ve yatak saatlerinde bir kapsül alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabahları 1 ila 2 tablet, öğleden sonra 1 ila 2 tablet, akşamları 1 ila 2 tablet ve uyku saatlerinde 1 ila 2 tablet, tüm ilaç bitene kadar alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "21 gün boyunca günde 2 kez 1 kapsül alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah, öğleden sonra ve akşam saatlerinde 2 tablet kaşığı oral olarak alın.Bu ilacı aldıktan sonra araba kullanabilirsiniz."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Ağızdan öğle saatlerinde yarım kapsül ve yatak saatlerinde üç hap alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Yarım çay kaşığı sabahları, öğleden sonra ve yemeklerden önce yatma saatlerinde ağızdan alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah 2 tablet ve yatak saatlerinde 1 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Gece 2 adet alkol tüketin, alkol tüketin."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah 1 tablet, öğleden sonra 1 tablet ve 7 gün boyunca yatak saatlerinde 1 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "3 gün boyunca sabah 2 tablet alın. aniden durmayın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Her gün 10 gün boyunca bir yemekle 3 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "21 gün boyunca günde 2 kez 1 buçuk hap alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "3 gün boyunca yemekten sonra her gün 2 çay kaşığı verin. daha iyi hissettiğinizde almayı bırakın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sağ gözün içine günde bir kez 2 damla yerleştirin."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Geceleri günde bir kez ağızdan bir hap alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah, öğleden sonra, akşam ve yatak saatlerinde iki tablet alın. tamamlayın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "İhtiyaç duyulduğunda, sol nostrilde her 8 saatte bir bir bir püskürtme kullanın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah yarım tablet, öğleden sonra dört tablet ve akşam yemeğinden sonra 7 gün boyunca 2 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "İhtiyacınız olursa her 12 saatte 2 kapsül alın.Bu ilacı daha iyi hissettiğinizde almayı bırakabilirsiniz."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "30 gün boyunca öğle saatlerinde ağızdan 2 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "4 saatte 4 tablet yiyeceklerle birlikte alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "5 gün boyunca her 4 saatte bir yarım tablet alın. tam yıkayın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Yemeklerden sonra her 4-6 saatte bir 1 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabahları 3 çay kaşığı ve 21 gün boyunca yemeklerden önce yatak saatlerinde 3 çay kaşığı verin."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah 4 tablet ve öğle yemeğinden önce 5 gün boyunca 1 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah 3 kapsül, öğleden sonra 4 tablet, akşam 2 tablet ve yatak saatlerinde 2 kapsül alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "İhtiyaç duyulduğunda her 12 saatte 1 tablet alın. bu ilacı alırken alkol içmeyin."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "İhtiyacınız olursa günde iki kez 4 kapsül alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Günde 4 kez her kulakta 4 damla dökün."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Haftada bir kez cildinize iki patch uygulayın. daha iyi hissettiğinizde kullanmayı bırakın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah 1 kapsül alın, bitene kadar."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "14 gün boyunca yiyeceklerle birlikte günde 3 kez yarım hap alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Tüm ilaçlar bitene kadar günde iki kez ağızdan 2 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Günde bir kez 2 tablet oral olarak alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "İhtiyacınız olduğunda günde 2 kez 3 tablet alın. 24 saat içinde 4'ten fazla doz alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabahları 3 adet inhalasyon ve akşamları 7 gün boyunca 3 adet inhalasyon kullanın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabahları 3 çay kaşığı ve öğleden sonra 3 çay kaşığı verin."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "11 kapsülü boş bir mideyle günde bir kez oral olarak alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Yemekten sonra günde 4 kez 3 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Her 12 saatte 2 tablet alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabahları 3 ml, öğleden sonra 5 ml, akşamları 10 ml ve yatak saatlerinde 10 ml içilir."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "14 gün boyunca yemekten sonra her 8 saatte 3 çay kaşığı ağızdan alın."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "7 gün boyunca her 12 saatte 5 ml alın. bu ilacı aldıktan sonra araba kullanabilirsiniz."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Her 6 saatte 4 damla doğru gözün içine yerleştirin. bu ilacı alırken alkol içmeyin."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Yemekten sonra her gün 3 çay kaşığı alın. daha iyi hissettiğinizde bu ilacı almayı bırakabilirsiniz."
+},
+{
+"lang": "tr",
+"split": "train",
+"text": "Sabah 4 kapsül ve akşam 4 kapsül, 30 gün boyunca yemek yedikten sonra alın."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil satu tablet secara oral dua kali sehari seperti yang diperlukan."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Minum 5 ml setiap hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Berikan 2 ml di pagi hari, tengah hari dan waktu tidur selama 30 hari. alkohol diizinkan dengan obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil satu pil setiap 12 jam sampai selesai."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1/2 pil 11 kali sehari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1/2 tablet setiap hari selama 3 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 1/2 tablet 2 kali sehari hanya ketika diperlukan.Jangan ambil lebih dari 3 dosis dalam 24 jam.Jangan mengemudi setelah mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Gunakan di bagian kiri nostril dua puff di pagi hari, dua puff di tengah hari, dua puff di malam hari dan dua puff di waktu tidur."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil tiga pil dua kali sehari.Jangan berhenti tiba-tiba."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Letakkan satu patch pada kulit setiap hari yang lain.Jangan mengemudi setelah mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil satu hingga dua tablet 4 kali sehari dengan satu hidangan."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 kapsul setiap 4 hingga 6 jam dengan satu hidangan.Jangan mengunyah atau mengunyah."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Letakkan lima tetes di telinga kiri sekali sehari di pagi hari hanya ketika perlu."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil dua kapsul melalui mulut setiap 4 hingga 6 jam. aman untuk memandu."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Letakkan 3 tetes di mata kanan di malam hari. Anda dapat minum alkohol saat mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 2 kapsul sekali sehari hanya ketika diperlukan.Jangan memandu atau menggunakan mesin."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 2 ml di pagi hari, 3 ml di tengah hari dan 2 ml di malam hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Masukkan 3 tetes ke telinga kanan pada waktu tengah hari selama 5 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Minum 5 ml oral sekali sehari sampai semua obat hilang. Anda dapat minum alkohol saat mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 kapsul setengah di bawah lidah setiap 12 jam setelah makan selama 30 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Berikan 5 ml setiap 12 jam dengan makanan.Jangan minum alkohol saat mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 3 puff dengan inhalasi setiap 12 jam."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 puff dengan inhalasi pada waktu tengah hari dan pada waktu tidur selama 14 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil setengah kapsul dengan mulut 5 kali sehari jika perlu. tidak lebih dari 8 dosis per hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Minum 2 ml pada waktu tengah hari sampai selesai.Jangan memandu atau menggunakan mesin."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Gunakan empat puff dengan inhalasi setiap 4 hingga 6 jam.Jangan mengemudi setelah mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Gunakan dua patch pada waktu pagi, dua patch pada waktu tengah hari dan dua patch pada waktu petang."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil tiga pil di pagi hari selama 21 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Letakkan lima tetes di kedua telinga di pagi hari dan di malam hari. Anda dapat mengemudi setelah mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Masukkan satu puff di pagi hari, tengah hari dan di malam hari selama 21 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 kapsul 11 kali sehari. Anda dapat minum alkohol saat mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil setengah kapsul di pagi hari, setengah kapsul di tengah hari dan 1 tablet di waktu tidur dengan makanan."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 3 pil melalui mulut pada waktu tengah hari dan waktu tidur."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1/2 kapsul pada waktu tengah hari dan waktu tidur dengan makanan."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 tablet dengan mulut 2 kali sehari jika perlu. tidak lebih dari 3 dosis per hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 setengah sendok makan setiap hari selama 30 hari. Anda dapat mengemudi setelah mengambil obat ini."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Masukkan 4 tetes ke mata kanan setiap 4 jam.Jangan memandu atau menggunakan mesin."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Masukkan 4 tetes ke mata kanan setiap 6 jam selama 30 hari.Jangan berhenti tiba-tiba."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 pil 1 kali seminggu. sembuh sepenuhnya. jangan rusak."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 2 pil di bawah lidah setiap hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil satu setengah tablet setiap hari selama 5 hari. ia dapat digoreng atau digoreng."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil tiga tablet secara oral di malam hari sebelum makan."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Berikan satu sendok makan setiap dua belas jam.Jangan berhenti mengambil obat ini tanpa meminta dokter Anda."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil 1 tablet dua kali sehari hanya ketika diperlukan. tidak lebih dari 6 dosis per hari. jangan berhenti tiba-tiba."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Letakkan 2 patch pada kulit yang bersih dan kering di pagi hari, tengah hari dan di waktu tidur selama 5 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Masukkan 3 tetes di setiap telinga pada waktu pagi, 3 tetes pada waktu tengah hari dan 2 tetes pada waktu tidur."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Ambil satu pil 2 kali sehari selama 5 hari."
+},
+{
+"lang": "id",
+"split": "train",
+"text": "Gunakan empat puff dengan inhalasi di pagi hari dan di malam hari."
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 2 ครั้งในตอนเช้าจนกว่าจะเสร็จสิ้น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ปาก 1 ยาในตอนเช้า 4 ยาในตอนกลางคืน 1/2 ยาในตอนเย็นและ 2 ยาในตอนนอน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ปล่อย 1 drop ในหูซ้าย 11 ครั้งต่อวัน มันปลอดภัยในการขับรถ"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้แท็บเล็ตหนึ่งทุก 12 ชั่วโมงหากจําเป็น อย่าขับรถหลังจากใช้ยานี้"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้โดยการฉีดสองถุงในตอนเช้าและสองถุงในตอนกลางวัน 30 วัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 2 ปากทุก 6 ชั่วโมงก่อนอาหารจนถึงเสร็จสิ้น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 1/2 โดยปาก 11 ครั้งต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 ครั้งต่อวันเป็นเวลา 14 วัน อย่าสั่นหรือสั่น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้แคปซูล 1 ต่อ 4 ชั่วโมง"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้หนึ่งแคปซูลสองครั้งต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ปากหนึ่งยาในตอนเช้าหนึ่งยาครึ่งยาในตอนกลางวันและ 4ยาในตอนเย็น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 ต่อ 6 ชั่วโมงหลังจากกิน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใส่ 3 หีทุก 4 ถึง 6 ชั่วโมงหากจําเป็น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 ครั้งต่อวัน อย่าดื่มแอลกอฮอล์ในขณะที่ใช้ยานี้"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ให้ 1 แพ็คบนผิวหนึ่งครั้งต่อสัปดาห์เป็นเวลา 10 วัน อย่าดื่มแอลกอฮอล์ในขณะที่ใช้ยานี้"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยาสามครั้งต่อวันด้วยอาหาร อย่าขับรถหรือใช้เครื่องจักร"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ครึ่งช้อนชา 4 ครั้งต่อวันพร้อมกับอาหาร"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 ต่อ 4 ชั่วโมงหลังจากอาหาร"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้แคปซูลสี่ในตอนกลางวัน อย่าสั่นหรือสั่น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ 5 มล. โดยปากสองครั้งต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้สองแคปซูลหนึ่งครั้งต่อวันในตอนเย็น อย่าหยุดทันที"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 11 ครั้ง 3 ครั้งต่อวันหลังจากกิน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ดื่ม 3 มิลลิตรทางปาก 3 ครั้งต่อวันพร้อมอาหาร"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ปล่อย 1 drop ในหูขวา 5 ครั้งต่อวันเป็นเวลา 7 วัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 2 ครั้งต่อวันตามความต้องการ ไม่เกิน 6 ปริมาณต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "5 มิลลิตรในตอนเย็น"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ดูดสี่ถ้วยทุก 4 ถึง 6 ชั่วโมงเป็นเวลา 21 วัน คุณสามารถดื่มแอลกอฮอล์ในขณะที่ใช้ยานี้"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ดื่ม 3ml ในตอนเช้า 3ml ในตอนกลางวัน 3ml ในตอนเย็น 3ml ในตอนเย็น 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml ในตอนเช้า 3ml"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 ต่อ 6 ชั่วโมงเป็นเวลา 21 วัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ปล่อยให้ 5 ปริมาณในแต่ละหูทุกวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ปล่อย 5 ปริมาณในทั้งสองดวงตา 3 ครั้งต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ 1 แคปซูลในปากทุก 4 ชั่วโมงเป็นเวลา 7 วัน อย่าดื่มแอลกอฮอล์"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 2 ต่อ 12 ชั่วโมง"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ปากช้อนชาหนึ่งในตอนเช้าและช้อนชาหนึ่งในตอนนอนพร้อมอาหาร อย่าขับรถหรือใช้เครื่องจักร"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ 2 ช้อนโต๊ะในตอนกลางวันและในเวลานอนหลับ อย่าดื่มแอลกอฮอล์"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ปากสามเม็ดในตอนเช้าครึ่งแคปซูลในตอนกลางวันและ 4แคปซูลในตอนเย็น อย่าขับรถหรือใช้เครื่อง"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใส่ 1 drop ในดวงตาซ้ายทุก 12 ชั่วโมง"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้สามแคปซูลหนึ่งครั้งต่อวันเฉพาะเมื่อจําเป็น ไม่เกิน 2 ปริมาณต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้แท็บเล็ตหนึ่ง 4 ครั้งต่อวันหากจําเป็นพร้อมกับอาหาร อย่าใช้ยามากกว่า 6 ใน 24 ชั่วโมง"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ปล่อย 2 ปริมาณในหูขวา 3 ครั้งต่อวันหากจําเป็น อย่าใช้มากกว่า 2 ปริมาณภายใน 24 ชั่วโมง อย่าหยุดใช้ยานี้โดยไม่ต้องถามแพทย์ของคุณ"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ยา 1 ครั้ง 4 ครั้งต่อวันบนท้องว่างเปล่า"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ปล่อย 3 ปริมาณในแต่ละดวงตาทุก 4 ชั่วโมง 10 วัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้สองแคปซูลในปากทุก 4 ถึง 6 ชั่วโมงหากจําเป็นหลังจากอาหาร มันสามารถแตกหรือขัด"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้หนึ่งแคปซูล 5 ครั้งต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ครึ่งแคปซูลทุก 4 ถึง 6 ชั่วโมงเท่านั้นเมื่อจําเป็นหลังจากอาหาร ไม่เกิน 3 ปริมาณต่อวัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ปากกับอวัยวะเพศ 4 แคปซูลในตอนเช้าและ 4 แคปซูลในเวลานอนหลังจากรับประทานอาหาร 10 วัน"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใช้ภายใต้ภาษา 3 แคปซูลในตอนเช้า 1 แคปซูลในตอนกลางคืน 3 แคปซูลในตอนเย็นจนกว่ายาทั้งหมดจะหายไป อย่าขับรถหลังจากใช้ยานี้"
+},
+{
+"lang": "th",
+"split": "train",
+"text": "ใส่ 3 หีทุก 12 ชั่วโมง"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկացած աչքից մեկ անգամ շաբաթվա ընթացքում խմեք 4 քաղցկեղ։ Այս բուժման հետո չպետք է խմեք:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "4 սմարթֆոնը բուժում է գիշերվա ընթացքում."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ ամեն 4 ժամ մեկ քաղցկեղ կտա. չպետք է մեքենա կտա այս բուժման հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Գնացեք լեզուն մեկ քաղցկեղի առավոտյան, երկու քաղցկեղի առավոտյան եւ երկու քաղցկեղի առավոտյան 21 օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք 11 սմարթֆոնը օրական, եթե անհրաժեշտ է. ոչ ավելի քան 6 սմարթֆոնը օրական:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկացած աչքի 5 րոպեում, եթե անհրաժեշտ է, խմեք 5 րոպե:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Դուք կարող եք խմել խմիչք, երբ դուք օգտագործում եք այս բուժումը."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ 11 անգամ օրվա ընթացքում խմել 11 քաղցկեղ։"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք մեկ քաղցկեղ առավոտյան, առավոտյան եւ առավոտյան 10 օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ ամեն օր 1 քաղցկեղ քաղցկեղի վրա լինի:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ 1–2 քաղցկեղ ամեն 6 ժամ ուտելուց հետո խմել. չպետք է խմել."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք մեկ գլուխ 3 անգամ օրական, ինչպես անհրաժեշտ է ուտելուց հետո. չպետք է ավելի քան 6 տվյալներ 24 ժամվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Երկու օրվա ընթացքում խմեք 2 մլն քնած ժամանակ։"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք մեկ քաղցկեղը ականջից 4 անգամ օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Երկու քաղցկեղ օրական կերակրեք ուտելուց հետո։"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք 3 մլը ականջից օրական երկու անգամ ուտելուց 30 օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ ամեն 12 ժամ մեկ քաղցկեղ կտա."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ 1 սմարթֆոնը մեկ անգամ շաբաթվա ընթացքում ուտելուց առաջ 30 օր:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Մի քաղցկեղ խմեք օրական երկու անգամ 14 օրվա ընթացքում. դուք կարող եք քայլել այս բուժման հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ավելի քան 4 քաղցկեղը մաքրեք ականջ ականջին 3 անգամ օրական միայն այն ժամանակ, երբ անհրաժեշտ է:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ 1 սմարթֆոնը ամեն 6 ժամ ուտելուց հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "4 սմարթֆոնը առավոտյան եւ 4 սմարթֆոնը քնած ժամանակ 7 օրվա ընթացքում ուտելուց հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ 4 մլն քաղցկեղը մեկ անգամ օրվա ընթացքում 3 օրվա ընթացքում."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ավելի քան 5 մլն քաղցկեղ է տվել 5 օրվա ընթացքում."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եք խմել մի քաղցկեղ ականջով ամեն 4-6 ժամ ուտելուց հետո, դուք կարող եք խմել կամ խմել այն:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկացած 8 րոպեից մեկ քաղցկեղը պետք է լինի ուտելուց առաջ:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ 11 քաղցկեղ 2 անգամ օրական."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Երկու քաղցկեղ օրական երեք անգամ ուտելուց հետո, մինչեւ որ բոլոր բուժումը կորցրվի:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Երկու քաղցկեղ օրական, դուք կարող եք խմել կամ խմել:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ 11 մլն քաղցկեղ կերակրեք լեզուն, առավոտյան ուտելուց հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "2 սմարթֆոն 4 անգամ օրական."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եք վերցնել 1/2 սմարթֆոնը առավոտյան, երկու սմարթֆոնը առավոտյան եւ 4 սմարթֆոնը առավոտյան 21 օրվա ընթացքում: Դուք կարող եք քայլել այս հիվանդության հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ քաղցկեղի քաղցկեղը տրամադրել ամեն 12 ժամ, եւ դադարեցնել այն, երբ դուք ավելի լավ եք զգում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք երկու քաղցկեղը 3 անգամ օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օրական 4 անգամ խմեք 1 քաղցկեղ, ոչ թե մեքենան, ոչ թե մեքենան:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "1 քաղցկեղ քնեք ուտելուց հետո:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Երկու անգամ շաբաթվա ընթացքում բուժեք այս բուժումը, առանց որեւէ հարցի ձեր բժիշկին:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ երեք օրվա ընթացքում մեկ քաղցկեղը կփրկվի."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք 3 սմարթֆոնը առավոտյան 7 օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եք խմել 4 քաղցկեղը առավոտյան, առավոտյան եւ քնած ժամանակ, երբ դուք ուտում եք. չպետք է խմել խմել այս բուժման ժամանակ:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ ամեն 4–6 րոպե 10 մլն քաղցկեղ տվեք, եթե անհրաժեշտ է. չպետք է մեքենա կամ մեքենա օգտագործեք:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եք խմել մեկ գլուխը լեզուն 4 անգամ օրվա ընթացքում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Օգտագործեք մի քաղցկեղ մաքուր, մաքուր քաղցկեղի վրա մեկ անգամ օրվա ընթացքում. դուք կարող եք խմել խմիչք, երբ դուք օգտագործում եք այս հիվանդությունը:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ ամեն 6 րոպե 2 սմարթֆոնը մաքուր սմարթֆոնի վրա կանգնեցնեմ. չպետք է խմել."
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եք խմել 10 մլն քաղցկեղ, մինչեւ որ բոլոր բուժումը կորցրվի. դուք կարող եք դադարեցնել այս բուժումը, երբ դուք ավելի լավ եք զգում:"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Երկու քաղցկեղի քաղցկեղը առավոտյան եւ մեկ քաղցկեղի քաղցկեղը առավոտյան։"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկանում եմ, որ քաղցկեղը կփրկվի առավոտյան, եւ 4 քաղցկեղ կփրկվի առավոտյան, 14 օրվա ընթացքում։ Ամբողջ քաղցկեղը կփրկվի։"
+},
+{
+"lang": "hy",
+"split": "train",
+"text": "Ցանկացած Nostril- ում 4 խմիչք է օգտագործվում առավոտյան եւ 4 խմիչք է օգտագործվում քնած ժամանակ 3 օրվա ընթացքում. չպետք է խմել խմիչք այս հիվանդության ժամանակ:"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុច 3 ស្លាកនៅក្នុងស្លាកខាងត្បូង 2 សប្តាហ៍។ អ្នកអាចកាត់បន្ថយការប្រើវាពេលដែលអ្នកស្អាត។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិត 2 កម្រិត 11 ថ្ងៃក្នុង 30 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ការសាងសាយ 2 ដង 2 ដង ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុច 3 ស្លាកនៅក្នុងស្លាកខាងត្បូង 3 ស្លាកមួយថ្ងៃតែនៅពេលវេលាដែលត្រូវ."
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទោះជាយ៉ាងណាក៏ជាកម្រិតមួយនៃការប្រើប្រាស់រយៈពេលមួយថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "អត់ 1/2 សីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលី"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ការផ្តល់ជូន 3 mL ក្នុងរយៈពេល 4-6 ម៉ោង ប្រសិនបើត្រូវការ។ មិនមែនជា 3 doses ក្នុងថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ការផ្តល់ជូន 1 សីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលី"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាក"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្ម"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "អាហារមួយម៉ែត្រមួយម៉ែត្រក្នុងថ្ងៃនេះ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតថ្នាំបីកម្រិតថ្នាំបីកម្រិតថ្នាំបីកម្រិតថ្នាំបីកម្រិតថ្នាំបីកម្រិតថ្នាំបីកម្រិតថ្នាំ"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទោះជាយ៉ាងណាក៏ជាកម្រិតមួយនៃកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទិញ 1 ទៅ 2 កាបូបមួយថ្ងៃជាមួយអាហារ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិត 1 កម្រិតមួយរយៈពេល 8 ម៉ោងរយៈពេល 21 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "បំពង់ 1/2 បំពង់រយៈពេល 12 ម៉ោង។ ប្រសិនបើត្រូវការ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទិញ 4 មីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលី។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "5 ស្លាកក្នុងស្លាកខាងត្បូងនៅពេលដែលត្រូវតែ 12 ម៉ោង។ មិនមែនជា 4 ស្លាកក្នុងថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "1 ស្លាក 4 សប្តាហ៍តែនៅពេលវេលា។ មិនមែនជា 8 សប្តាហ៍ក្នុងថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទិញ 4 ស្លាក 2 សប្តាហ៍តែនៅពេលដែលត្រូវការ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតថ្នាំមួយ 6 ថ្ងៃជាមួយអាហារ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "សាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យ"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "សាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យ"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុច 1/2 ស្លាករយៈពេល 4 ម៉ោង។ ទោះបីការចុចវា នៅពេលដែលអ្នកចង់អារម្មណ៍ល្អ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុចអាហាររយៈពេល 5 ថ្ងៃក្នុងរយៈពេល 3 កាបូបនិងការចុចអាហាររយៈពេល 3 ថ្ងៃក្នុងរយៈពេល 3 ថ្ងៃក្នុងរយៈពេល 3 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទោះជាយ៉ាងណាស់អ្នកត្រូវការប្រើ 4 កែត្រក្នុងមួយថ្ងៃ 5 សប្តាហ៍។ ទោះជាយ៉ាងណាស់អ្នកត្រូវការប្រើ 8 កែត្រក្នុង 24 ម៉ោង។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ការប្រើប្រាស់បណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញបណ្តាញ"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុចរយៈពេលពីរដងក្នុងការសាងសាយរយៈពេល 3 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាក"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិត 1 1/2 កម្រិតអ៊ីណុក 6 ថ្ងៃ។ អ្នកអាចកាត់បន្ថយឬកាត់បន្ថយ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "1 ស្លាកក្នុងរយៈពេលថ្ងៃនេះ។ មិនស្លាកឬស្លាក។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "អាហារ 4 មីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមី"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "1 កម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិតកម្រិត"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "2 ស្លាកនៅថ្ងៃចុងក្រោយនិងនៅថ្ងៃចុងក្រោយបន្ទាប់ពីអាហារ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "អាហារ 1 និង 1 សីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលីលី"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទិញ 2 កាបូប 11 ថ្ងៃក្នុង 10 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្ម"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "កម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំកម្រិតថ្នាំ"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "2 កម្រិតអ៊ីណុកនៅពេលវេលាដំណើរ 14 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទិន្នន័យ 10 មីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមីមី"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុច 2 ស្លាកក្នុងរយៈពេល 4 ម៉ោងក្នុងរយៈពេលមួយ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ចុចក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយក្នុងរយៈពេលមួយ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ទោះជាយ៉ាងណាស់អ្នកត្រូវតែទិញ 1 សង់ទីម៉ែត្រមួយថ្ងៃ 7 ថ្ងៃ។"
+},
+{
+"lang": "km",
+"split": "train",
+"text": "ការប្រើប្រាស់ 4 ស្លាកដោយការស្លាក 11 សប្តាហ៍។ ស្លាកត្រូវបានអនុញ្ញាតជាមួយការប្រើប្រាស់អ៊ីណុកនេះ។"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রয়োজনীয়ভাবে দিনে চারবার দুটি ট্যাগ নেবেন. প্রতিদিন ৬টি ডোজের বেশি নয়।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ৮ ঘণ্টার মধ্যে প্রতিটি কানে দুটো ড্রাগ ইনজেক্ট করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "30 দিনের জন্য একটি ট্যাবলি ট্যাবলি দিনে একবার মুখে নিন. আপনার ডাক্তারকে জিজ্ঞাসা ছাড়া এই ড্রাগটি গ্রহণ বন্ধ করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতিদিন একবার বাম কানে ৫টি ড্রাগ ইনজেক্ট করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সপ্তাহে একবার দু’টি ট্যাবলেট দাও।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "1 1/2 ক্যাপসুল oral 3 বার প্রতিদিন খাবার সঙ্গে গ্রহণ করুন. আপনার ডাক্তারকে জিজ্ঞাসা ছাড়া এই ড্রাগটি গ্রহণ বন্ধ করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "১০ দিনের জন্য ঘুমের সময় এক ও অর্ধেক টেসপোনা দিন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে তিনটি ট্যাবলেট ও খাবার পরে তিনটি ট্যাবলেট ঘুমে নিন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রয়োজন হলে দিনে তিনবার ডান চোখে তিনটি ড্রাগ রাখুন. দিনে তিনটি ডোজের বেশি নয়।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "14 দিনের জন্য খাবার পরে দিনে ছয়বার দু’টি মল পান করুন. আপনি এই ড্রাগটি গ্রহণ করার সময় অ্যালকোল পান করতে পারেন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ১২ ঘণ্টার মধ্যে ১১ টি ট্যাবলেট গ্রহণ করুন, যখন একটি খাবারের সাথে প্রয়োজন হয় তবে 24 ঘণ্টার মধ্যে ৩ টি ট্যাবলেটের বেশি গ্রহণ করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতিদিন একটি প্যাকেজ পেটে রাখুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "খাবারের সাথে প্রতিদিন 1/2 ক্যাপসুল 2 বার গ্রহণ করুন. ড্রাইভ বা মেশিন ব্যবহার করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দিনে একবার প্রতিটি কানে 1 ড্রাগ ইনস্টল করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সপ্তাহে একবার এক ও অর্ধেক ট্যাগ নেবেন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে এবং ঘুমের সময় বাম চোখে 3 ড্রাগ রাখুন. ড্রাইভ বা মেশিন ব্যবহার করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দিনে ১১ বার একটি ট্যাবলসপোন দিন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ৪ ঘণ্টার মধ্যে তিনটি ট্যাবলেট গ্রহণ করুন. এই ড্রাগটি গ্রহণ করার সময় অ্যালকোজ পান করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে তিনটি ড্রাগ এবং দুপুর তিনটি ড্রাগ প্রত্যেকের অন্তর্ভুক্ত করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ৪ ঘণ্টার মধ্যে দুটি ইনজেকশন দিয়ে দুটি পুফ ব্যবহার করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ১২ ঘণ্টা এক ট্যাবলেট গ্রহণ করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "এই ড্রাগ গ্রহণ করার পরে ড্রাইভ করবেন না, এই ড্রাইভ গ্রহণ করার পরে ড্রাইভ করবেন না, এই ড্রাইভ গ্রহণ করার পরে ড্রাইভ করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতিদিন খাবার দিয়ে 1 ক্যাপসুল জেনে নিন. আপনি ভালো অনুভূতি পেলে এই ড্রাগটি গ্রহণ বন্ধ করতে পারেন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দিনে দুইবার ইনজেকশন দ্বারা চারটি পুফ ব্যবহার করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ১২ ঘণ্টার মধ্যে তিনটি ট্যাবলেট গ্রহণ করুন ২১ দিনের জন্য।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে, দুপুর এবং ঘুমের সময় খাবার পরে 30 দিনের জন্য 1 ট্যাবলেট দাও।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "ঘুমের সময় দিনে একবার মুখে তিনটি ট্যাবলি পুষ্টি দিন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে চারটি ট্যাবলেট এবং দুপুরে চারটি ট্যাবলেট গ্রহণ করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দিনে পাঁচবার দু’টি ট্যাবলেট দাও।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে একটি ট্যাবলেট গ্রহণ করুন, দ্রুত বন্ধ করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "একটি ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক ওভারে এক"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দুপুরে দু"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "খাদ্যের সাথে প্রয়োজনীয়ভাবে প্রতি 4 ঘন্টা 4 ক্যাপসুল oralভাবে গ্রহণ করুন. প্রতিদিন 2 ডোজের বেশি নয়।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রয়োজনীয়ভাবে প্রতিদিন 2 বার 1 ওভার ওভার পান করুন. 24 ঘণ্টার মধ্যে 4 ডোজের বেশি গ্রহণ করবেন না. ড্রাইভ বা মেশিন ব্যবহার করবেন না."
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দিনে একবার একটি ট্যাবলেট নিতে, একটি खाली জায়গায়।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে এক ক্যাপসুল এবং খাবার আগে দুপুরে এক ক্যাপসুল নেবেন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "4 থেকে 6 ঘণ্টার মধ্যে 3 ক্যাপসুল গ্রহণ করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "দিনে একবার 4 মিলিটার পান করুন, যখন খাবারের সাথে প্রয়োজন হয়।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "খাবার পরে দিনে দু’বার ক্যাপসুল গ্রহণ করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতিদিন দু’টি ট্যাবলেট দাও।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "খাবার পর প্রতিদিন দুটি ট্যাগ ট্যাগ করুন, চালানোর জন্য নিরাপদ।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "খাবার পরে প্রতি 8 ঘণ্টার মধ্যে অর্ধেক ট্যাবলেট নেওয়া হয়।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "5 দিনের জন্য প্রতি 12 ঘণ্টা 3 টি ট্যাবলেট গ্রহণ করুন. আপনার ডাক্তারকে জিজ্ঞাসা ছাড়া এই ড্রাগটি গ্রহণ বন্ধ করবেন না।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রতি ৬ ঘণ্টার মধ্যে তিনটি নজরে ইনফল করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "বাম চোখে দুপুরে একটি ড্রপ এবং ঘুমের সময় দুটো ড্রপ রাখুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "প্রয়োজনীয়ভাবে দিনে দুইবার 3 টি ইনফাউজ করুন. 24 ঘণ্টার মধ্যে 3 ডোজেরও বেশি গ্রহণ করবেন না. আপনি ভালো অনুভব করলে এই ড্রাগটি গ্রহণ বন্ধ করতে পারেন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে তিনটি ক্যাপসুল, দুপুর এক ক্যাপসুল, রাতে এক ক্যাপসুল এবং সাত দিনের জন্য ঘুমের সময় এক ক্যাপসুল গ্রহণ করুন।"
+},
+{
+"lang": "bn",
+"split": "train",
+"text": "সকালে একটি প্যাচ, দুপুর এক প্যাচ এবং রাতে ৩০ দিনের জন্য একটি প্যাচ রাখুন।"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਦਿਨ 3 ਵਾਰ ਨਕਸ਼ੇ ਵਿੱਚ 4 ਬੂਫ ਦੀ ਵਰਤੋਂ ਕਰੋ. ਨਤੀਜੇ ਨੂੰ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ ਹਮੇਸ਼ਾ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "4 ਟਿਊਬ ਟਿਊਬ ਨੂੰ ਆਟੋਮੈਟਿਕ ਵਿੱਚ ਵਰਤੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਟਿਊਬ ਟਿਊਬ 3 ਵਾਰ ਦਿਨ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "5 ਮਿਲੀਮੀਟਰ 'ਤੇ ਅਤੇ 5 ਮਿਲੀਮੀਟਰ 'ਤੇ ਭੋਜਨ ਦੇ ਨਾਲ ਭੋਜਨ ਦੇ ਨਾਲ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2 mL, ਮਹੀਨੇ ਪਹਿਲਾਂ 2"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "5 ਦਿਨ ਲਈ 4 ਘੰਟੇ ਦੇ ਬਾਅਦ 2 ਕਪਸੂਲੇਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਤੁਹਾਨੂੰ 5 ਦਿਨ ਲਈ 1 ਪੈਕ ਤੇ ਪੈਕ ਕਰ ਸਕਦੇ ਹੋ. ਤੁਹਾਨੂੰ ਇਸ ਫਾਰਮ ਨੂੰ ਵਰਤਣ ਦੇ ਤੌਰ ਤੇ ਇਲੈਕਟ੍ਰਾਨਿਕ ਪੈਕ ਕਰ ਸਕਦੇ ਹੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਟੈਟੂ ਟੈਟੂ ਨੂੰ ਹਰ 12 ਘੰਟੇ ਦੇ ਬਾਅਦ ਸਿਰਫ ਲੋੜ ਹੈ. 24 ਘੰਟੇ ਦੇ ਬਾਅਦ 3 ਟੈਟੂ ਨੂੰ ਵੱਧ ਨਾ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "11 ਫਾਰਮੂਲਾ ਨੂੰ ਦਿਨ ਵਿੱਚ 4 ਵਾਰ ਪ੍ਰਾਪਤ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਟਾਈਮ ਦੇ ਬਾਅਦ 4-6 ਟਾਈਮ ਦੇ ਬਾਅਦ 3 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "4 ਮਿਲੀਮੀਟਰ ਦਿਨ ਵਿੱਚ 4 ਵਾਰ ਟੈਟੂ ਕਰਨ ਲਈ, ਨੂੰ ਪੂਰਾ ਕਰਨ ਲਈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਹਰ 6 ਘੰਟੇ ਦੇ ਬਾਅਦ 5 ਟਿੱਪਣੀ ਨੂੰ ਲਾਈਨ ਸੌਦੇ ਵਿੱਚ ਪੋਸਟ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਦਿਨ 2 ਟਿੱਪਣੀ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਟਿਊਬ ਟਿਊਬ ਨੂੰ 1 ਵਾਰ ਹਰ ਦਿਨ ਵਰਤੋ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "10 ਮਿਲੀਮੀਟਰ ਨੂੰ ਹਰ 4 ਘੰਟੇ ਦੇ ਬਾਅਦ ਇੱਕ ਭੋਜਨ ਦੇ ਨਾਲ ਭੋਜਨ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ ਮਹੀਨੇ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਭੋਜਨ ਦੇ ਬਾਅਦ ਹਰ 8 ਘੰਟੇ ਦੇ ਬਾਅਦ 3 ਮਿਲੀਲੀਮੀਟਰ ਦੀ ਪਾਈਨ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਮਿਲੀਮੀਟਰ ਮਹੀਨੇ ਦੇ ਨਾਲ ਇੱਕ ਭੋਜਨ ਦੇ ਨਾਲ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਮਿਲੀਮੀਟਰ 'ਤੇ ਡਿਸਪਲੇਅ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪਣੀ ਦੇ ਬਾਅਦ 1 ਟਿੱਪ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "10 ਮਿਲੀਮੀਟਰ ਮੱਛੀ ਅਤੇ 3 ਦਿਨ ਦੇ ਲਈ ਬਾਲਗ ਦੇ ਸਮੇਂ ਤੇ ਮੱਛੀ ਦੇ ਨਾਲ ਪੋਸਟ ਕਰਨ ਲਈ. ਇਹ ਮੱਛੀ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੇ ਬਾਅਦ ਨੈੱਟਵਰਕ ਨੈੱਟਵਰਕ ਨੈੱਟਵਰਕ ਨੈੱਟਵਰਕ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "5 ਮਿਲੀਮੀਟਰ ਨੂੰ 10 ਦਿਨ ਦੇ ਲਈ ਦਿਨ 11 ਵਾਰ orally எடுத்து. ਨਮੂਨੇ ਦੇ ਤੌਰ ਤੇ ਬਚਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਮਿਲੀਮੀਟਰ 'ਤੇ ਅਤੇ 10 ਦਿਨ 'ਤੇ ਪਾਈਨ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਮਿਲੀਮੀਟਰ ਮੱਛੀ ਦੇ ਬਾਅਦ ਮੱਛੀ ਦੇ ਬਾਅਦ ਮੱਛੀ ਦੇ ਬਾਅਦ ਮੱਛੀ ਦੇ ਬਾਅਦ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਮੱਛੀ ਵਿੱਚ 4 ਕੰਬਾਈ ਅਤੇ 4 ਕੰਬਾਈ ਦੀ ਘਰੇਲੂ ਵਿੱਚ ਮੱਛੀ ਨੂੰ ਵਰਤੋ. ਇਸ ਮੱਛੀ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਆਪਣੇ ਆਪ ਨੂੰ ਆਪਣੇ ਆਪ ਨੂੰ ਖੋਜ ਕਰਨ ਲਈ ਯਕੀਨੀ ਨਹੀਂ ਹੈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਦਿਨ ਦੇ ਬਾਅਦ 6 ਘੰਟੇ ਦੇ ਬਾਅਦ ਇੱਕ ਪਲੈਟ ਦੀ ਵਰਤੋਂ ਕਰੋ. ਇਹ ਟੈਟੂ ਦੇ ਨਾਲ ਅਲਮੀਨੀਅਮ ਨੂੰ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ 1 ਟੈਟੂ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਮਿਲੀਮੀਟਰ 'ਤੇ, 3 ਮਿਲੀਮੀਟਰ 'ਤੇ, ਅਤੇ 2 ਮਿਲੀਮੀਟਰ 'ਤੇ ਭੋਜਨ ਦੇ ਨਾਲ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਟੈਟੂ ਟੈਟੂ ਨੂੰ 30 ਦਿਨ ਦੇ ਲਈ 8 ਘੰਟੇ ਦੇ ਅੰਦਰ-ਅੰਦਰ ਕਰਨ ਲਈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "30 ਦਿਨ ਦੇ ਲਈ 1 ਕਾਪੀਰਾਈਟ ਦੀ ਵਰਤੋਂ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਹਰ 12 ਘੰਟੇ ਦੇ ਬਾਅਦ ਹਿੱਸੇ ਦੇ ਟੈਟੂ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹਿੱਸੇ ਦੇ ਹ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਇੱਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ ਪਲਾਸਟਿਕ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਟੈਟੂ ਟੈਟੂ ਦੀ ਲੋੜ ਦੇ ਤੌਰ ਤੇ ਦਿਨ 2 ਵਾਰ ਦੀ ਲੋੜ ਹੈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1 ਟਾਈਮ ਦੇ ਬਾਅਦ 1"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਮਹੀਨੇ 'ਤੇ ਲਾਈਵ ਹਿੱਸੇ ਵਿੱਚ 4 ਟਿੱਪਣੀ ਪੋਸਟ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "ਇੱਕ ਪੇਚ, 10 ਦਿਨ ਦੇ ਅੰਦਰ, morgue, noon, evening, and bedtime ਤੇ ਸੁੰਦਰ, ਰੌਸ਼ਨੀ ਅਤੇ ਰੌਸ਼ਨੀ ਤੇ ਪੇਚ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "10 ਦਿਨ ਦੇ ਬਾਅਦ 5 ਟਿੱਪਣੀ ਨੂੰ ਲਾਈਨ ਹਿੱਸੇ ਵਿੱਚ ਇੰਸਟਾਲ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ ਟਾਈਪ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "3 ਦਿਨ ਦੇ ਅੰਦਰ ਦਿਨ ਵਿੱਚ 1 ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਟਾਈਮ 1 ਟਾਈਮ 1 ਟਾਈਮ 1 ਟਾਈਮ 5 ਦਿਨ"
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਮਿਲੀਲੀਮੀਟਰ ਹਰ ਦਿਨ oral ਵਿੱਚ ਪ੍ਰਾਪਤ ਕਰੋ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "14 ਦਿਨ ਲਈ ਇੱਕ ਦਿਨ ਦੇ ਨਾਲ 4 mL 3 ਵਾਰ ਦੀ ਵਰਤੋਂ ਕਰੋ. ਤੁਹਾਨੂੰ ਚੰਗਾ ਹੋ ਸਕਦੀ ਹੈ, ਜੇ ਤੁਹਾਨੂੰ ਇਸ ਫਾਰਮੂਲੇਟ ਦੀ ਵਰਤੋਂ ਕਰਨ ਦੀ ਯੋਗ ਹੋ ਸਕਦਾ ਹੈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "14 ਦਿਨ ਦੇ ਬਾਅਦ ਭੋਜਨ ਦੇ ਬਾਅਦ 3 teaspoons ਦਾ ਭੋਜਨ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "1 ਤੋਂ 2 ਟੈਟੂ ਦੇ ਟੈਟੂ ਨੂੰ ਦਿਨ 2 ਵਾਰ ਦੇ ਅੰਦਰ-ਅੰਦਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ."
+},
+{
+"lang": "pa",
+"split": "train",
+"text": "2 ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ ਟਾਈਮ"
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați două capsule la fiecare 4 ore timp de 5 zile."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 2 comprimate la fiecare 4 ore după cum este necesar."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Beți 3 ml la fiecare 4 ore după masă."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o pastilă orală la fiecare 8 ore înainte de mese."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1-2 pastile de 11 ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Ia 2 capsule orale de patru ori pe zi timp de 7 zile."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 5 ml la culcare. nu opriți brusc."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o pilula o dată pe zi numai atunci când este necesar. nu mai mult de 6 doze pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 4 comprimate în fiecare zi după masă."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați oralmente o lingură de ceai dimineața, o lingură de ceai la miezul zilei, o lingură de ceai seara și o lingură de ceai în timpul nopții timp de 7 zile."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1-2 comprimate o dată pe zi seara. nu rupeți sau înghițiți."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Puneți trei picături în urechea stângă la fiecare 4 ore. puteți înceta să luați acest medicament atunci când vă simțiți mai bine."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1 comprimat de 6 ori pe zi cu alimente."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1 comprimat în fiecare zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați trei pastile o dată pe zi, dacă este necesar. nu mai mult de 3 doze pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Utilizați un puff prin inhalare o dată pe zi în timpul nopții."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Apăsați o patch pe piele de 3 ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Puneți o picătură în urechea stângă de 4 ori pe zi până la finalizare."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1 pilula de trei ori pe zi după mese."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Puneți 1 picătură în fiecare ochi la fiecare 12 ore."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Utilizați 4 bufete în ambele nastrile dimineața și seara."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 3 linguri la fiecare 6 ore numai atunci când este necesar după masă. nu mai mult de 8 doze pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați două comprimate la miezul zilei și două comprimate la ora de culcare."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1 capsulă pe gură de două ori pe zi timp de 21 de zile. nu conduceți după ce ați luat acest medicament."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Intrați cinci picături în ochiul drept de 6 ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o jumătate de capsulă dimineața și patru comprimate seara cu o masă."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Puneți 2 picături pe piele dimineața."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 11 pastile orale de 2 ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Beți 10 ml dimineața."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 2 comprimate de 5 ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 2 linguri de ceai dimineața. nu conduceți după ce ați luat acest medicament."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o tabletă și jumătate în fiecare zi până la finalizare."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 5 ml oral seara."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1 linguriță o dată pe zi după cum este necesar. nu luați mai mult de 6 doze în 24 de ore."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o capsulă în fiecare zi timp de 5 zile. evitați alcoolul."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o tabletă pe gură la fiecare 8 ore."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Puneți 2 picături în ochiul drept la miezul nopții."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Dă 2 linguri de mese de patru ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați o pastilă pe gură o dată pe săptămână după masă."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați trei linguri de 3 ori pe zi timp de 5 zile. puteți bea alcool în timp ce luați acest medicament."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Se aplică o picătură în ochiul drept o dată pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 1-2 pastile la fiecare 8 ore după masă."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Utilizați două bufete în nostrilul drept la culcare."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați 2 comprimate orale dimineața, jumătate de capsulă la miezul zilei și două capsule la ora de culcare."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Luați una și jumătate de comprimat oral de două ori pe zi."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Puneți 1 patch pe piele curată, uscată dimineața, la miezul nopții, seara și în timpul nopții."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Utilizați un puff prin inhalare de două ori pe zi. nu încetați să luați acest medicament fără să vă întrebați medicul."
+},
+{
+"lang": "ro",
+"split": "train",
+"text": "Dați două linguri de ceai o dată pe zi dimineața după masă."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 tablèt oralman 2 fwa nan jou apre chak men."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 tablèt lè la 1 fwa nan jenn. pa pèmèt doktor ou pa pran sa a medikal."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Dapre 2 pouf nan inhalasyon nan midi. Alcohol se autorize ak medikament sa a."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 tablèt lè la yon fwa chak jou kòm bezwen. pa plis pase 8 dosis per jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Apli 2 patch sou kouri net, sèks 3 fwa per jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Toute 4 èdtan gen 3 tablèt nan mond."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Dapre 2 tablèt lè la nan bedtime ak manje."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pou itilize 4 pouf nan inhalasyon nan tan an. Ou ka koupe apre pran sa a medikal la."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Yon tablèt pran oral twou nan jou apre chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "1 tablèt chak 6 èdtan pou 10 jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Dapre 2 tablèt lè a chak 12 èdtan kòm bezwen. pa pran plis pase 4 dos yo nan 24 èdtan."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 tablèt chak 4 èdtan apre chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "3 kapselè chak jou ak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak chak."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pwodwi 2 patch sou yon pwa, sèks nan dimann, dimann, dimann, ak lè yo. Ou ka koupe poutèt yo pran sa a medikal."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Kòm 2 tablespoons nan jenn la."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pou itilize 4 pous yo pa inhalasyon nan matin, sou midi, nan jenn ak nan tan an nan 7 jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Konsume 1 kapsel chak 4 a 6 èdtan si ou bezwen."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Plase 5 dam nan ou la nan chak jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "3 ml nan matin. Evite alkol."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Yon tablèt gen 2 fwa nan jou apre chak men."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Yon kapsel la nan lè la nan jenn sou yon moute a. Ou ka fè pran sa a medikaman lè ou se byen."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Toute 3 kapsel la nan lè sa a yon fwa nan jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pwodwi yon dam nan ou la nan ranm ak nan tan an. Pa pèmèt pran sa a medikal pa mande doktè ou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Done 4 mL chak 4 a 6 èdtan sèlman lè bezwen. pa pran plis pase 8 dos yo nan 24 èdtan."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pwodwi 3 dam nan okenn lan nan vakans pou 10 jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Inhalasyon 4 pouf nan jenn pou 30 jou. Stop pran li lè ou se pi bon."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Nanbale 2 dam nan chak ok 6 fwa nan jou sèlman lè bezwen. pa koupe oswa sèvi ak machin."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "1 tablèt 4 fwa nan jou apre chak chak chak chak chak jou pou 5 jou. pa klike oswa klike."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Yon pou nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan"
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Yon tablèt te pran 3 fwa nan jou. Alcohol se autorize ak medikament sa a."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "11 pil oral chak 4 a 6 èdtan."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "1 tablèt chak 6 èdtan lè tout medikaman te tanpe."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Toute 3 tablèt chak jou nan matin."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 tablèt nan matin ak yon men pou 5 jou. Ou ka pèmèt pran sa a medikal lè ou se byen."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pwodwi 3 dam nan okenn la nan chak 8 èdtan. pa koupe oswa sèvi ak machin."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Konsume oral 4 kapsel la nan matin ak 3 tablèt la nan jenn."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pou itilize de pwen nan tou de nosrils 11 fwa nan jou. pa koupe poutèt pran sa a medikal la."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Pwi mL 11 fwa nan jou sèlman lè bezwen."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Toute 3 tablèt 3 fwa nan jou apre chak men."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Yon tablèt chak 8 èdtan."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "3 tablespoons chak 6 èdtan sou yon estomac vide. pa koupe pousantaj sa a."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 tablèt nan lè nan ranm ak jenn."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "4 kapsel la nan jenn an, prèske chak men."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "2 kapsel la nan matin ak 1 tablèt nan moute. pa fè yon swen oswa swen."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "1 tablèt nan matin, 1 kapsel nan moute ak 3 kapsel nan lè la."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "Done yon pousèt chak 12 èdtan sèlman lè bezwen ak yon pran. Ou ka koupe pousèt yo pran sa a medikament."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "pran 1/2 tablèt nan lè chak jou."
+},
+{
+"lang": "ht",
+"split": "train",
+"text": "1 kapsel la nan matin, 2 kapsel la nan mitwaye ak 3 tablèt la nan lè la."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ah ku saabsan 1 tablet iyo 3 tablet ka mid ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan"
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan 1 iyo mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "3 tableta oo ku saabsan 4 ka 6 ka hor ee 30 ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaa jira 2 tablet ka hor 2 ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Xalinta 2 ka mid ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaa la soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ah 11 kapsulaan ku ay ku ay ka mid ah oo ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay ku ay"
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Ma soo xiriir 10 ml 1 ka hor 5 ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku soo saarka ah oo ku soo saarka ah oo ku soo saarka ah oo ku soo saarka ah oo ku soo saarka ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "2 kapsulaad ku saabsan 4 ka hor ee 7 ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Soo dejiyo 3 ml la googga oo ku soo saarka iyo ku soo saarka. ku soo saarka ku soo saarka."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "1 tableta ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "1 1/2 tableta la dhismaha 3 ka dhismaha ku dhismaha 30 ka dhismaha. ka dhismaha ku dhismaha dhismaha."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "1 tableta ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "4 tableta oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku soo saarka ah oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku soo saarka ah oo ku soo saarka ah oo ku soo saarka ah oo ku soo saarka ah oo ku soo saarka ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku soo saacada 5 ka hor. Waxaan ku soo saacada ku soo saacada ku soo saacada ku soo saacada."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ah ka mid ka mid ah ka mid ah ka mid ah ka mid ah ka mid ah ka mid ah ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ah 2 tablet ka mid ah 5 ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "3 dharinta dharinta dharinta dharinta dharinta dharinta dharinta dharinta dharinta"
+},
+{
+"lang": "so",
+"split": "train",
+"text": "1 tabl ka mid ah 1 ka mid ah. Ka mid ah ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "2 kaasada 11 kaasada ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "4 dhismaha in la mid ah 3 ka hor. Waxaad ka mid ka mid ka mid ka mid ah oo ka mid ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Inhale 4 ku'aay in ay ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "1 kapsula ka hor ka hor ka hor ka hor ka hor ka hor ka hor ka hor ka hor ka hor ka hor ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan 11 tableta oo ku saabsan ku saabsan dhismaha."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku soo saarka 5 dhismaha in la dhismaha la dhismaha la dhismaha la dhismaha la dhismaha."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan inhalation oo ku saabsan 3 ka mid ah oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation oo ku saabsan inhalation."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "1 kapsula 1 ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan 2 tableta 4 ka hor."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaa jira 3 kapsula ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan 2 ka mid ka mid ah 2 ka mid ah oo ka mid ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir oo ku soo xiriir."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Waxaan ku saabsan 2 ka mid ah 2 ka mid ka mid ka mid ah."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Ma soo xiriir oo ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan ku saabsan."
+},
+{
+"lang": "so",
+"split": "train",
+"text": "Ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka"
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 11 pastilles una vegada a la setmana. no beure alcohol mentre pren aquest medicament."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Posar 4 gotes a l'ull esquerre dues vegades al dia."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Posar 1 gota a l'ull dret 2 vegades al dia."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 4 càpsules oralment una vegada al dia."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Dóna dos tauletes oralment a la nit amb menjar."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 4 píndoles per boca a la nit amb un àpat."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Posar tres gotes a l'ull dret a la nit."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Posar 5 gotes a l'orella dreta cada 8 hores."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre oralment quatre píndoles al matí, quatre píndoles al migdia i quatre píndoles al llit."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre dues càpsules oralment 3 vegades al dia només quan sigui necessari. no més de 4 dosis al dia."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 1 tassada per boca al llit després de menjar. no s'atura de sobte."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prengui una càpsula oral cada dia. no deixis de prendre aquest medicament sense demanar al teu metge."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 2 pastilles per boca cada 6 hores. no conduir després de prendre aquest medicament."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 2 pastilles al matí en un estómac buit."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre onze pastilles una vegada al dia a la nit durant 5 dies."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre quatre pastilles oralment una vegada al dia."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 1 pastilla per boca una vegada al dia. Alcohol és permès amb aquest medicament."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 11 pastilles oralment 2 vegades al dia només quan sigui necessari."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 2 càpsules quatre vegades al dia. L'alcohol és permès amb aquest medicament."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 2 pastilles cada dotze hores. es pot escombrar o escombrar."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 1 pastilla per boca al matí, al migdia, a la nit i a la nit."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 1 càpsula sota la llengua 6 vegades al dia després de menjar durant 10 dies."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 1 càpsula oral cada 4 a 6 hores durant 3 dies."
+},
+{
+"lang": "ca",
+"split": "test",
+"text": "Prendre 3 ampolles per inhalació una vegada a la setmana."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 4 capsules per dag per mond."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem twee tabletten eenmaal per dag in bedtijd met voedsel totdat het klaar is."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem drie tabletten per mond eenmaal per dag gedurende 7 dagen."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Drink tien ml per mond in de middag gedurende 21 dagen. u kunt alcohol drinken tijdens het nemen van dit medicijn."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 2 pillen elke 6 uur alleen wanneer nodig. drink geen alcohol tijdens het nemen van dit medicijn."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Geef 2 eetlepels 4 keer per dag gedurende 10 dagen. u kunt stoppen met het nemen van dit medicijn wanneer u zich beter voelt."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 3 eetlepels 2 keer per dag. het is veilig om te rijden."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem een pil elke 4 tot 6 uur. Niet rijden na het nemen van dit medicijn."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Drink 3 ml per mond 4 keer per dag vóór de maaltijd."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 1-2 tabletten onder de tong elke 8 uur."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem een halve capsule per mond elke 6 uur als nodig. neem niet meer dan 4 doses in 24 uur."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem drie capsules per mond in de ochtend voor 14 dagen."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 1 capsule in de middag en 1 capsule in de slaaptijd."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 3 tabletten 's ochtends, 3 tabletten 's middags, 3 tabletten 's avonds en 3 tabletten 's bedtijd."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem een pil 's ochtends, 's middags, 's avonds en 's bedtijd met voedsel."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem een halve pil 's avonds voor 14 dagen."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Geef een halve eetlepel elke 4 tot 6 uur na het eten gedurende 5 dagen."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem een en een halve tablet twee keer per dag alleen wanneer nodig is op een lege maag."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 1 tablet in de ochtend, een halve tablet in de middag en drie tabletten in bedtijd met een maaltijd."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Geef 10 ml per mond drie keer per dag indien nodig. neem niet meer dan 3 doses in 24 uur. het is veilig om te rijden."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem vier tabletten op bedtijd met een maaltijd tot het einde."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 2 capsules per dag 4 keer op een lege maag."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 1 capsule per mond twee keer per dag."
+},
+{
+"lang": "nl",
+"split": "test",
+"text": "Neem 1 eetlepel per mond in bedtijd met een maaltijd."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете една таблетка орално на всеки 4 часа, докато не завършите."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете 11 таблетки в леглото за 3 дни. можете да пиете алкохол по време на приема на това лекарство."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете една таблетка перорално три пъти на ден само когато е необходимо. не приемайте повече от 2 дози в рамките на 24 часа."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете една таблетка три пъти на ден."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Нанесете на кожата 2 патици всеки ден."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете една пупка в носа четири пъти на ден."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Използвайте 1 пупка по вдишване веднъж дневно сутрин, докато всички лекарства са изчезнали.Не спирайте да приемате това лекарство, без да се попитвате на Вашия лекар."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Нанесете 2 капки в лявото око 4 пъти на ден в продължение на 14 дни."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Нанесете 3 капки в всяко око на всеки 4 часа."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Дайте 2 мл. на обяд."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете една таблетка сутрин, сутрин и по време на лягане на празен стомах."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Дайте 2 чаени лъжици вечер."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете 1 таблетка 3 пъти на ден на празен стомах. не се разтваряйте или изтръпвате."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Давайте 2 мл устно на обяд и 5 мл на лягане."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете една таблетка по уста веднъж дневно след хранене."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете три супени лъжици на всеки 4-6 часа след хранене. не пийте алкохол по време на приема на това лекарство."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете 2 таблетки веднъж дневно.Не шофирайте или използвайте машини."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Дайте 1 1/2 чаена лъжичка веднъж на ден."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Дайте една и половина лъжици два пъти на ден на празен стомах. можете да спрете да приемате това лекарство, когато се чувствате по-добре."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Приемайте 10 ml на всеки 12 часа само когато е необходимо."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Дайте 2 чаени лъжици по уста три пъти на ден, ако е необходимо."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Нанесете в двете уши три капки сутрин, три капки сутрин и 1 капка вечер за 3 дни."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Поставете 4 капки във всяко ухо два пъти на ден за 5 дни."
+},
+{
+"lang": "bg",
+"split": "test",
+"text": "Вземете 1 таблетка на всеки 4-6 часа в продължение на 5 дни."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "بستر کے وقت 2 چائے کا چمچ"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "7 دنوں کے لئے ہفتے میں ایک بار دو ٹیبل لے جاؤ۔ آپ اسے خراب کر سکتے ہیں یا چمک سکتے ہیں۔"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "روزانہ ایک بار ایک خالی پیٹ پر ایک کپسول لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "21 دنوں کے لئے ہر 12 گھنٹوں میں ایک ٹیبلٹ لے لو، نہ ڈرائیونگ کریں اور نہ ہی مشینیں استعمال کریں۔"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح، دوپہر اور شام میں صاف، خشک جلد پر 1 پٹ رکھیں جب تک کہ تمام ادویات ختم نہ ہو جائیں."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "30 دنوں کے لئے کھانے کے بعد روزانہ ایک بار ایک ٹیبل لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "ہر 4 سے 6 گھنٹوں میں 2 چائے کا چمچ لیں اور اپنے ڈاکٹر سے پوچھنے کے بغیر اس ادویات کو نہ روکیں."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "روزانہ ایک بار ایک خالی پیٹ پر ایک کپسول لے لو، یہ ڈرائیونگ کرنے کے لئے محفوظ ہے."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "کھانے کے بعد صرف ایک دن میں ایک بار دو ٹیبل لے لو جب یہ ضروری ہے."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح اور شام میں 4 گولیاں لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح میں تین گولیاں لے لو اور کھانے کے ساتھ بستر پر چار کپسول لے لو۔ جب آپ بہتر محسوس کرتے ہیں تو آپ اس ادویات کو روک سکتے ہیں۔"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "روزانہ ایک بار 2 چائے کا چمچ لیں، اس ادویات کو لینے کے دوران شراب نہ پئیں."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح میں ایک پینٹ لے لو، اس ادویات کو لینے کے دوران شراب نہ پئیں."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "21 دنوں کے لئے ہر 4 گھنٹوں میں 4 ٹپ دائیں کان میں داخل کریں."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح دو کھانے کے ساتھ دو ٹکڑے کھائیں۔"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "1 / 2 ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے ٹکڑے"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "14 دنوں کے لئے ہر 4 گھنٹوں میں دو سوراخ استعمال کریں۔ اس ادویات کے ساتھ شراب کی اجازت دی جاتی ہے۔"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح میں روزانہ ایک بار ایک ٹیبل لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "7 دنوں کے لئے ہفتے میں ایک بار ایک کپ لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "روزانہ تین بار دو گولیاں لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "5 دنوں کے لئے ہر 4 گھنٹوں میں 5ml پینے.آپ اس منشیات کو لے کر شراب پیتے ہیں."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح میں تین کپسول، دوپہر میں تین ٹیبل، شام میں نصف ٹیبل اور شام میں دو ٹیبل کھانے کے ساتھ لے لو."
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "صبح دو کپسول لے لو۔ آپ اس ادویات کو لے جانے کے بعد چل سکتے ہیں۔"
+},
+{
+"lang": "ur",
+"split": "test",
+"text": "کھانے کے ساتھ ایک اور نصف چائے کا چمچ دو بار روزانہ لے لو."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kuanzisha 1 capsule mara 2 kwa siku. kuharibu kwa ujumla."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila mwili huchukua 2 gesi asubuhi na 1 gesi asubuhi kwa siku 14."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Tumia 4 capsules mara 4 kwa siku kama inahitajika."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "1 capsule mara moja kwa wiki."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "1 capsule kwa moyo mara 11 kwa siku na chakula kwa siku 10. usisahau kuendesha au kutumia mashine."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kuanzisha dawa hii mara moja usiku na usiku, usisahau kutumia dawa hii bila kuomba daktari wako."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila saa 4 hadi 6 tu unapaswa kuchukua kipimo cha 1/2 kwa siku, si zaidi ya kipimo cha 3."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Fanya matibabu nne katika nostril sahihi mara 4 kwa siku kama inahitajika."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Tumia pille mbili chini ya sauti mara moja kwa siku."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kuanzisha chakula cha jioni kwa siku ya asubuhi na wakati wa usiku."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Tumia 1 tablet mara moja kwa wiki kwa siku 5."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila saa 2 kuingia kwenye sauti ya kulia."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Unaweza kuchukua dawa moja kwa siku na chakula, wala usisahau kuendesha gari au kutumia mashine."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila mtazamo unapaswa kutafakari mara nne kwa siku, usisahau kuendesha gari baada ya kutumia dawa hii."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Tumia nusu ya pili kwa moyo mara nne kwa siku."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila siku, kuchukua capsules mbili."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Inhalia 2 buffer mara 4 kwa siku tu wakati unahitajika. si zaidi ya doses 8 kwa siku. usisahau kuchukua dawa hii bila kuomba daktari wako."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kuanzisha pande mbili mara nne kwa siku."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila chumba cha nywele huchukuliwa na chumba cha nywele cha nywele cha nywele cha nywele cha nywele cha nywele cha nywele."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Tumia 1 tablet mara tatu kwa siku kwa siku kwa siku 5."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kuanzisha chakula cha chakula cha jioni mara moja kwa siku na kupumzika kwa chakula cha chakula cha jioni."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kila siku baada ya chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula cha chakula."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kuanzisha 1 na 2 pile kwa haraka na saa ya jioni."
+},
+{
+"lang": "sw",
+"split": "test",
+"text": "Kutumia mti nne kwa inhalation mara mbili kwa siku."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 4 капсуле 4 пута дневно, као што је потребно. не узимајте више од 4 дозе за 24 сата."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Инстилирајте четири капи у лево око сваких 12 сати. не заустављајте изненада."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите две таблете једном дневно. не заустављајте изненада."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Поставите 4 капи у право ухо ујутро и у кревету."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите орално 1/2 таблете ујутро и четири капсуле у кревету."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите једну капсулу у уста 4 пута дневно."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 1/2 таблете орално 3 пута дневно ако је потребно."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Нанесите на чисту, суву кожу 2 пацхе ујутро, 2 пацхе у поподневним сатима и 2 пацхе у кревету."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите три таблете у устима у поподневним сатима и у кревету након оброка."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 3 буфе у сваком нострилу 3 пута дневно. можете возити након узимања овог лека."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 1 1/2 капсуле усмено ујутро, поподне и увече након оброка."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите две капсуле ујутро и две капсуле у поподневним сатима 14 дана."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Инстилирајте 3 капи у десно око једном дневно."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Инхалирајте четири буфе сваких 8 сати 14 дана.Немојте возити или користити машине."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите једну капсулу орално сваких 4-6 сати на празан стомак."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Нанесите 1 пацх на чисту, суву кожу једном дневно.Немојте возити или користити машине."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 2 таблете једном дневно у кревету."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите пола таблета орално четири пута дневно 21 дан. алкохол је дозвољен са овим лековима."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите две таблете 4 пута дневно. можете га срушити или заварити."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите једну пилулу орално једном дневно у кревету. Спух цео."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "1 капљица у десно око у поподневним сатима."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 1/2 чаше три пута дневно након једења."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Ставите пет капи у десно око сваких 6 сати."
+},
+{
+"lang": "sr",
+"split": "test",
+"text": "Узмите 1 кашичицу пет пута дневно са јелом. можете престати да узимате овај лек када се осећате боље."
+}
+]

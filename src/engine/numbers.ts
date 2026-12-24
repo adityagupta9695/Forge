@@ -59,7 +59,7 @@ export function unread(r: Reading): string[] {
   const left = stated(r.text).filter((n) => !ok.has(n)).map((n) => String(Number(n.toFixed(2))));
   const halves = ["amount", ...TIMES].some((x) => r.slots[x] === "0.5" || r.slots[x] === "1.5");
   if (!halves && HALF.test(western(r.text))) left.push("½");
-  const word = r.text.match(NO_LINE);
+  const word = r.text.match(NO_LINE) ?? r.text.match(/\b(OD|UD)\b/);
   if (word) left.push(word[0].toLowerCase());
   return [...new Set(left)].sort();
 }

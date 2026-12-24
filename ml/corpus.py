@@ -20,6 +20,12 @@ SCRIPT = {
 }
 
 
+def held_out() -> set[str]:
+    """Schedules in the unseen test. No training row may share one, in any language."""
+    p = DATA / "test_unseen.json"
+    return {key(r["spec"]) for r in json.loads(p.read_text(encoding="utf-8"))} if p.exists() else set()
+
+
 def norm(t: str) -> str:
     t = unicodedata.normalize("NFKC", t).replace("\u200c", " ").replace("\u200b", "")
     return re.sub(r"\s+", " ", t).strip()
@@ -80,7 +86,7 @@ def load_adapted(paths: list[Path]) -> tuple[list[dict], dict[str, int]]:
             r = json.loads(line)
             plan[r["prompt"].strip()] = r
     rows, stats = [], {"rows": 0, "unmatched": 0, "lines": 0, "kept": 0}
-    seen = set()
+    seen, test = set(), held_out()
     for p in paths:
         for line in p.read_text(encoding="utf-8").splitlines():
             r = json.loads(line)
@@ -90,6 +96,9 @@ def load_adapted(paths: list[Path]) -> tuple[list[dict], dict[str, int]]:
                 stats["unmatched"] += 1
                 continue
             spec = parse_key(src["spec"])
+            if key(spec) in test or is_board_schedule(spec):
+                stats["test schedule"] = stats.get("test schedule", 0) + 1
+                continue
             for raw in (r.get("enhanced_completion") or "").splitlines():
                 m = LINE.match(raw)
                 if not m:
@@ -108,10 +117,10 @@ def load_adapted(paths: list[Path]) -> tuple[list[dict], dict[str, int]]:
 
 def english_rows(n: int, seed: int) -> list[dict]:
     rng = random.Random(seed)
-    out = []
+    out, test = [], held_out()
     while len(out) < n:
         sp = sample(rng)
-        if is_board_schedule(sp):
+        if is_board_schedule(sp) or key(sp) in test:
             continue
         out.append({"group": f"en{len(out)}", "lang": "en", "text": english(sp, rng), "spec": sp})
     return out
