@@ -31,6 +31,7 @@ export class Reader {
     const width = logits.length / texts.length;
     return texts.map((text, r) => {
       const slots: Record<string, string> = {}, confidence: Record<string, number> = {};
+      const table: Record<string, number[]> = {};
       let k = r * width;
       for (const name of this.names) {
         const classes = this.meta.slots[name];
@@ -40,8 +41,12 @@ export class Reader {
         const sum = row.reduce((s, x) => s + Math.exp(x - top), 0);
         slots[name] = classes[row.indexOf(top)];
         confidence[name] = 1 / sum;
+        table[name] = row.map((x) => x - top - Math.log(sum));
       }
-      return { text: clean(text), slots, confidence, scope: 1 / (1 + Math.exp(-scope[r])) };
+      return {
+        text: clean(text), slots, confidence, scope: 1 / (1 + Math.exp(-scope[r])),
+        logp: (slot, value) => table[slot][this.meta.slots[slot].indexOf(value)],
+      };
     });
   }
 
@@ -52,7 +57,10 @@ export class Reader {
     return report;
   }
 
-  /** Remove each word in turn and re-read. The cause is the word whose loss moves the reading most, above all back to the prescription. */
+  /**
+   * Which word carries the changed fact? Remove each word and re-read: a cause is a word the fact depends on.
+   * If several qualify ("once" and "día"), read each one alone and keep the word that states the fact by itself.
+   */
   private async explain(report: Report): Promise<void> {
     const text = report.target.text;
     const words = segment(text).slice(0, 48);
@@ -60,12 +68,19 @@ export class Reader {
     if (!open.length || words.length < 2) return;
     const without = words.map((w) => (text.slice(0, w.at) + " " + text.slice(w.at + w.text.length)).replace(/\s+/g, " "));
     const readings = await this.read(without);
+    const now = report.target;
     for (const f of open as Finding[]) {
-      const drop = readings.map((r) => Math.max(...f.slots.map((s) =>
-        report.target.slots[s] === "none" ? 0 : r.slots[s] === report.target.slots[s] ? report.target.confidence[s] - r.confidence[s]
-          : r.slots[s] === report.source.slots[s] ? 1 + r.confidence[s] : 1)));
+      const facts = f.id === "frequency" ? ["per_day", "interval_h", "cadence"] : f.slots;
+      const slots = facts.filter((s) => now.slots[s] !== "none");
+      if (!slots.length) continue;
+      const drop = readings.map((r) => Math.max(...slots.map((s) => now.logp!(s, now.slots[s]) - r.logp!(s, now.slots[s]))));
       const best = Math.max(...drop);
-      if (best > 0.25) f.words = words.filter((_, i) => drop[i] >= best * 0.95).slice(0, 2).map((w) => w.text);
+      if (best < 0.7) continue;
+      const cause = words.filter((_, i) => drop[i] > Math.max(0.7, best * 0.45)).slice(0, 6);
+      if (cause.length > 1) {
+        const alone = (await this.read(cause.map((w) => w.text))).map((r) => Math.max(...slots.map((s) => r.logp!(s, now.slots[s]))));
+        f.words = [cause[alone.indexOf(Math.max(...alone))].text];
+      } else f.words = [cause[0].text];
     }
   }
 }

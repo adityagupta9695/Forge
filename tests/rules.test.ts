@@ -49,6 +49,10 @@ describe("comparison", () => {
     expect(ids({ amount: "1", side: "left" }, { amount: "1", side: "right" })).toEqual(["side"]);
     expect(ids({ amount: "1", unit: "teaspoon" }, { amount: "1", unit: "tablespoon" })).toEqual(["unit"]);
   });
+  test("a missing drop or puff is reported, a missing word for pill is not", () => {
+    expect(ids({ amount: "2", unit: "puff" }, { amount: "2" })).toEqual(["unit"]);
+    expect(ids({ amount: "2", unit: "pill" }, { amount: "2" })).toEqual([]);
+  });
   test("leaving out “by mouth” is not an error", () => expect(ids({ ...daily, route: "mouth" }, daily)).toEqual([]));
 });
 

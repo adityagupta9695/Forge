@@ -52,8 +52,8 @@ export function differences(a: Reading, b: Reading): Finding[] {
       t.amount === "none" ? "missing" : plural(t.amount, t.unit), ["amount"]);
   }
   if (s.unit !== t.unit && s.unit !== "none") {
-    // "Take 1" with no noun is normal in several languages, so only a missing spoon or mL is serious.
-    const measured = ["ml", "teaspoon", "tablespoon"].includes(s.unit);
+    // "Take 1" with no noun is normal in several languages, but a lost spoon, drop, puff or patch is not.
+    const measured = s.unit !== "pill";
     if (t.unit !== "none") add("unit", "critical", "Measure", say(s.unit), say(t.unit), ["unit"]);
     else if (measured) add("unit", "serious", "Measure", say(s.unit), "missing", ["unit"]);
   }

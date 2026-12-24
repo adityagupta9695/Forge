@@ -18,6 +18,8 @@ export interface Reading {
   slots: Slots;
   confidence: Record<string, number>;
   scope: number;
+  /** Log-probability of one value of one fact, for finding the words behind a reading. */
+  logp?: (slot: string, value: string) => number;
 }
 
 export type Severity = "critical" | "serious" | "note";
