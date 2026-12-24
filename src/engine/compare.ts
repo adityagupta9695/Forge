@@ -102,7 +102,9 @@ export function differences(a: Reading, b: Reading): Finding[] {
 }
 
 export function judge(source: Reading, target: Reading, meta: Meta): Report {
-  const all = [...ruleFindings(source.text, target.text), ...differences(source, target)];
+  const rules = ruleFindings(source.text, target.text);
+  const cup = rules.some((f) => f.id === "cup");
+  const all = [...rules, ...differences(source, target).filter((f) => !(cup && f.id === "unit"))];
   const order = { critical: 0, serious: 1, note: 2 };
   all.sort((x, y) => order[x.severity] - order[y.severity] || y.confidence - x.confidence);
   const real = all.filter((f) => f.severity !== "note");
@@ -120,7 +122,7 @@ export function judge(source: Reading, target: Reading, meta: Meta): Report {
   if (certain.length) {
     const f = certain[0];
     const sameDay = source.slots.cadence === target.slots.cadence;
-    const total = sameDay && a !== null && b !== null && a !== b && f.severity === "critical" && target.slots.unit !== "none";
+    const total = sameDay && a !== null && b !== null && a !== b && !cup && /^(amount|frequency)/.test(f.id) && target.slots.unit !== "none";
     return {
       ...base, verdict: "mismatch",
       headline: total ? `A patient would take ${plural(String(b), target.slots.unit)} a day, not ${say(String(a))}.` : `${f.label}: ${f.prescribed} became ${f.patient}.`,

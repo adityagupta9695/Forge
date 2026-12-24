@@ -33,13 +33,21 @@ export function isEnglish(text: string): boolean {
   return w.length > 0 && w.filter((x) => LEFTOVER.has(x) || /^(the|a|in|at|to|for|of|and|do|not|is|you|your|this|by|as|once)$/.test(x)).length / w.length > 0.55;
 }
 
-/** Checks that need no model: exact strengths, and English words left in the translation. */
+/** Machine translators often turn a spoon into a cup, and a cup holds 48 teaspoons. */
+const SPOON = /\b(teaspoons?|tablespoons?|tsp|tbsp|ml)\b/i;
+const CUP = /(?<!\p{L})(tazas?|vasos?|cốc|tách|ly|стакан\p{L}*|чаш\p{L}+)(?!\p{L})|杯|컵|(?<!\p{L})잔|فنجان|لیوان/iu;
+
+/** Checks that need no model: exact strengths, spoons that became cups, and English left in the translation. */
 export function ruleFindings(source: string, target: string): Finding[] {
   const out: Finding[] = [];
   const a = strengths(source), b = strengths(target);
   if (a.join() !== b.join()) {
     out.push({ id: "strength", severity: "critical", label: "Strength", prescribed: a.join(", ") || "not stated",
       patient: b.join(", ") || "missing", confidence: 1, slots: [], words: b.map((x) => x.split(" ")[0]) });
+  }
+  const spoon = clean(source).match(SPOON), cup = clean(target).match(CUP);
+  if (spoon && cup && !/\b(cup|glass)/i.test(source)) {
+    out.push({ id: "cup", severity: "critical", label: "Measure", prescribed: spoon[0], patient: "cup", confidence: 1, slots: [], words: [cup[0]] });
   }
   if (!isEnglish(target)) {
     const left = [...new Set((clean(target).match(/[A-Za-z]+/g) ?? []).filter((w) => LEFTOVER.has(w.toLowerCase())))];

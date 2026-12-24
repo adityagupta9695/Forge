@@ -52,7 +52,7 @@ export class Reader {
     return report;
   }
 
-  /** Remove each word in turn and re-read: the word whose loss moves the reading most is the cause. */
+  /** Remove each word in turn and re-read. The cause is the word whose loss moves the reading most, above all back to the prescription. */
   private async explain(report: Report): Promise<void> {
     const text = report.target.text;
     const words = segment(text).slice(0, 48);
@@ -62,7 +62,8 @@ export class Reader {
     const readings = await this.read(without);
     for (const f of open as Finding[]) {
       const drop = readings.map((r) => Math.max(...f.slots.map((s) =>
-        report.target.slots[s] === "none" ? 0 : r.slots[s] === report.target.slots[s] ? report.target.confidence[s] - r.confidence[s] : 1)));
+        report.target.slots[s] === "none" ? 0 : r.slots[s] === report.target.slots[s] ? report.target.confidence[s] - r.confidence[s]
+          : r.slots[s] === report.source.slots[s] ? 1 + r.confidence[s] : 1)));
       const best = Math.max(...drop);
       if (best > 0.25) f.words = words.filter((_, i) => drop[i] >= best * 0.95).slice(0, 2).map((w) => w.text);
     }
