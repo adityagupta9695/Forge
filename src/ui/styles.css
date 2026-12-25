@@ -153,7 +153,7 @@ table { border-collapse: collapse; width: 100%; text-align: left; }
 .bar { padding: .5rem 0; }
 .bar-name { display: block; margin-bottom: .2rem; }
 .bar-track { display: flex; align-items: center; gap: .6rem; }
-.bar-track i { height: 1.05rem; min-width: 3px; flex: none; max-width: calc(100% - 9rem); background: #8b7462; border-radius: 0 4px 4px 0; }
+.bar-track i { height: 1.05rem; min-width: 3px; flex: none; background: #8b7462; border-radius: 0 4px 4px 0; }
 .bar-track b { font: 760 1.5rem/1 var(--display); }
 .bar-track small { color: var(--ink-2); font-size: .95rem; white-space: nowrap; }
 .bar.readback i { background: var(--amber); }
@@ -195,3 +195,4 @@ footer { width: var(--wide); margin: clamp(4rem, 9vw, 7rem) auto 0; padding: 1.8
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.failures.means + .lead { margin-top: 1.6rem; }

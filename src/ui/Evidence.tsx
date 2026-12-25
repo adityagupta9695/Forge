@@ -27,7 +27,7 @@ function Bars({ title, sub, rows, value }: { title: string; sub: string; rows: R
         return (
           <div className={`bar ${r.id}`} key={r.id} title={`${r.name}: ${k} of ${n}`}>
             <span className="bar-name">{r.name}</span>
-            <span className="bar-track"><i style={{ width: `${(100 * k) / (n || 1) / max}%` }} /><b>{pct(k, n)}</b><small>{k} of {n}</small></span>
+            <span className="bar-track"><i style={{ width: `calc((100% - 9rem) * ${k / (n || 1) / max})` }} /><b>{pct(k, n)}</b><small>{k} of {n}</small></span>
           </div>
         );
       })}
