@@ -85,16 +85,76 @@ It is a static site with no server, database or environment variables.
 
 ## Train it again
 
-Training needs Python 3.12, a GPU, and the two keys in `.env.example`.
+You don't need this to use Readback, because the trained model is in the repo.
+
+Training needs Python 3.12, an NVIDIA GPU (8 GB is enough) and an Adaption key. Copy `.env.example` to `.env` and fill in `ADAPTION_API_KEY`. The test sets are already in `data/`, so leave them as they are.
+
+**1. Set up**
 
 ```bash
-python -m venv .venv && .venv/bin/pip install -r ml/requirements.txt
-python ml/build_gold.py                    # official translations
-python ml/adaption_corpus.py plan          # then submit and fetch: training phrasings from Adaption
-python ml/gemini_sets.py                   # off-topic text and the unseen test, from Gemini
-python ml/vocab.py && python ml/train.py --name final && python ml/export.py --name final
-python ml/pairs.py && python ml/baselines.py local && npm run benchmark
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate, then set PYTHONUTF8=1
+pip install -r ml/requirements.txt
 ```
+
+**2. Get everyday sentences from Tatoeba.** They are used to choose the vocabulary, and as examples of text that is not a direction.
+
+```bash
+mkdir -p ml/raw/tatoeba
+for l in spa cmn kor rus vie pes eng; do
+  curl -L -o ml/raw/tatoeba/$l.tsv.bz2 https://downloads.tatoeba.org/exports/per_language/$l/${l}_sentences.tsv.bz2
+done
+```
+
+**3. Get training phrasings from Adaption.** The first three commands write the requests. `submit` shows the price, and only spends credits when you add `--go`. Both batches cost about 55 credits in total.
+
+```bash
+python ml/adaption_corpus.py plan
+python ml/adaption_corpus.py plan --rows 500 --seed 8 --file plan2.jsonl
+python ml/adaption_corpus.py topup --seed 21 --floor 24 --file plan2.jsonl
+python ml/adaption_corpus.py submit --max-rows 1300 --go
+python ml/adaption_corpus.py submit --file plan2.jsonl --max-rows 5000 --go
+python ml/adaption_corpus.py fetch --id <dataset id>     # once for each batch, when it has finished
+```
+
+Don't run `plan` or `topup` again after submitting. Those files hold the correct answers for the text you paid for.
+
+**4. Train, export and set the thresholds**
+
+```bash
+python ml/train.py --name final --epochs 5
+python ml/export.py --name final
+python ml/pairs.py
+npx tsx bench/calibrate.ts         # export resets the confidence thresholds, and this sets them
+```
+
+**5. Score it**
+
+```bash
+python ml/baselines.py local
+npm run benchmark
+npm test
+```
+
+Adaption writes new text each time, so a retrained model will be close to this one but not identical.
+
+<details>
+<summary>Rebuilding the test sets</summary>
+
+Only do this if you want new tests. The Gemini steps need `GEMINI_API_KEY`. Run them after step 3 and before step 4, so that training can leave out every schedule in the tests.
+
+```bash
+python ml/build_gold.py            # official translations
+python ml/gemini_sets.py scope     # health texts that are not directions
+python ml/gemini_sets.py test      # unseen directions
+python ml/other_languages.py       # directions in languages it should decline
+```
+
+Then, in step 5, also run `python ml/baselines.py llm` before the benchmark to score Gemini on the new test.
+
+The real machine translations come from `ml/mt_wild.py`. Their judgements in `ml/mt_review.py` belong to those exact sentences, so new translations have to be judged again by hand.
+
+</details>
 
 ## Where things are
 
