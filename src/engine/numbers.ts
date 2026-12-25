@@ -53,6 +53,9 @@ function explained(s: Slots): Set<number> {
   return ok;
 }
 
+/** Leftovers from two languages can only be compared as numbers. "minutes" is only ever found on the English side. */
+export const isNumber = (left: string) => /^[\d.]+$|^½$/.test(left);
+
 /** What the text says that its reading does not account for. Empty when everything was read. */
 export function unread(r: Reading): string[] {
   const ok = explained(r.slots);

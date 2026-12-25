@@ -65,6 +65,26 @@ describe("a bare patch or drop is never mistaken for a pill", () => {
   }, 20_000);
 });
 
+describe("a Korean tablespoon is a tablespoon", () => {
+  test.each([
+    ["Take 1 tablespoon at bedtime.", "match"], ["Take 1 teaspoon at bedtime.", "mismatch"],
+  ])("%s", async (source, verdict) => {
+    const r = await reader.check(source, "취침 전에 1 테이블스푼을 복용하세요.");
+    expect(r.verdict).toBe(verdict);
+    if (verdict === "mismatch") expect(r.findings[0]).toMatchObject({ id: "unit", patient: "tablespoon", words: ["테이블스푼"] });
+  }, 20_000);
+});
+
+test("a health text about injections is still declined, not called a dangerous label", async () => {
+  const r = await reader.check("Take 1 tablet twice a day.", "Pregunte a su médico si necesita una inyección contra la gripe.", false);
+  expect(r).toMatchObject({ verdict: "unsure", declined: true });
+}, 20_000);
+
+test("“nửa” is marked as what is left of one and a half, not as a wrong word", async () => {
+  const r = await reader.check("Take 1 and a half tablets in the morning.", "Hãy uống một nửa viên vào buổi sáng.");
+  expect(r.findings[0]).toMatchObject({ id: "amount", words: ["nửa"], gap: "the 1 is missing" });
+}, 20_000);
+
 test("a spoon that became a cup is drawn as cups, not pills", async () => {
   const cup = await reader.check("Take 1 teaspoon every 8 hours.", "Tome 1 taza cada 8 horas.");
   const spoon = await reader.check("Take 1 teaspoon every 8 hours.", "Tome 1 cucharadita cada 8 horas.");

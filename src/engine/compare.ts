@@ -1,4 +1,4 @@
-import { unread } from "./numbers.ts";
+import { isNumber, unread } from "./numbers.ts";
 import { ruleFindings, statedForm } from "./rules.ts";
 import { TIMES, dailyTotal, timesPerDay } from "./schedule.ts";
 import type { Finding, Meta, Reading, Report, Severity, Slots } from "./types.ts";
@@ -24,6 +24,10 @@ const plural = (n: string, unit: string) => {
   return `${say(n)} ${unit}${one ? "" : unit === "patch" ? "es" : "s"}`;
 };
 
+/** One and a half that became a half, or a one, has lost a word. Nothing in the text is wrong on its own. */
+const lost = (was: string, now: string) =>
+  now === "none" ? "nothing in the translation says this" : was !== "1.5" ? undefined : now === "0.5" ? "the 1 is missing" : now === "1" ? "the half is missing" : undefined;
+
 function howOften(s: Slots): string {
   if (s.cadence !== "none") return say(s.cadence);
   if (s.interval_h !== "none") return `every ${say(s.interval_h)} hours`;
@@ -37,8 +41,8 @@ export function differences(a: Reading, b: Reading): Finding[] {
   const out: Finding[] = [];
   const s = a.slots, t = b.slots;
   const conf = (slots: string[]) => Math.min(...slots.flatMap((x) => [a.confidence[x] ?? 1, b.confidence[x] ?? 1]));
-  const add = (id: string, severity: Severity, label: string, prescribed: string, patient: string, slots: string[]) =>
-    out.push({ id, severity, label, prescribed, patient, slots, confidence: conf(slots) });
+  const add = (id: string, severity: Severity, label: string, prescribed: string, patient: string, slots: string[], gap?: string) =>
+    out.push({ id, severity, label, prescribed, patient, slots, confidence: conf(slots), ...(gap && { gap }) });
 
   const sTimes = TIMES.filter((x) => s[x] !== "none"), tTimes = TIMES.filter((x) => t[x] !== "none");
   const shared = sTimes.join() === tTimes.join() && sTimes.length > 0;
@@ -46,17 +50,17 @@ export function differences(a: Reading, b: Reading): Finding[] {
   // How much
   if (shared && (s.amount === "varies" || t.amount === "varies")) {
     for (const x of sTimes) {
-      if (s[x] !== t[x]) add(`amount_${x}`, "critical", `Amount, ${x}`, plural(s[x], s.unit), plural(t[x], t.unit), [x]);
+      if (s[x] !== t[x]) add(`amount_${x}`, "critical", `Amount, ${x}`, plural(s[x], s.unit), plural(t[x], t.unit), [x], lost(s[x], t[x]));
     }
   } else if (s.amount !== t.amount) {
     add("amount", "critical", "Amount each time", s.amount === "none" ? "not stated" : plural(s.amount, s.unit),
-      t.amount === "none" ? "missing" : plural(t.amount, t.unit), ["amount"]);
+      t.amount === "none" ? "missing" : plural(t.amount, t.unit), ["amount"], lost(s.amount, t.amount));
   }
   if (s.unit !== t.unit && s.unit !== "none") {
     // "Take 1" with no noun is normal in several languages, but a lost spoon, drop, puff or patch is not.
     const measured = s.unit !== "pill";
     if (t.unit !== "none") add("unit", "critical", "Measure", say(s.unit), say(t.unit), ["unit"]);
-    else if (measured) add("unit", "serious", "Measure", say(s.unit), "missing", ["unit"]);
+    else if (measured) add("unit", "serious", "Measure", say(s.unit), "missing", ["unit"], lost(s.unit, "none"));
   }
 
   // How often
@@ -86,18 +90,18 @@ export function differences(a: Reading, b: Reading): Finding[] {
     if (s[slot] === t[slot]) continue;
     const show = (v: string, missing: string) =>
       v === "none" ? missing : slot === "days" && /^\d/.test(v) ? `${v} days` : slot === "max_per_day" ? `${v} doses` : say(v);
-    add(slot, sev, label, show(s[slot], "not stated"), show(t[slot], "missing"), [slot]);
+    add(slot, sev, label, show(s[slot], "not stated"), show(t[slot], "missing"), [slot], t[slot] === "none" ? lost("", "none") : undefined);
   }
   if (s.route !== t.route) {
     // Swallowing is implied by "take", so only a conflicting or lost special route matters.
     const implied = (v: string) => v === "none" || v === "mouth" || v === "inhale" || v === "skin";
     if (!(implied(s.route) && implied(t.route) && (s.route === "none" || t.route === "none")))
-      add("route", "critical", "Where it goes", s.route === "none" ? "not stated" : say(s.route), t.route === "none" ? "missing" : say(t.route), ["route"]);
+      add("route", "critical", "Where it goes", s.route === "none" ? "not stated" : say(s.route), t.route === "none" ? "missing" : say(t.route), ["route"], lost("", t.route));
   }
   for (const [slot, [label, avoid, ok]] of Object.entries(WARN)) {
     if (s[slot] === t[slot]) continue;
     const show = (v: string, missing: string) => (v === "avoid" ? avoid : v === "allowed" ? ok : missing);
-    add(slot, "serious", label, show(s[slot], "not mentioned"), show(t[slot], "warning missing"), [slot]);
+    add(slot, "serious", label, show(s[slot], "not mentioned"), show(t[slot], "warning missing"), [slot], lost("", t[slot]));
   }
   return out;
 }
@@ -114,14 +118,18 @@ function settle(r: Reading): Reading {
 export function judge(rawSource: Reading, rawTarget: Reading, meta: Meta): Report {
   const source = settle(rawSource), target = settle(rawTarget);
   const rules = ruleFindings(source.text, target.text);
-  const cup = rules.some((f) => f.id === "cup");
+  const ruled = (id: string) => rules.some((f) => f.id === id);
+  const cup = ruled("cup");
   const oddA = unread(source), oddB = unread(target);
-  if (oddA.length && oddB.length && oddA.join() !== oddB.join()) {
-    rules.push({ id: "number", severity: "critical", label: "Number", prescribed: oddA.join(", "), patient: oddB.join(", "), confidence: 1, slots: [], words: oddB });
+  const numA = oddA.filter(isNumber), numB = oddB.filter(isNumber);
+  if (numA.length && numB.length && numA.join() !== numB.join()) {
+    rules.push({ id: "number", severity: "critical", label: "Number", prescribed: numA.join(", "), patient: numB.join(", "), confidence: 1, slots: [], words: numB });
   }
   const odd = [...new Set([...oddA, ...oddB])];
   // If a side was not fully read, its amounts and times are nearest guesses. Only the exact rules can be trusted.
-  const all = odd.length ? rules : [...rules, ...differences(source, target).filter((f) => !(cup && f.id === "unit"))];
+  const read = odd.length ? [] : differences(source, target).filter((f) => !(cup && f.id === "unit") && !(ruled("inject") && f.id === "route"));
+  // A unit the reader is sure about says more than "no word for a patch".
+  const all = [...rules.filter((f) => f.id !== "patch" || !read.some((x) => x.id === "unit")), ...read];
   const form = statedForm(target.text);
   if (form) for (const f of all) if (f.id === "unit") f.words = [form.word];
   const order = { critical: 0, serious: 1, note: 2 };
@@ -135,7 +143,8 @@ export function judge(rawSource: Reading, rawTarget: Reading, meta: Meta): Repor
 
   if (declined) {
     const which = source.scope < meta.scopeFloor ? "original" : "translation";
-    const rule = real.filter((f) => f.slots.length === 0 && f.severity === "critical");
+    // Health texts mention injections for good reasons, so that rule only counts between two directions.
+    const rule = real.filter((f) => f.slots.length === 0 && f.severity === "critical" && f.id !== "inject");
     if (rule.length) return { ...base, findings: rule, verdict: "mismatch", headline: `${rule[0].label} changed: ${rule[0].prescribed} became ${rule[0].patient}.`, reason: "Found by exact comparison of the printed strengths." };
     return { ...base, findings: rule, verdict: "unsure", headline: "Send this one to a translator.", reason: `The ${which} is not a simple dosing direction Readback was trained to read.` };
   }
@@ -150,6 +159,7 @@ export function judge(rawSource: Reading, rawTarget: Reading, meta: Meta): Repor
     };
   }
   if (odd.length) return { ...base, verdict: "unsure", headline: "Send this one to a translator.", reason: `Readback has no line on its form for “${odd.join("”, “")}”, so it won’t guess.` };
+  if (real[0]?.id === "patch") return { ...base, verdict: "unsure", headline: "The word for “patch” may be missing.", reason: "The original names a patch, and Readback found no word for one in the translation. Ask a translator." };
   if (real.length) return { ...base, verdict: "unsure", headline: "Something may have changed.", reason: "Readback saw a possible difference but is not sure enough to call it. Ask a translator." };
   if (floor < meta.matchFloor) return { ...base, verdict: "unsure", headline: "Probably fine, but not certain.", reason: "No difference found, but part of the text was hard to read. Ask a translator." };
   return { ...base, verdict: "match", headline: "The translation says the same thing.", reason: "Every fact Readback checks came back the same." };

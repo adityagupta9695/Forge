@@ -9,6 +9,7 @@ if (!source || !target) {
 const report = await (await loadReader()).check(source, target);
 console.log(`${{ match: "MATCHES", mismatch: "DO NOT USE", unsure: "ASK A TRANSLATOR" }[report.verdict]}  ${report.headline}\n${report.reason}`);
 for (const f of report.findings) {
-  console.log(`  ${f.label}: ${f.prescribed} -> ${f.patient}${f.words?.length ? `  (from "${f.words.join('", "')}")` : ""}`);
+  const why = [f.gap, f.words?.length ? `${f.gap ? "what is left:" : "from"} "${f.words.join('", "')}"` : ""].filter(Boolean).join(", ");
+  console.log(`  ${f.label}: ${f.prescribed} -> ${f.patient}${why && `  (${why})`}`);
 }
 process.exit({ match: 0, mismatch: 1, unsure: 3 }[report.verdict]);

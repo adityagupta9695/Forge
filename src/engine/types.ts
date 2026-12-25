@@ -33,6 +33,8 @@ export interface Finding {
   slots: string[];
   /** Words in the translation that carry the changed fact. */
   words?: string[];
+  /** What was left out, when the translation lost something. Any marked word is then what remains, not a wrong word. */
+  gap?: string;
 }
 
 export type Verdict = "match" | "mismatch" | "unsure";

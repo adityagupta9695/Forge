@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import { differences, judge } from "../src/engine/compare.ts";
-import { ruleFindings, strengths } from "../src/engine/rules.ts";
+import { ruleFindings, statedForm, strengths } from "../src/engine/rules.ts";
 import { dailyTotal, day, timesPerDay } from "../src/engine/schedule.ts";
 import type { Meta, Reading, Slots } from "../src/engine/types.ts";
 import { parsePairs, toCsv } from "../src/ui/csv.ts";
@@ -88,6 +88,48 @@ describe("exact rules", () => {
   test("English left behind is reported, but Spanish “once” is not mistaken for it", () => {
     expect(ruleFindings("", "Tome 1 tablet cada día")[0]).toMatchObject({ id: "leftover", words: ["tablet"] });
     expect(ruleFindings("", "Tome 1 tableta once al día.")).toEqual([]);
+  });
+});
+
+describe("spoons, needles and patches", () => {
+  test.each([
+    ["취침 전에 1 테이블스푼을 복용하세요.", "tablespoon", "테이블스푼"], ["1 큰술을 복용하세요.", "tablespoon", "큰술"], ["2 티스푼을 섭취하십시오.", "teaspoon", "티스푼"],
+    ["Tome 1 cucharada.", "tablespoon", "cucharada"], ["Tome 1 cucharadita.", "teaspoon", "cucharadita"], ["Uống 1 muỗng canh.", "tablespoon", "muỗng canh"],
+    ["Uống 1 thìa cà phê.", "teaspoon", "thìa cà phê"], ["По 1 столовой ложке.", "tablespoon", "столовой ложке"], ["По 1 чайной ложке.", "teaspoon", "чайной ложке"],
+    ["每次1汤匙。", "tablespoon", "汤匙"], ["每次1茶匙。", "teaspoon", "茶匙"], ["1 قاشق غذاخوری", "tablespoon", "قاشق غذاخوری"], ["1 قاشق چای خوری", "teaspoon", "قاشق چای خوری"],
+  ])("%s names its spoon", (text, unit, word) => expect(statedForm(text)).toEqual({ unit, word }));
+  test("a spoon beside its mL is one amount said twice, so it settles nothing", () => {
+    expect(statedForm("Take 5 mL (1 teaspoon) twice a day.")).toBeNull();
+    expect(statedForm("Tome 5 ml (1 cucharadita) al día.")).toBeNull();
+  });
+  const ids = (a: string, b: string) => ruleFindings(a, b).map((f) => f.id);
+  test("a tablet or inhaler that became an injection is critical", () => {
+    for (const t of ["注入2个泡沫", "Inyecte 2 inhalaciones", "2회 주사하십시오", "Tiêm 2 lần", "Сделайте 2 инъекции", "۲ بار تزریق کنید"])
+      expect(ruleFindings("Inhale 2 puffs twice a day.", t)[0], t).toMatchObject({ id: "inject", severity: "critical", prescribed: "inhaled", patient: "injected" });
+    expect(ids("Take 1 capsule once a day.", "Inyecte 1 cápsula al día.")).toEqual(["inject"]);
+  });
+  test("drops, sprays and real injections are left alone", () => {
+    expect(ids("Put 2 drops in the left ear.", "左耳注入2滴。")).toEqual([]);
+    expect(ids("Spray 1 puff in each nostril.", "每个鼻孔注入1喷。")).toEqual([]);
+    expect(ids("Inject 10 units once a day.", "Inyecte 10 unidades al día.")).toEqual([]);
+    expect(ids("Take 1 tablet by mouth.", "Вводить по 1 таблетке внутрь.")).toEqual([]);
+  });
+  test("a patch with no word for a patch is a doubt, not a rejection", () => {
+    expect(ruleFindings("Apply 1 patch to the skin once a week.", "Наносить 1 пачку на кожу раз в неделю.")[0]).toMatchObject({ id: "patch", confidence: 0.5 });
+    for (const t of ["Dán 1 miếng lên da mỗi ngày.", "하루에 1장을 붙이세요.", "Aplique 1 parche al día.", "Наклеивайте 1 пластырь в день.", "每天贴1片。", "روزی یک چسب"])
+      expect(ids("Apply 1 patch every day.", t), t).toEqual([]);
+  });
+});
+
+describe("a change that is an omission says what was left out", () => {
+  const gap = (a: Slots, b: Slots) => differences(reading(a), reading(b))[0]?.gap;
+  test("one and a half that lost a part", () => {
+    expect(gap({ amount: "1.5", unit: "pill" }, { amount: "0.5", unit: "pill" })).toBe("the 1 is missing");
+    expect(gap({ amount: "1.5", unit: "pill" }, { amount: "1", unit: "pill" })).toBe("the half is missing");
+  });
+  test("a fact that is gone, and one that is only different", () => {
+    expect(gap({ ...daily, alcohol: "avoid" }, daily)).toBe("nothing in the translation says this");
+    expect(gap({ amount: "2", unit: "pill" }, { amount: "3", unit: "pill" })).toBeUndefined();
   });
 });
 
