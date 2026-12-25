@@ -60,7 +60,7 @@ export class Reader {
     const [a, b] = await this.read([expand(source), target]);
     const report = judge(a, b, this.meta);
     if (a.text !== clean(source)) report.reason += ` The shorthand was read as “${a.text}”.`;
-    if (explain && report.verdict === "mismatch") await this.explain(report);
+    if (explain && report.verdict === "mismatch") await this.explain(report, b);
     return report;
   }
 
@@ -68,7 +68,7 @@ export class Reader {
    * Which word carries the changed fact? Remove each word and re-read: a cause is a word the fact depends on.
    * If several qualify ("once" and "día"), read each one alone and keep the word that states the fact by itself.
    */
-  private async explain(report: Report): Promise<void> {
+  private async explain(report: Report, read: Reading): Promise<void> {
     const text = report.target.text;
     const words = segment(text).slice(0, 48);
     const soft = calm(text).length === text.length ? calm(text) : text;
@@ -81,7 +81,7 @@ export class Reader {
       const facts = f.id === "frequency" ? ["per_day", "interval_h", "cadence"] : f.slots;
       const slots = facts.filter((s) => now.slots[s] !== "none");
       if (!slots.length) continue;
-      const drop = readings.map((r) => Math.max(...slots.map((s) => this.logp(now, s, now.slots[s]) - this.logp(r, s, now.slots[s]))));
+      const drop = readings.map((r) => Math.max(...slots.map((s) => this.logp(read, s, now.slots[s]) - this.logp(r, s, now.slots[s]))));
       const best = Math.max(...drop);
       if (best < 0.7) continue;
       const cause = words.filter((_, i) => drop[i] > Math.max(0.7, best * 0.45)).slice(0, 6);

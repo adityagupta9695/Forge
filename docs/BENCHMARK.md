@@ -36,7 +36,7 @@ Round 1 was read while building. The teaspoon-to-cup rule, the missing-unit rule
 
 | Method | Dangerous changes caught | Let through as fine | Correct labels wrongly rejected | Sent to a person |
 |---|---|---|---|---|
-| Readback | 38/50 (76.0%) | 10 (20.0%) | 13/286 (4.5%) | 6.8% |
+| Readback | 39/50 (78.0%) | 9 (18.0%) | 13/286 (4.5%) | 6.8% |
 | Same digits on both sides | 13/50 (26.0%) | 37 (74.0%) | 43/286 (15.0%) | 0.0% |
 | Meaning similarity (LaBSE) | 10/50 (20.0%) | 40 (80.0%) | 5/286 (1.7%) | 0.0% |
 

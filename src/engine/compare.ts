@@ -1,5 +1,5 @@
 import { unread } from "./numbers.ts";
-import { ruleFindings } from "./rules.ts";
+import { ruleFindings, statedForm } from "./rules.ts";
 import { TIMES, dailyTotal, timesPerDay } from "./schedule.ts";
 import type { Finding, Meta, Reading, Report, Severity, Slots } from "./types.ts";
 
@@ -102,7 +102,17 @@ export function differences(a: Reading, b: Reading): Finding[] {
   return out;
 }
 
-export function judge(source: Reading, target: Reading, meta: Meta): Report {
+/** What the patient would take, for drawing. The form has no line for cups, so the cup rule supplies that unit. */
+export const patientSlots = (r: Report): Slots => (r.findings.some((f) => f.id === "cup") ? { ...r.target.slots, unit: "cup" } : r.target.slots);
+
+/** The reading with its unit taken from the printed word, when the label names a patch or drops. */
+function settle(r: Reading): Reading {
+  const form = statedForm(r.text);
+  return form ? { ...r, slots: { ...r.slots, unit: form.unit }, confidence: { ...r.confidence, unit: 1 } } : r;
+}
+
+export function judge(rawSource: Reading, rawTarget: Reading, meta: Meta): Report {
+  const source = settle(rawSource), target = settle(rawTarget);
   const rules = ruleFindings(source.text, target.text);
   const cup = rules.some((f) => f.id === "cup");
   const oddA = unread(source), oddB = unread(target);
@@ -112,6 +122,8 @@ export function judge(source: Reading, target: Reading, meta: Meta): Report {
   const odd = [...new Set([...oddA, ...oddB])];
   // If a side was not fully read, its amounts and times are nearest guesses. Only the exact rules can be trusted.
   const all = odd.length ? rules : [...rules, ...differences(source, target).filter((f) => !(cup && f.id === "unit"))];
+  const form = statedForm(target.text);
+  if (form) for (const f of all) if (f.id === "unit") f.words = [form.word];
   const order = { critical: 0, serious: 1, note: 2 };
   all.sort((x, y) => order[x.severity] - order[y.severity] || y.confidence - x.confidence);
   const real = all.filter((f) => f.severity !== "note");

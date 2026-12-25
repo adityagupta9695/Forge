@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import type { Finding, Report, Verdict } from "../engine/types.ts";
+import { patientSlots } from "../engine/compare.ts";
 import { EXAMPLES } from "./examples.ts";
 import { Label } from "./Label.tsx";
 import { rows, skipsDays, Strip } from "./Strip.tsx";
@@ -53,7 +54,8 @@ function Result({ checked, busy }: { checked: Checked; busy: boolean }) {
     setCopied(true);
     setTimeout(() => setCopied(false), 1800);
   };
-  const tall = Math.max(rows(r.source.slots), rows(r.target.slots));
+  const patient = patientSlots(r);
+  const tall = Math.max(rows(r.source.slots), rows(patient));
   const weekly = skipsDays(r.source.slots) || skipsDays(r.target.slots);
   // Never draw pills for text that was declined or not fully read.
   const readable = !r.declined && r.unread.length === 0 && (r.verdict !== "unsure" || r.floor > 0.5);
@@ -67,7 +69,7 @@ function Result({ checked, busy }: { checked: Checked; busy: boolean }) {
       {readable && (
         <div className="strips">
           <Strip slots={r.source.slots} side="prescribed" title="As prescribed" tall={tall} showWeek={weekly} />
-          <Strip slots={r.target.slots} side="patient" title="As the patient will read it" tall={tall} showWeek={weekly} />
+          <Strip slots={patient} side="patient" title="As the patient will read it" tall={tall} showWeek={weekly} />
         </div>
       )}
       <Facts findings={r.findings} />

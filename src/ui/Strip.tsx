@@ -33,7 +33,7 @@ export const skipsDays = (slots: Slots) => !week(slots).every(Boolean);
 
 /** How tall the tallest stack is, so two strips side by side can share one height. */
 export const rows = (slots: Slots) =>
-  Math.max(1, ...day(slots).map((d) => (["ml", "teaspoon", "tablespoon", "puff"].includes(slots.unit) || d.units > 5 ? 2.4 : Math.ceil(d.units))));
+  Math.max(1, ...day(slots).map((d) => (["ml", "teaspoon", "tablespoon", "puff", "cup"].includes(slots.unit) || d.units > 5 ? 2.4 : Math.ceil(d.units))));
 
 export function Strip({ slots, side, title, tall, showWeek }: { slots: Slots; side: "prescribed" | "patient"; title: string; tall?: number; showWeek?: boolean }) {
   const doses = day(slots);

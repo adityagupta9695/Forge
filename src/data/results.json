@@ -2,7 +2,7 @@
  "model": {
   "parameters": 34132735,
   "bytes": 34984202,
-  "msMedian": 32
+  "msMedian": 33
  },
  "official": [
   {
@@ -154,11 +154,11 @@
    "name": "Readback",
    "note": "This model, on this device",
    "changed": 50,
-   "caught": 38,
-   "missed": 10,
+   "caught": 39,
+   "missed": 9,
    "missedRange": [
-    0.11243629945973886,
-    0.3303737210448524
+    0.0977008273245379,
+    0.3079631945470261
    ],
    "correct": 286,
    "passed": 252,

@@ -13,7 +13,7 @@
 
 The 19 facts are amount, unit, times per day, hours between doses, every other day or weekly, four times of day (each with its own amount), only if needed, food, number of days, daily limit, route, side of the body, and four warnings (alcohol, driving, crushing, stopping early). They are defined in [`ml/spec.py`](../ml/spec.py).
 
-Everything after the reading is plain code: [`compare.ts`](../src/engine/compare.ts) finds differences, [`rules.ts`](../src/engine/rules.ts) checks printed strengths, cups and leftover English, and [`numbers.ts`](../src/engine/numbers.ts) refuses any label with a number the form has no line for.
+Everything after the reading is plain code: [`compare.ts`](../src/engine/compare.ts) finds differences, [`rules.ts`](../src/engine/rules.ts) checks printed strengths, cups, patches, drops and leftover English, and [`numbers.ts`](../src/engine/numbers.ts) refuses any label with a number the form has no line for.
 
 ## Training text
 
@@ -55,7 +55,8 @@ Confidence thresholds were chosen on held-out training groups only (`bench/calib
 
 - **The English side is easier than it looks.** In the unseen test, the English originals come from the same code that writes the English training rows. Only the translations are new wording.
 - **The official test is small and tidy.** It has 15 directions per language, scored against each other. Zero misses there does not mean zero misses in a clinic.
-- **Round 1 of the real translations shaped the product.** The teaspoon-to-cup rule, the missing-unit rule and the "every day" rewrite were added after reading it. Round 2 was written and judged afterwards, and its judgements were committed before the reader was run on it. It was scored once, with the final model and rules, and nothing was changed in response. It let 12 of 44 through.
+- **Round 1 of the real translations shaped the product.** The teaspoon-to-cup rule, the missing-unit rule and the "every day" rewrite were added after reading it. Round 2 was written and judged afterwards, and its judgements were committed before the reader was run on it. It let 12 of 44 through, and nothing was changed in response to it.
+- **One rule was added after the final scoring.** Typing labels by hand showed that a bare "Apply 1 patch once a week" was read as a pill, so it matched "take 1 pill". None of the test sets could show this, because their patches always mention skin and their drops always mention an eye, ear or nose. Now the printed word for a patch or drops settles the form. This changed 1 of 3,310 verdicts, a correct catch in round 1, and none in round 2.
 - **The unseen test shaped the training mix once.** It showed left and right confused in Vietnamese. That led to a count of every fact in every language and extra rows for the thin ones. No test text was used.
 - **The official test caught one training mistake.** An early version declined Traditional Chinese, which is what the board publishes. That led to the Traditional variants above. No test text was used.
 - **A person did not certify the judgements.** The real translations were judged by the project with AI help. In round 2, a line with a leftover English noun, such as "2 puffs", counts as unclear and is not scored.

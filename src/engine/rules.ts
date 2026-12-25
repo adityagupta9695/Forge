@@ -41,6 +41,20 @@ export function isEnglish(text: string): boolean {
 const SPOON = /\b(teaspoons?|tablespoons?|tsp|tbsp|ml)\b/i;
 const CUP = /(?<!\p{L})(tazas?|vasos?|cốc|tách|ly|стакан\p{L}*|чаш\p{L}+)(?!\p{L})|杯|컵|(?<!\p{L})잔|فنجان|لیوان/iu;
 
+/**
+ * Patches and drops name themselves. The reader learned them next to words such as "skin" and "eye",
+ * so in a bare label like "Apply 1 patch once a week" it can take them for pills. The printed word settles it.
+ */
+const FORM: Record<string, RegExp> = {
+  patch: /(?<!\p{L})(patch(es)?|parches?)(?!\p{L})|[贴貼]|패치|пластыр\p{L}*|miếng (cao )?dán|چسب|پچ/iu,
+  drop: /(?<!\p{L})(drops?|gotas?|giọt)(?!\p{L})|滴|방울|капл\p{L}*|капель|قطره/iu,
+};
+
+export function statedForm(text: string): { unit: string; word: string } | null {
+  const hits = Object.entries(FORM).flatMap(([unit, re]) => { const m = clean(text).match(re); return m ? [{ unit, word: m[0] }] : []; });
+  return hits.length === 1 ? hits[0] : null;
+}
+
 /** Checks that need no model: exact strengths, spoons that became cups, and English left in the translation. */
 export function ruleFindings(source: string, target: string): Finding[] {
   const out: Finding[] = [];
