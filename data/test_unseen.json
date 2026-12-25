@@ -1,0 +1,7316 @@
+[
+ {
+  "id": "es000a",
+  "pair": "es000",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "route": "mouth",
+   "per_day": "6",
+   "food": "before",
+   "days": "21"
+  },
+  "english": "Take one half capsule orally six times a day before meals for 21 days.",
+  "changed": null,
+  "text": "Tome media cápsula por vía oral seis veces al día antes de las comidas durante 21 días."
+ },
+ {
+  "id": "es000b",
+  "pair": "es000",
+  "lang": "es",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "per_day": "6",
+   "food": "before",
+   "days": "21",
+   "route": "mouth"
+  },
+  "english": "Take five capsules orally six times a day before meals for 21 days.",
+  "changed": "amount",
+  "text": "Tome cinco cápsulas por vía oral seis veces al día antes de las comidas durante 21 días."
+ },
+ {
+  "id": "es001a",
+  "pair": "es001",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "3",
+   "noon": "2",
+   "evening": "4"
+  },
+  "english": "Take orally 3 pills in the morning, 2 tablets at noon and four capsules in the evening.",
+  "changed": null,
+  "text": "Tome por vía oral 3 pastillas por la mañana, 2 tabletas al mediodía y cuatro cápsulas por la noche."
+ },
+ {
+  "id": "es001b",
+  "pair": "es001",
+  "lang": "es",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "3",
+   "evening": "4",
+   "route": "mouth"
+  },
+  "english": "Take orally two tablets in the morning, three capsules at noon and four pills in the evening.",
+  "changed": "times",
+  "text": "Tome por vía oral dos tabletas por la mañana, tres cápsulas al mediodía y cuatro pastillas por la noche."
+ },
+ {
+  "id": "es002a",
+  "pair": "es002",
+  "lang": "es",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "1",
+   "morning": "1",
+   "noon": "1"
+  },
+  "english": "Take 1 tablespoon in the morning and at noon.",
+  "changed": null,
+  "text": "Tome 1 cucharada por la mañana y al mediodía."
+ },
+ {
+  "id": "es002b",
+  "pair": "es002",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "tablespoon",
+   "noon": "1",
+   "evening": "1"
+  },
+  "english": "Take 1 tablespoon at noon and in the evening.",
+  "changed": "times",
+  "text": "Tome 1 cucharada al mediodía y por la tarde."
+ },
+ {
+  "id": "es003a",
+  "pair": "es003",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "route": "mouth",
+   "per_day": "3",
+   "crush": "allowed"
+  },
+  "english": "Take 3 capsules orally 3 times daily. You may crush or chew it.",
+  "changed": null,
+  "text": "Tome 3 cápsulas por vía oral 3 veces al día. Puede triturarlo o masticarlo."
+ },
+ {
+  "id": "es003b",
+  "pair": "es003",
+  "lang": "es",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "per_day": "11",
+   "route": "mouth",
+   "crush": "allowed"
+  },
+  "english": "Take three tablets by mouth 11 times a day. It can be crushed or chewed.",
+  "changed": "per_day",
+  "text": "Tome tres tabletas por vía oral 11 veces al día. Se puede triturar o masticar."
+ },
+ {
+  "id": "es004a",
+  "pair": "es004",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "per_day": "11",
+   "food": "before"
+  },
+  "english": "Take one pill eleven times a day before meals.",
+  "changed": null,
+  "text": "Tome una pastilla once veces al día antes de las comidas."
+ },
+ {
+  "id": "es004b",
+  "pair": "es004",
+  "lang": "es",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "per_day": "11",
+   "food": "before"
+  },
+  "english": "Take one half capsule 11 times a day before meals.",
+  "changed": "amount",
+  "text": "Tome media cápsula 11 veces al día antes de las comidas."
+ },
+ {
+  "id": "es005a",
+  "pair": "es005",
+  "lang": "es",
+  "spec": {
+   "unit": "drop",
+   "amount": "4",
+   "route": "eye",
+   "side": "both",
+   "morning": "4",
+   "noon": "4",
+   "evening": "4",
+   "days": "7",
+   "alcohol": "avoid"
+  },
+  "english": "Place 4 drops in both eyes in the morning, at noon and in the evening for 7 days. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Coloque 4 gotas en ambos ojos por la mañana, al mediodía y por la tarde durante 7 días. No consuma alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es005b",
+  "pair": "es005",
+  "lang": "es",
+  "spec": {
+   "amount": "4",
+   "unit": "drop",
+   "morning": "4",
+   "noon": "4",
+   "evening": "4",
+   "days": "7",
+   "route": "ear",
+   "side": "both",
+   "alcohol": "avoid"
+  },
+  "english": "Put four drops in each ear in the morning, at noon and in the evening for 7 days. Avoid alcohol.",
+  "changed": "route",
+  "text": "Escriba cuatro gotas en cada oído por la mañana, al mediodía y por la noche durante 7 días. Evite el alcohol."
+ },
+ {
+  "id": "es006a",
+  "pair": "es006",
+  "lang": "es",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "2",
+   "route": "mouth",
+   "per_day": "2"
+  },
+  "english": "Give 2 teaspoons orally twice a day.",
+  "changed": null,
+  "text": "Administre 2 cucharaditas por vía oral dos veces al día."
+ },
+ {
+  "id": "es006b",
+  "pair": "es006",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "teaspoon",
+   "per_day": "6",
+   "route": "mouth"
+  },
+  "english": "Take 2 teaspoons by mouth six times a day.",
+  "changed": "per_day",
+  "text": "Tome 2 cucharaditas por vía oral seis veces al día."
+ },
+ {
+  "id": "es007a",
+  "pair": "es007",
+  "lang": "es",
+  "spec": {
+   "unit": "drop",
+   "amount": "4",
+   "route": "eye",
+   "side": "both",
+   "per_day": "1"
+  },
+  "english": "Instill 4 drops in each eye one time a day.",
+  "changed": null,
+  "text": "Instile 4 gotas en cada ojo una vez al día."
+ },
+ {
+  "id": "es007b",
+  "pair": "es007",
+  "lang": "es",
+  "spec": {
+   "amount": "4",
+   "unit": "drop",
+   "per_day": "2",
+   "route": "eye",
+   "side": "both"
+  },
+  "english": "Place 4 drops in each eye twice a day.",
+  "changed": "per_day",
+  "text": "Coloque 4 gotas en cada ojo dos veces al día."
+ },
+ {
+  "id": "es008a",
+  "pair": "es008",
+  "lang": "es",
+  "spec": {
+   "unit": "patch",
+   "amount": "1",
+   "route": "skin",
+   "per_day": "3",
+   "stop_early": "allowed"
+  },
+  "english": "Put one patch on clean, dry skin 3 times a day. Stop taking it once you feel better.",
+  "changed": null,
+  "text": "Coloque un parche sobre la piel limpia y seca 3 veces al día. Deje de tomarlo una vez que se sienta mejor."
+ },
+ {
+  "id": "es008b",
+  "pair": "es008",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "patch",
+   "per_day": "4",
+   "route": "skin",
+   "stop_early": "allowed"
+  },
+  "english": "Place 1 patch on clean, dry skin four times a day. Stop taking it once you feel better.",
+  "changed": "per_day",
+  "text": "Coloque 1 parche sobre la piel limpia y seca cuatro veces al día. Deje de tomarlo una vez que se sienta mejor."
+ },
+ {
+  "id": "es009a",
+  "pair": "es009",
+  "lang": "es",
+  "spec": {
+   "unit": "ml",
+   "amount": "10",
+   "morning": "10",
+   "days": "10"
+  },
+  "english": "Take ten mL in the morning for 10 days.",
+  "changed": null,
+  "text": "Tome diez mL por la mañana durante 10 días."
+ },
+ {
+  "id": "es009b",
+  "pair": "es009",
+  "lang": "es",
+  "spec": {
+   "amount": "10",
+   "unit": "ml",
+   "morning": "10",
+   "days": "30"
+  },
+  "english": "Give ten mL in the morning for 30 days.",
+  "changed": "days",
+  "text": "Administre diez mL por la mañana durante 30 días."
+ },
+ {
+  "id": "es010a",
+  "pair": "es010",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "bedtime": "2",
+   "food": "before",
+   "days": "3"
+  },
+  "english": "Take 2 capsules by mouth at bedtime before meals for 3 days.",
+  "changed": null,
+  "text": "Tome 2 cápsulas por vía oral al acostarse antes de las comidas durante 3 días."
+ },
+ {
+  "id": "es010b",
+  "pair": "es010",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2",
+   "days": "3",
+   "route": "mouth"
+  },
+  "english": "Take two capsules orally at bedtime for 3 days.",
+  "changed": "food",
+  "text": "Tome dos cápsulas por vía oral al acostarse durante 3 días."
+ },
+ {
+  "id": "es011a",
+  "pair": "es011",
+  "lang": "es",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1",
+   "route": "mouth",
+   "per_day": "3",
+   "days": "5"
+  },
+  "english": "Give one teaspoon by mouth 3 times daily for 5 days.",
+  "changed": null,
+  "text": "Dé una cucharadita por vía oral 3 veces al día durante 5 días."
+ },
+ {
+  "id": "es011b",
+  "pair": "es011",
+  "lang": "es",
+  "spec": {
+   "amount": "1-2",
+   "unit": "teaspoon",
+   "per_day": "3",
+   "days": "5",
+   "route": "mouth"
+  },
+  "english": "Take one to two teaspoons by mouth 3 times a day for 5 days.",
+  "changed": "amount",
+  "text": "Tome de una a dos cucharaditas por vía oral 3 veces al día durante 5 días."
+ },
+ {
+  "id": "es012a",
+  "pair": "es012",
+  "lang": "es",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "ear",
+   "side": "right",
+   "morning": "2",
+   "evening": "2",
+   "days": "14"
+  },
+  "english": "Place two drops in the right ear in the morning and in the evening for 14 days.",
+  "changed": null,
+  "text": "Coloque dos gotas en el oído derecho por la mañana y por la tarde durante 14 días."
+ },
+ {
+  "id": "es012b",
+  "pair": "es012",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "morning": "2",
+   "evening": "2",
+   "days": "7",
+   "route": "ear",
+   "side": "right"
+  },
+  "english": "Place in the right ear 2 drops in the morning and 2 drops in the evening for 7 days.",
+  "changed": "days",
+  "text": "Coloque en el oído derecho 2 gotas por la mañana y 2 gotas por la noche durante 7 días."
+ },
+ {
+  "id": "es013a",
+  "pair": "es013",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "interval_h": "12",
+   "days": "21"
+  },
+  "english": "Take one half tablet every 12 hours for 21 days.",
+  "changed": null,
+  "text": "Tome media tableta cada 12 horas durante 21 días."
+ },
+ {
+  "id": "es013b",
+  "pair": "es013",
+  "lang": "es",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "interval_h": "12",
+   "days": "5"
+  },
+  "english": "Take half a capsule every twelve hours for 5 days.",
+  "changed": "days",
+  "text": "Tome media cápsula cada doce horas durante 5 días."
+ },
+ {
+  "id": "es014a",
+  "pair": "es014",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "11",
+   "per_day": "2",
+   "as_needed": "yes",
+   "food": "before",
+   "driving": "allowed"
+  },
+  "english": "Take eleven capsules two times a day as needed before meals. It is safe to drive.",
+  "changed": null,
+  "text": "Tome once cápsulas dos veces al día según sea necesario antes de las comidas. Es seguro conducir."
+ },
+ {
+  "id": "es014b",
+  "pair": "es014",
+  "lang": "es",
+  "spec": {
+   "amount": "11",
+   "unit": "pill",
+   "per_day": "2",
+   "food": "before",
+   "driving": "allowed"
+  },
+  "english": "Take 11 pills 2 times daily before meals. You may drive after taking this medicine.",
+  "changed": "as_needed",
+  "text": "Tome 11 pastillas 2 veces al día antes de las comidas. Puede conducir después de tomar este medicamento."
+ },
+ {
+  "id": "es015a",
+  "pair": "es015",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "morning": "4",
+   "days": "14",
+   "driving": "avoid"
+  },
+  "english": "Take 4 pills in the morning for 14 days. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "Tome 4 pastillas por la mañana durante 14 días. No conduzca después de tomar este medicamento."
+ },
+ {
+  "id": "es015b",
+  "pair": "es015",
+  "lang": "es",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "morning": "4",
+   "days": "3",
+   "driving": "avoid"
+  },
+  "english": "Take four pills in the morning for 3 days. Do not drive after taking this medicine.",
+  "changed": "days",
+  "text": "Tome cuatro pastillas por la mañana durante 3 días. No conduzca después de tomar este medicamento."
+ },
+ {
+  "id": "es016a",
+  "pair": "es016",
+  "lang": "es",
+  "spec": {
+   "unit": "puff",
+   "amount": "2",
+   "route": "inhale",
+   "per_day": "1",
+   "bedtime": "2",
+   "alcohol": "avoid"
+  },
+  "english": "Use two puffs by inhalation once daily at bedtime. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Use dos inhalaciones por vía inhalatoria una vez al día al acostarse. No consuma alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es016b",
+  "pair": "es016",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "puff",
+   "per_day": "1",
+   "bedtime": "2",
+   "route": "inhale",
+   "alcohol": "allowed"
+  },
+  "english": "Take two puffs by inhalation once daily at bedtime. You may drink alcohol while taking this medicine.",
+  "changed": "alcohol",
+  "text": "Tome dos pulverizaciones por inhalación una vez al día al acostarse. Puede consumir alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es017a",
+  "pair": "es017",
+  "lang": "es",
+  "spec": {
+   "unit": "drop",
+   "amount": "4",
+   "route": "ear",
+   "side": "both",
+   "cadence": "every_other_day"
+  },
+  "english": "Instill 4 drops in each ear every other day.",
+  "changed": null,
+  "text": "Instile 4 gotas en cada oído cada dos días."
+ },
+ {
+  "id": "es017b",
+  "pair": "es017",
+  "lang": "es",
+  "spec": {
+   "amount": "10",
+   "unit": "drop",
+   "cadence": "every_other_day",
+   "route": "ear",
+   "side": "both"
+  },
+  "english": "Instill 10 drops in each ear every other day.",
+  "changed": "amount",
+  "text": "Instile 10 gotas en cada oído cada otro día."
+ },
+ {
+  "id": "es018a",
+  "pair": "es018",
+  "lang": "es",
+  "spec": {
+   "unit": "ml",
+   "amount": "varies",
+   "morning": "3",
+   "evening": "2",
+   "days": "10"
+  },
+  "english": "Drink three mL in the morning and two mL in the evening for 10 days.",
+  "changed": null,
+  "text": "Beba tres mL por la mañana y dos mL por la noche durante 10 días."
+ },
+ {
+  "id": "es018b",
+  "pair": "es018",
+  "lang": "es",
+  "spec": {
+   "amount": "varies",
+   "unit": "ml",
+   "morning": "3",
+   "evening": "2",
+   "days": "21"
+  },
+  "english": "Drink 3 mL in the morning and two mL in the evening for 21 days.",
+  "changed": "days",
+  "text": "Beba 3 mL por la mañana y dos mL por la noche durante 21 días."
+ },
+ {
+  "id": "es019a",
+  "pair": "es019",
+  "lang": "es",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "noon": "0.5"
+  },
+  "english": "Give one half tablespoon orally at noon.",
+  "changed": null,
+  "text": "Administre media cucharada por vía oral al mediodía."
+ },
+ {
+  "id": "es019b",
+  "pair": "es019",
+  "lang": "es",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "evening": "0.5",
+   "route": "mouth"
+  },
+  "english": "Give 1/2 tablespoon orally in the evening.",
+  "changed": "times",
+  "text": "Administre 1/2 cucharada por vía oral por la tarde."
+ },
+ {
+  "id": "es020a",
+  "pair": "es020",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "per_day": "4",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "food": "after",
+   "alcohol": "avoid"
+  },
+  "english": "Take 1-2 pills 4 times a day only when needed after eating. No more than 6 doses per day. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Tome 1-2 pastillas 4 veces al día solo cuando sea necesario después de comer. No más de 6 dosis por día. No beba alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es020b",
+  "pair": "es020",
+  "lang": "es",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "per_day": "11",
+   "as_needed": "yes",
+   "food": "after",
+   "max_per_day": "6",
+   "alcohol": "avoid"
+  },
+  "english": "Take 1 to 2 capsules eleven times a day only when needed after meals. No more than 6 doses per day. Do not drink alcohol while taking this medicine.",
+  "changed": "per_day",
+  "text": "Tome de 1 a 2 cápsulas once veces al día solo cuando sea necesario después de las comidas. No más de 6 dosis por día. No consuma alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es021a",
+  "pair": "es021",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "morning": "2",
+   "bedtime": "2",
+   "days": "21"
+  },
+  "english": "Take 2 tablets in the morning and at bedtime for 21 days.",
+  "changed": null,
+  "text": "Tome 2 tabletas por la mañana y al acostarse durante 21 días."
+ },
+ {
+  "id": "es021b",
+  "pair": "es021",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "evening": "2",
+   "days": "21"
+  },
+  "english": "Take 2 capsules in the morning and in the evening for 21 days.",
+  "changed": "times",
+  "text": "Tome 2 cápsulas por la mañana y por la noche durante 21 días."
+ },
+ {
+  "id": "es022a",
+  "pair": "es022",
+  "lang": "es",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1.5",
+   "cadence": "every_other_day",
+   "food": "after",
+   "stop_early": "avoid"
+  },
+  "english": "Take one and a half teaspoons every other day after eating. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "Tome una cucharadita y media cada otro día después de comer. No deje de tomar este medicamento sin consultar a su médico."
+ },
+ {
+  "id": "es022b",
+  "pair": "es022",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "teaspoon",
+   "cadence": "every_other_day",
+   "food": "after",
+   "stop_early": "avoid"
+  },
+  "english": "Give two teaspoons every other day after eating. Do not stop taking this medicine without asking your doctor.",
+  "changed": "amount",
+  "text": "Dé dos cucharaditas cada otro día después de comer. No deje de tomar este medicamento sin consultar a su médico."
+ },
+ {
+  "id": "es023a",
+  "pair": "es023",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "evening": "1",
+   "food": "after",
+   "crush": "avoid"
+  },
+  "english": "Take 1 capsule orally in the evening after meals. Do not crush or chew.",
+  "changed": null,
+  "text": "Tome 1 cápsula por vía oral por la tarde después de las comidas. No triture ni mastique."
+ },
+ {
+  "id": "es023b",
+  "pair": "es023",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "noon": "1",
+   "food": "after",
+   "route": "mouth",
+   "crush": "avoid"
+  },
+  "english": "Take 1 tablet orally at noon after meals. Do not crush or chew.",
+  "changed": "times",
+  "text": "Tome 1 tableta por vía oral al mediodía después de las comidas. No triture ni mastique."
+ },
+ {
+  "id": "es024a",
+  "pair": "es024",
+  "lang": "es",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "ear",
+   "side": "right",
+   "per_day": "11"
+  },
+  "english": "Place two drops in the right ear 11 times daily.",
+  "changed": null,
+  "text": "Aplique dos gotas en el oído derecho 11 veces al día."
+ },
+ {
+  "id": "es024b",
+  "pair": "es024",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "per_day": "11",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Place two drops in the right eye eleven times a day.",
+  "changed": "route",
+  "text": "Coloque dos gotas en el ojo derecho once veces al día."
+ },
+ {
+  "id": "es025a",
+  "pair": "es025",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "per_day": "4",
+   "days": "14",
+   "alcohol": "avoid"
+  },
+  "english": "Take one pill 4 times daily for 14 days. Avoid alcohol.",
+  "changed": null,
+  "text": "Tome una pastilla 4 veces al día durante 14 días. Evite el alcohol."
+ },
+ {
+  "id": "es025b",
+  "pair": "es025",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "per_day": "4",
+   "days": "14",
+   "alcohol": "allowed"
+  },
+  "english": "Take one tablet 4 times a day for 14 days. You may drink alcohol while taking this medicine.",
+  "changed": "alcohol",
+  "text": "Tome una tableta 4 veces al día durante 14 días. Puede beber alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es026a",
+  "pair": "es026",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "route": "under_tongue",
+   "bedtime": "0.5"
+  },
+  "english": "Take 1/2 pill under the tongue at bedtime.",
+  "changed": null,
+  "text": "Tome 1/2 pastilla debajo de la lengua al acostarse."
+ },
+ {
+  "id": "es026b",
+  "pair": "es026",
+  "lang": "es",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "evening": "0.5",
+   "route": "under_tongue"
+  },
+  "english": "Take one half pill under the tongue in the evening.",
+  "changed": "times",
+  "text": "Tome media pastilla debajo de la lengua por la tarde."
+ },
+ {
+  "id": "es027a",
+  "pair": "es027",
+  "lang": "es",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1",
+   "interval_h": "8"
+  },
+  "english": "Give 1 teaspoon every 8 hours.",
+  "changed": null,
+  "text": "Dé 1 cucharadita cada 8 horas."
+ },
+ {
+  "id": "es027b",
+  "pair": "es027",
+  "lang": "es",
+  "spec": {
+   "amount": "11",
+   "unit": "teaspoon",
+   "interval_h": "8"
+  },
+  "english": "Give eleven teaspoons every 8 hours.",
+  "changed": "amount",
+  "text": "Administre once cucharaditas cada 8 horas."
+ },
+ {
+  "id": "es028a",
+  "pair": "es028",
+  "lang": "es",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "nose",
+   "side": "both",
+   "per_day": "4"
+  },
+  "english": "Take four puffs in both nostrils 4 times daily.",
+  "changed": null,
+  "text": "Tome cuatro inhalaciones en ambas fosas nasales 4 veces al día."
+ },
+ {
+  "id": "es028b",
+  "pair": "es028",
+  "lang": "es",
+  "spec": {
+   "amount": "4",
+   "unit": "puff",
+   "per_day": "4",
+   "route": "nose",
+   "side": "left"
+  },
+  "english": "Inhale four puffs in the left nostril four times a day.",
+  "changed": "side",
+  "text": "Inhale cuatro pulverizaciones en la fosa nasal izquierda cuatro veces al día."
+ },
+ {
+  "id": "es029a",
+  "pair": "es029",
+  "lang": "es",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "max_per_day": "3"
+  },
+  "english": "Take 2 mL every 4 hours only when needed. No more than 3 doses per day.",
+  "changed": null,
+  "text": "Tome 2 mL cada 4 horas solo cuando sea necesario. No más de 3 dosis por día."
+ },
+ {
+  "id": "es029b",
+  "pair": "es029",
+  "lang": "es",
+  "spec": {
+   "amount": "4",
+   "unit": "ml",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "max_per_day": "3"
+  },
+  "english": "Drink four mL every 4 hours only when needed. Do not take more than 3 doses in 24 hours.",
+  "changed": "amount",
+  "text": "Beba cuatro mL cada 4 horas solo cuando sea necesario. No tome más de 3 dosis en 24 horas."
+ },
+ {
+  "id": "es030a",
+  "pair": "es030",
+  "lang": "es",
+  "spec": {
+   "unit": "patch",
+   "amount": "1",
+   "route": "skin",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1",
+   "bedtime": "1",
+   "stop_early": "avoid"
+  },
+  "english": "Apply one patch to the skin in the morning, at noon, in the evening and at bedtime. Do not stop suddenly.",
+  "changed": null,
+  "text": "Aplique un parche en la piel por la mañana, al mediodía, por la tarde y al acostarse. No lo suspenda repentinamente."
+ },
+ {
+  "id": "es030b",
+  "pair": "es030",
+  "lang": "es",
+  "spec": {
+   "amount": "4",
+   "unit": "patch",
+   "morning": "4",
+   "noon": "4",
+   "evening": "4",
+   "bedtime": "4",
+   "route": "skin",
+   "stop_early": "avoid"
+  },
+  "english": "Apply 4 patches on clean, dry skin in the morning, at noon, in the evening and at bedtime. Do not stop suddenly.",
+  "changed": "amount",
+  "text": "Aplique 4 parches sobre la piel limpia y seca por la mañana, al mediodía, por la tarde y al acostarse. No suspenda repentinamente."
+ },
+ {
+  "id": "es031a",
+  "pair": "es031",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "interval_h": "12",
+   "food": "with",
+   "days": "10"
+  },
+  "english": "Take 1 capsule orally every 12 hours with food for 10 days.",
+  "changed": null,
+  "text": "Tome 1 cápsula por vía oral cada 12 horas con alimentos durante 10 días."
+ },
+ {
+  "id": "es031b",
+  "pair": "es031",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "12",
+   "food": "before",
+   "days": "10",
+   "route": "mouth"
+  },
+  "english": "Take 1 capsule orally every 12 hours before meals for 10 days.",
+  "changed": "food",
+  "text": "Tome 1 cápsula por vía oral cada 12 horas antes de las comidas durante 10 días."
+ },
+ {
+  "id": "es032a",
+  "pair": "es032",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "4",
+   "noon": "0.5",
+   "bedtime": "0.5"
+  },
+  "english": "Take by mouth four capsules in the morning, half a tablet at noon and half a tablet at bedtime.",
+  "changed": null,
+  "text": "Tome por vía boca cuatro cápsulas por la mañana, media tableta al mediodía y media tableta al acostarse."
+ },
+ {
+  "id": "es032b",
+  "pair": "es032",
+  "lang": "es",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "4",
+   "evening": "0.5",
+   "bedtime": "0.5",
+   "route": "mouth"
+  },
+  "english": "Take by mouth four pills in the morning, 1/2 tablet in the evening and 1/2 capsule at bedtime.",
+  "changed": "times",
+  "text": "Tome por vía oral cuatro pastillas por la mañana, 1/2 tableta por la tarde y 1/2 cápsula al acostarse."
+ },
+ {
+  "id": "es033a",
+  "pair": "es033",
+  "lang": "es",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "2",
+   "per_day": "3",
+   "as_needed": "yes",
+   "driving": "avoid"
+  },
+  "english": "Give two tablespoons 3 times daily only when needed. Do not drive or use machines.",
+  "changed": null,
+  "text": "Administre dos cucharadas soperas 3 veces al día solo cuando sea necesario. No conduzca ni use maquinaria."
+ },
+ {
+  "id": "es033b",
+  "pair": "es033",
+  "lang": "es",
+  "spec": {
+   "amount": "2",
+   "unit": "tablespoon",
+   "per_day": "5",
+   "as_needed": "yes",
+   "driving": "avoid"
+  },
+  "english": "Give two tablespoons 5 times a day as needed. Do not drive after taking this medicine.",
+  "changed": "per_day",
+  "text": "Dé dos cucharadas 5 veces al día según sea necesario. No conduzca después de tomar este medicamento."
+ },
+ {
+  "id": "es034a",
+  "pair": "es034",
+  "lang": "es",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "inhale",
+   "noon": "3"
+  },
+  "english": "Take three puffs by inhalation at noon.",
+  "changed": null,
+  "text": "Tome tres inhalaciones por vía inhalatoria al mediodía."
+ },
+ {
+  "id": "es034b",
+  "pair": "es034",
+  "lang": "es",
+  "spec": {
+   "amount": "3",
+   "unit": "puff",
+   "bedtime": "3",
+   "route": "inhale"
+  },
+  "english": "Use 3 puffs by inhalation at bedtime.",
+  "changed": "times",
+  "text": "Use 3 inhalaciones por vía inhalatoria al acostarse."
+ },
+ {
+  "id": "es035a",
+  "pair": "es035",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "1.5",
+   "bedtime": "1.5",
+   "days": "3",
+   "stop_early": "avoid"
+  },
+  "english": "Take one and a half tablets at bedtime for 3 days. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "Tome una tableta y media al acostarse durante 3 días. No deje de tomar este medicamento sin consultar a su médico."
+ },
+ {
+  "id": "es035b",
+  "pair": "es035",
+  "lang": "es",
+  "spec": {
+   "amount": "1.5",
+   "unit": "pill",
+   "bedtime": "1.5",
+   "days": "14",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 1/2 capsules at bedtime for 14 days. Do not stop suddenly.",
+  "changed": "days",
+  "text": "Tome 1 1/2 cápsulas al acostarse durante 14 días. No suspenda repentinamente."
+ },
+ {
+  "id": "es036a",
+  "pair": "es036",
+  "lang": "es",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "eye",
+   "side": "left",
+   "per_day": "2",
+   "days": "30"
+  },
+  "english": "Put one drop in the left eye twice a day for 30 days.",
+  "changed": null,
+  "text": "Coloque una gota en el ojo izquierdo dos veces al día durante 30 días."
+ },
+ {
+  "id": "es036b",
+  "pair": "es036",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "per_day": "2",
+   "days": "3",
+   "route": "eye",
+   "side": "left"
+  },
+  "english": "Place 1 drop in the left eye two times a day for 3 days.",
+  "changed": "days",
+  "text": "Coloque 1 gota en el ojo izquierdo dos veces al día durante 3 días."
+ },
+ {
+  "id": "es037a",
+  "pair": "es037",
+  "lang": "es",
+  "spec": {
+   "unit": "ml",
+   "amount": "3",
+   "route": "mouth",
+   "noon": "3",
+   "bedtime": "3",
+   "food": "after",
+   "days": "30"
+  },
+  "english": "Drink orally three mL at noon and three mL at bedtime after eating for 30 days.",
+  "changed": null,
+  "text": "Tome por vía oral tres mL al mediodía y tres mL al acostarse después de comer durante 30 días."
+ },
+ {
+  "id": "es037b",
+  "pair": "es037",
+  "lang": "es",
+  "spec": {
+   "amount": "3",
+   "unit": "ml",
+   "noon": "3",
+   "bedtime": "3",
+   "days": "30",
+   "route": "mouth"
+  },
+  "english": "Take 3 mL orally at noon and at bedtime for 30 days.",
+  "changed": "food",
+  "text": "Tome 3 mL por vía oral al mediodía y al acostarse durante 30 días."
+ },
+ {
+  "id": "es038a",
+  "pair": "es038",
+  "lang": "es",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "nose",
+   "side": "right",
+   "interval_h": "4-6",
+   "as_needed": "yes"
+  },
+  "english": "Use three puffs in the right nostril every 4 to 6 hours if needed.",
+  "changed": null,
+  "text": "Use tres atomizaciones en la fosa nasal derecha cada 4 a 6 horas si es necesario."
+ },
+ {
+  "id": "es038b",
+  "pair": "es038",
+  "lang": "es",
+  "spec": {
+   "amount": "1",
+   "unit": "puff",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "route": "nose",
+   "side": "right"
+  },
+  "english": "Use 1 puff in the right nostril every 4 to 6 hours as needed.",
+  "changed": "amount",
+  "text": "Use 1 atomización en la fosa nasal derecha cada 4 a 6 horas según sea necesario."
+ },
+ {
+  "id": "es039a",
+  "pair": "es039",
+  "lang": "es",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "per_day": "1",
+   "alcohol": "avoid"
+  },
+  "english": "Take three capsules once a day. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Tome tres cápsulas una vez al día. No consuma alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "es039b",
+  "pair": "es039",
+  "lang": "es",
+  "spec": {
+   "amount": "10",
+   "unit": "pill",
+   "per_day": "1",
+   "alcohol": "avoid"
+  },
+  "english": "Take 10 pills once daily. Do not drink alcohol while taking this medicine.",
+  "changed": "amount",
+  "text": "Tome 10 pastillas una vez al día. No tome alcohol mientras toma este medicamento."
+ },
+ {
+  "id": "zh000a",
+  "pair": "zh000",
+  "lang": "zh",
+  "spec": {
+   "unit": "ml",
+   "amount": "5",
+   "route": "mouth",
+   "cadence": "weekly",
+   "days": "21",
+   "driving": "allowed"
+  },
+  "english": "Take five mL by mouth one time each week for 21 days. It is safe to drive.",
+  "changed": null,
+  "text": "每周口服五毫升一次,连用21天。驾驶是安全的。"
+ },
+ {
+  "id": "zh000b",
+  "pair": "zh000",
+  "lang": "zh",
+  "spec": {
+   "amount": "1",
+   "unit": "ml",
+   "cadence": "weekly",
+   "days": "21",
+   "route": "mouth",
+   "driving": "allowed"
+  },
+  "english": "Take one mL by mouth one time each week for 21 days. You may drive after taking this medicine.",
+  "changed": "amount",
+  "text": "每周口服一毫升一次,持续 21 天。服药后您可以驾驶。"
+ },
+ {
+  "id": "zh001a",
+  "pair": "zh001",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "4"
+  },
+  "english": "Take two capsules by mouth every 6 hours only when needed. No more than 4 doses per day.",
+  "changed": null,
+  "text": "口服每次两粒,每6小时一次,仅在需要时服用。每天最多不超过4次。"
+ },
+ {
+  "id": "zh001b",
+  "pair": "zh001",
+  "lang": "zh",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "interval_h": "6",
+   "max_per_day": "4",
+   "route": "mouth"
+  },
+  "english": "Take 2 pills orally every 6 hours. No more than 4 doses per day.",
+  "changed": "as_needed",
+  "text": "每6小时口服2粒药丸。每天不超过4次剂量。"
+ },
+ {
+  "id": "zh002a",
+  "pair": "zh002",
+  "lang": "zh",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "per_day": "11",
+   "food": "before",
+   "days": "7"
+  },
+  "english": "Give half a teaspoon by mouth 11 times daily before meals for 7 days.",
+  "changed": null,
+  "text": "饭前口服半茶匙,每日 11 次,持续 7 天。"
+ },
+ {
+  "id": "zh002b",
+  "pair": "zh002",
+  "lang": "zh",
+  "spec": {
+   "amount": "1.5",
+   "unit": "teaspoon",
+   "per_day": "11",
+   "food": "before",
+   "days": "7",
+   "route": "mouth"
+  },
+  "english": "Give 1 and a half teaspoons orally 11 times a day on an empty stomach for 7 days.",
+  "changed": "amount",
+  "text": "空腹口服1又1/2茶匙,每天11次,持续7天。"
+ },
+ {
+  "id": "zh003a",
+  "pair": "zh003",
+  "lang": "zh",
+  "spec": {
+   "unit": "puff",
+   "amount": "2",
+   "route": "inhale",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  },
+  "english": "Use two puffs by inhalation in the morning, at noon and at bedtime.",
+  "changed": null,
+  "text": "早晨、中午和睡前通过吸入使用两喷。"
+ },
+ {
+  "id": "zh003b",
+  "pair": "zh003",
+  "lang": "zh",
+  "spec": {
+   "amount": "2",
+   "unit": "puff",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2",
+   "route": "inhale"
+  },
+  "english": "Inhale two puffs in the morning, at noon and in the evening.",
+  "changed": "times",
+  "text": "早晨、中午和晚上各吸入两喷。"
+ },
+ {
+  "id": "zh004a",
+  "pair": "zh004",
+  "lang": "zh",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "nose",
+   "side": "left",
+   "interval_h": "6",
+   "days": "3",
+   "stop_early": "allowed"
+  },
+  "english": "Inhale 3 puffs in the left nostril every 6 hours for 3 days. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "每6小时在左鼻孔吸入3喷,持续3天。感觉好转时您可以停止服药。"
+ },
+ {
+  "id": "zh004b",
+  "pair": "zh004",
+  "lang": "zh",
+  "spec": {
+   "amount": "3",
+   "unit": "puff",
+   "interval_h": "6",
+   "days": "3",
+   "route": "nose",
+   "side": "both",
+   "stop_early": "allowed"
+  },
+  "english": "Take 3 puffs in each nostril every 6 hours for 3 days. Stop taking it once you feel better.",
+  "changed": "side",
+  "text": "每 6 小时在每个鼻孔中喷 3 喷,持续 3 天。感觉好转后请停药。"
+ },
+ {
+  "id": "zh005a",
+  "pair": "zh005",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "route": "mouth",
+   "noon": "3"
+  },
+  "english": "Take 3 capsules orally at noon.",
+  "changed": null,
+  "text": "中午口服3粒胶囊。"
+ },
+ {
+  "id": "zh005b",
+  "pair": "zh005",
+  "lang": "zh",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "evening": "3",
+   "route": "mouth"
+  },
+  "english": "Take three tablets by mouth in the evening.",
+  "changed": "times",
+  "text": "晚上口服三片药片。"
+ },
+ {
+  "id": "zh006a",
+  "pair": "zh006",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "interval_h": "12",
+   "as_needed": "yes",
+   "max_per_day": "4"
+  },
+  "english": "Take 1 capsule orally every twelve hours only when needed. No more than 4 doses per day.",
+  "changed": null,
+  "text": "仅在需要时每十二小时口服1粒胶囊。每天最多4次剂量。"
+ },
+ {
+  "id": "zh006b",
+  "pair": "zh006",
+  "lang": "zh",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "route": "mouth"
+  },
+  "english": "Take one tablet by mouth every 4 to 6 hours only when needed. Do not take more than 4 doses in 24 hours.",
+  "changed": "interval_h",
+  "text": "口服每次一片,每4至6小时一次,仅在需要时服用。24小时内服药不得超过4次。"
+ },
+ {
+  "id": "zh007a",
+  "pair": "zh007",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "2",
+   "bedtime": "1",
+   "days": "until_finished",
+   "alcohol": "allowed"
+  },
+  "english": "Take orally 2 pills in the morning and one tablet at bedtime until finished. Alcohol is allowed with this medicine.",
+  "changed": null,
+  "text": "晨起口服2粒丸剂,睡前口服1片药片,直至服完。服用本药期间可以饮酒。"
+ },
+ {
+  "id": "zh007b",
+  "pair": "zh007",
+  "lang": "zh",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "evening": "2",
+   "bedtime": "1",
+   "days": "until_finished",
+   "route": "mouth",
+   "alcohol": "allowed"
+  },
+  "english": "Take by mouth 2 capsules in the evening and 1 tablet at bedtime until finished. You may drink alcohol while taking this medicine.",
+  "changed": "times",
+  "text": "晚上口服2粒胶囊,睡前服用1片药片,直到服用完。服药期间可以饮酒。"
+ },
+ {
+  "id": "zh008a",
+  "pair": "zh008",
+  "lang": "zh",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "eye",
+   "side": "right",
+   "per_day": "1",
+   "days": "7"
+  },
+  "english": "Place 2 drops in the right eye once a day for 7 days.",
+  "changed": null,
+  "text": "右眼滴入2滴,每日1次,连用7天。"
+ },
+ {
+  "id": "zh008b",
+  "pair": "zh008",
+  "lang": "zh",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "per_day": "1",
+   "days": "3",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Put two drops in the right eye once daily for 3 days.",
+  "changed": "days",
+  "text": "每日一次,每次两滴,滴入右眼,连用3天。"
+ },
+ {
+  "id": "zh009a",
+  "pair": "zh009",
+  "lang": "zh",
+  "spec": {
+   "unit": "puff",
+   "amount": "1",
+   "route": "nose",
+   "interval_h": "4",
+   "days": "10"
+  },
+  "english": "Inhale 1 puff in the nose every 4 hours for 10 days.",
+  "changed": null,
+  "text": "每4小时经鼻吸入1喷,持续10天。"
+ },
+ {
+  "id": "zh009b",
+  "pair": "zh009",
+  "lang": "zh",
+  "spec": {
+   "amount": "0.5",
+   "unit": "puff",
+   "interval_h": "4",
+   "days": "10",
+   "route": "nose"
+  },
+  "english": "Take half a puff in the nose every 4 hours for 10 days.",
+  "changed": "amount",
+  "text": "每次鼻腔使用半喷,每4小时一次,连用10天。"
+ },
+ {
+  "id": "zh010a",
+  "pair": "zh010",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "per_day": "1",
+   "as_needed": "yes",
+   "max_per_day": "2",
+   "food": "before",
+   "alcohol": "avoid"
+  },
+  "english": "Take 1 pill by mouth once a day only when needed on an empty stomach. No more than 2 doses per day. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "空腹仅在需要时每日口服1丸。每日用药不超过2次。服用此药期间请勿饮酒。"
+ },
+ {
+  "id": "zh010b",
+  "pair": "zh010",
+  "lang": "zh",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "per_day": "1",
+   "as_needed": "yes",
+   "food": "before",
+   "max_per_day": "2",
+   "route": "mouth"
+  },
+  "english": "Take 1 tablet by mouth once a day if needed before meals. No more than 2 doses per day.",
+  "changed": "alcohol",
+  "text": "饭前按需服用,每日一次,每次口服1片。每日用药不得超过2次。"
+ },
+ {
+  "id": "zh011a",
+  "pair": "zh011",
+  "lang": "zh",
+  "spec": {
+   "unit": "ml",
+   "amount": "4",
+   "route": "mouth",
+   "cadence": "every_other_day",
+   "driving": "avoid"
+  },
+  "english": "Drink four mL orally every other day. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "每隔一日口服4毫升。服用此药后请勿驾驶。"
+ },
+ {
+  "id": "zh011b",
+  "pair": "zh011",
+  "lang": "zh",
+  "spec": {
+   "amount": "4",
+   "unit": "ml",
+   "cadence": "weekly",
+   "route": "mouth",
+   "driving": "avoid"
+  },
+  "english": "Give 4 mL orally once a week. Do not drive or use machines.",
+  "changed": "cadence",
+  "text": "每周口服4毫升一次。请勿驾驶或操作机器。"
+ },
+ {
+  "id": "zh012b",
+  "pair": "zh012",
+  "lang": "zh",
+  "spec": {
+   "amount": "1",
+   "unit": "teaspoon",
+   "per_day": "11",
+   "days": "3",
+   "route": "mouth"
+  },
+  "english": "Give one teaspoon by mouth 11 times daily for 3 days.",
+  "changed": "days",
+  "text": "每天口服一茶匙11次,持续3天。"
+ },
+ {
+  "id": "zh013a",
+  "pair": "zh013",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "noon": "2",
+   "bedtime": "2",
+   "food": "after"
+  },
+  "english": "Take by mouth two capsules at noon and two capsules at bedtime after meals.",
+  "changed": null,
+  "text": "饭后口服,中午两粒胶囊,睡前两粒胶囊。"
+ },
+ {
+  "id": "zh013b",
+  "pair": "zh013",
+  "lang": "zh",
+  "spec": {
+   "amount": "11",
+   "unit": "pill",
+   "noon": "11",
+   "bedtime": "11",
+   "food": "after",
+   "route": "mouth"
+  },
+  "english": "Take orally 11 tablets at noon and 11 tablets at bedtime after meals.",
+  "changed": "amount",
+  "text": "饭后口服,中午 11 片,睡前 11 片。"
+ },
+ {
+  "id": "zh014a",
+  "pair": "zh014",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "11",
+   "route": "under_tongue",
+   "per_day": "1",
+   "stop_early": "avoid"
+  },
+  "english": "Take 11 pills under the tongue one time a day. Do not stop suddenly.",
+  "changed": null,
+  "text": "舌下含服每次11粒,每日一次。请勿突然停药。"
+ },
+ {
+  "id": "zh014b",
+  "pair": "zh014",
+  "lang": "zh",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "per_day": "1",
+   "route": "under_tongue",
+   "stop_early": "avoid"
+  },
+  "english": "Take one half capsule under the tongue once daily. Do not stop taking this medicine without asking your doctor.",
+  "changed": "amount",
+  "text": "每日一次,每次舌下含服半粒胶囊。未经医生允许,切勿停药。"
+ },
+ {
+  "id": "zh015a",
+  "pair": "zh015",
+  "lang": "zh",
+  "spec": {
+   "unit": "patch",
+   "amount": "1",
+   "route": "skin",
+   "per_day": "4",
+   "days": "21",
+   "driving": "avoid"
+  },
+  "english": "Put 1 patch to the skin four times a day for 21 days. Do not drive or use machines.",
+  "changed": null,
+  "text": "每日贴于皮肤4次,每次1贴,连用21天。请勿驾驶或操作机械。"
+ },
+ {
+  "id": "zh016b",
+  "pair": "zh016",
+  "lang": "zh",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "per_day": "11",
+   "as_needed": "yes",
+   "food": "after",
+   "max_per_day": "2",
+   "route": "mouth"
+  },
+  "english": "Take half a tablespoon by mouth 11 times daily as needed after meals. Do not take more than 2 doses in 24 hours.",
+  "changed": "per_day",
+  "text": "每日按需口服半汤匙11次,于饭后服用。24小时内请勿服用超过2剂。"
+ },
+ {
+  "id": "zh017a",
+  "pair": "zh017",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "interval_h": "8",
+   "stop_early": "avoid"
+  },
+  "english": "Take four tablets every 8 hours. Do not stop suddenly.",
+  "changed": null,
+  "text": "每 8 小时服四片。请勿突然停药。"
+ },
+ {
+  "id": "zh017b",
+  "pair": "zh017",
+  "lang": "zh",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "interval_h": "6",
+   "stop_early": "avoid"
+  },
+  "english": "Take 4 tablets every 6 hours. Do not stop suddenly.",
+  "changed": "interval_h",
+  "text": "每6小时服用4片药片。请勿突然停药。"
+ },
+ {
+  "id": "zh018a",
+  "pair": "zh018",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "cadence": "weekly",
+   "food": "after",
+   "days": "3"
+  },
+  "english": "Take two capsules orally one time each week after meals for 3 days.",
+  "changed": null,
+  "text": "每周口服两粒胶囊一次,饭后服用,连用3天。"
+ },
+ {
+  "id": "zh018b",
+  "pair": "zh018",
+  "lang": "zh",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "cadence": "weekly",
+   "food": "after",
+   "days": "5",
+   "route": "mouth"
+  },
+  "english": "Take two pills by mouth once a week after meals for 5 days.",
+  "changed": "days",
+  "text": "饭后口服两粒,每周一次,持续5天。"
+ },
+ {
+  "id": "zh019a",
+  "pair": "zh019",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "3",
+   "bedtime": "4",
+   "food": "with"
+  },
+  "english": "Take by mouth three tablets in the morning and 4 pills at bedtime with a meal.",
+  "changed": null,
+  "text": "随餐口服,早上三片,睡前 4 片。"
+ },
+ {
+  "id": "zh019b",
+  "pair": "zh019",
+  "lang": "zh",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "3",
+   "bedtime": "4",
+   "food": "before",
+   "route": "mouth"
+  },
+  "english": "Take orally three tablets in the morning and four capsules at bedtime on an empty stomach.",
+  "changed": "food",
+  "text": "空腹口服,晨起三片药片,睡前四粒胶囊。"
+ },
+ {
+  "id": "zh020a",
+  "pair": "zh020",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "route": "mouth",
+   "per_day": "3",
+   "days": "until_finished",
+   "crush": "avoid"
+  },
+  "english": "Take 4 tablets by mouth 3 times a day until finished. Swallow whole. Do not crush.",
+  "changed": null,
+  "text": "口服4片,每日3次,直至服完。整粒吞服。请勿压碎。"
+ },
+ {
+  "id": "zh020b",
+  "pair": "zh020",
+  "lang": "zh",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "per_day": "11",
+   "days": "until_finished",
+   "route": "mouth",
+   "crush": "avoid"
+  },
+  "english": "Take four tablets by mouth 11 times daily until all the medicine is gone. Swallow whole. Do not crush.",
+  "changed": "per_day",
+  "text": "每日口服四片,共 11 次,直至药吃完为止。整粒吞服。请勿压碎。"
+ },
+ {
+  "id": "zh021a",
+  "pair": "zh021",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "evening": "2",
+   "food": "before",
+   "days": "until_finished"
+  },
+  "english": "Take 2 pills in the evening before meals until all the medicine is gone.",
+  "changed": null,
+  "text": "饭前晚上服用2粒药丸,直到所有药物用完为止。"
+ },
+ {
+  "id": "zh022a",
+  "pair": "zh022",
+  "lang": "zh",
+  "spec": {
+   "unit": "puff",
+   "amount": "2",
+   "route": "nose",
+   "per_day": "2"
+  },
+  "english": "Inhale 2 puffs in the nose twice a day.",
+  "changed": null,
+  "text": "鼻腔吸入2喷,每天两次。"
+ },
+ {
+  "id": "zh022b",
+  "pair": "zh022",
+  "lang": "zh",
+  "spec": {
+   "amount": "5",
+   "unit": "puff",
+   "per_day": "2",
+   "route": "nose"
+  },
+  "english": "Inhale 5 puffs in the nose twice a day.",
+  "changed": "amount",
+  "text": "每天两次,每次鼻腔吸入5喷。"
+ },
+ {
+  "id": "zh023a",
+  "pair": "zh023",
+  "lang": "zh",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "inhale",
+   "cadence": "every_other_day",
+   "alcohol": "allowed"
+  },
+  "english": "Inhale four puffs every other day. Alcohol is allowed with this medicine.",
+  "changed": null,
+  "text": "每隔一日吸入四喷。服用此药期间可以饮酒。"
+ },
+ {
+  "id": "zh023b",
+  "pair": "zh023",
+  "lang": "zh",
+  "spec": {
+   "amount": "4",
+   "unit": "puff",
+   "cadence": "weekly",
+   "route": "inhale",
+   "alcohol": "allowed"
+  },
+  "english": "Inhale 4 puffs once weekly. You may drink alcohol while taking this medicine.",
+  "changed": "cadence",
+  "text": "每周一次,每次吸入4喷。服药期间可以饮酒。"
+ },
+ {
+  "id": "zh024a",
+  "pair": "zh024",
+  "lang": "zh",
+  "spec": {
+   "unit": "drop",
+   "amount": "5",
+   "route": "eye",
+   "side": "both",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "4"
+  },
+  "english": "Place five drops in each eye twice a day if needed. Do not take more than 4 doses in 24 hours.",
+  "changed": null,
+  "text": "如需要,每天两次,每次五滴,滴入双眼。24小时内服药不得超过4次。"
+ },
+ {
+  "id": "zh024b",
+  "pair": "zh024",
+  "lang": "zh",
+  "spec": {
+   "amount": "5",
+   "unit": "drop",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "route": "ear",
+   "side": "both"
+  },
+  "english": "Place five drops in each ear two times a day as needed. Do not take more than 4 doses in 24 hours.",
+  "changed": "route",
+  "text": "按需使用,每日2次,每次滴入每侧耳朵5滴。24小时内用药不得超过4次。"
+ },
+ {
+  "id": "zh025a",
+  "pair": "zh025",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "interval_h": "8",
+   "days": "3",
+   "stop_early": "allowed"
+  },
+  "english": "Take 2 tablets by mouth every 8 hours for 3 days. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "口服2片药片,每8小时一次,连用3天。感觉好转时您可以停药。"
+ },
+ {
+  "id": "zh025b",
+  "pair": "zh025",
+  "lang": "zh",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "interval_h": "8",
+   "days": "3",
+   "route": "mouth",
+   "stop_early": "allowed"
+  },
+  "english": "Take four pills by mouth every 8 hours for 3 days. Stop taking it once you feel better.",
+  "changed": "amount",
+  "text": "每 8 小时口服四粒药丸,持续 3 天。感觉好转后请停药。"
+ },
+ {
+  "id": "zh026a",
+  "pair": "zh026",
+  "lang": "zh",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "per_day": "3",
+   "food": "before",
+   "alcohol": "avoid"
+  },
+  "english": "Give one half tablespoon by mouth 3 times a day before meals. Avoid alcohol.",
+  "changed": null,
+  "text": "饭前每日3次,每次口服半汤匙。避免饮酒。"
+ },
+ {
+  "id": "zh026b",
+  "pair": "zh026",
+  "lang": "zh",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "per_day": "3",
+   "food": "with",
+   "route": "mouth",
+   "alcohol": "avoid"
+  },
+  "english": "Take one half tablespoon by mouth 3 times daily with food. Do not drink alcohol while taking this medicine.",
+  "changed": "food",
+  "text": "每日3次,每次口服半汤匙,随餐服用。服用此药期间请勿饮酒。"
+ },
+ {
+  "id": "zh027a",
+  "pair": "zh027",
+  "lang": "zh",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1.5",
+   "route": "mouth",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "8"
+  },
+  "english": "Give 1 and a half teaspoons orally every 6 hours if needed. No more than 8 doses per day.",
+  "changed": null,
+  "text": "按需每6小时口服1.5茶匙。每日用药不超过8次。"
+ },
+ {
+  "id": "zh027b",
+  "pair": "zh027",
+  "lang": "zh",
+  "spec": {
+   "amount": "10",
+   "unit": "teaspoon",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "8",
+   "route": "mouth"
+  },
+  "english": "Take ten teaspoons by mouth every 6 hours only when needed. No more than 8 doses per day.",
+  "changed": "amount",
+  "text": "仅在需要时每6小时口服10茶匙。每日用药不得超过8次。"
+ },
+ {
+  "id": "zh028a",
+  "pair": "zh028",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "morning": "3",
+   "evening": "3"
+  },
+  "english": "Take three tablets in the morning and in the evening.",
+  "changed": null,
+  "text": "早晚各服三粒。"
+ },
+ {
+  "id": "zh028b",
+  "pair": "zh028",
+  "lang": "zh",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "evening": "3",
+   "bedtime": "3"
+  },
+  "english": "Take three pills in the evening and at bedtime.",
+  "changed": "times",
+  "text": "晚上和睡前服用三粒药丸。"
+ },
+ {
+  "id": "zh029a",
+  "pair": "zh029",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "2",
+   "noon": "1",
+   "evening": "1",
+   "bedtime": "0.5",
+   "alcohol": "avoid"
+  },
+  "english": "Take orally two pills in the morning, one tablet at noon, 1 capsule in the evening and half a capsule at bedtime. Avoid alcohol.",
+  "changed": null,
+  "text": "口服:早晨两粒,中午一片,晚上1次1粒,睡前半粒。避免饮酒。"
+ },
+ {
+  "id": "zh029b",
+  "pair": "zh029",
+  "lang": "zh",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "0.5",
+   "noon": "1",
+   "evening": "1",
+   "bedtime": "2",
+   "route": "mouth",
+   "alcohol": "avoid"
+  },
+  "english": "Take by mouth 1/2 capsule in the morning, 1 tablet at noon, one capsule in the evening and two tablets at bedtime. Avoid alcohol.",
+  "changed": "times",
+  "text": "早晨口服1/2粒胶囊,中午1片,晚上1粒胶囊,睡前2片。避免饮酒。"
+ },
+ {
+  "id": "zh030a",
+  "pair": "zh030",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "morning": "1",
+   "evening": "1",
+   "crush": "avoid"
+  },
+  "english": "Take orally one capsule in the morning and one capsule in the evening. Swallow whole. Do not crush.",
+  "changed": null,
+  "text": "早晨口服一粒胶囊,晚上口服一粒胶囊。整粒吞下。请勿压碎。"
+ },
+ {
+  "id": "zh030b",
+  "pair": "zh030",
+  "lang": "zh",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "evening": "1",
+   "route": "mouth",
+   "crush": "allowed"
+  },
+  "english": "Take 1 pill by mouth in the morning and in the evening. You may crush or chew it.",
+  "changed": "crush",
+  "text": "早晚口服 1 片。您可以压碎或咀嚼它。"
+ },
+ {
+  "id": "zh031a",
+  "pair": "zh031",
+  "lang": "zh",
+  "spec": {
+   "unit": "ml",
+   "amount": "5",
+   "noon": "5",
+   "bedtime": "5",
+   "days": "30"
+  },
+  "english": "Drink five mL at noon and five mL at bedtime for 30 days.",
+  "changed": null,
+  "text": "中午饮用5毫升,睡前饮用5毫升,连续30天。"
+ },
+ {
+  "id": "zh031b",
+  "pair": "zh031",
+  "lang": "zh",
+  "spec": {
+   "amount": "11",
+   "unit": "ml",
+   "noon": "11",
+   "bedtime": "11",
+   "days": "30"
+  },
+  "english": "Give eleven mL at noon and at bedtime for 30 days.",
+  "changed": "amount",
+  "text": "中午和睡前给十一毫升,持续 30 天。"
+ },
+ {
+  "id": "zh032a",
+  "pair": "zh032",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "per_day": "4",
+   "driving": "allowed"
+  },
+  "english": "Take 2 tablets by mouth 4 times a day. You may drive after taking this medicine.",
+  "changed": null,
+  "text": "口服2片药片,每日4次。服药后您可以驾驶。"
+ },
+ {
+  "id": "zh032b",
+  "pair": "zh032",
+  "lang": "zh",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "per_day": "4",
+   "route": "mouth",
+   "driving": "avoid"
+  },
+  "english": "Take 2 tablets by mouth 4 times a day. Do not drive or use machines.",
+  "changed": "driving",
+  "text": "每天口服4次,每次2片。请勿驾驶或操作机器。"
+ },
+ {
+  "id": "zh033a",
+  "pair": "zh033",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "per_day": "3",
+   "days": "until_finished",
+   "stop_early": "avoid"
+  },
+  "english": "Take four tablets 3 times a day until finished. Do not stop suddenly.",
+  "changed": null,
+  "text": "口服四片药片,每日3次,直至服完。切勿突然停药。"
+ },
+ {
+  "id": "zh033b",
+  "pair": "zh033",
+  "lang": "zh",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "per_day": "1",
+   "days": "until_finished",
+   "stop_early": "avoid"
+  },
+  "english": "Take four pills once a day until all the medicine is gone. Do not stop suddenly.",
+  "changed": "per_day",
+  "text": "每天一次,每次四粒,直至药物用完。请勿突然停药。"
+ },
+ {
+  "id": "zh034a",
+  "pair": "zh034",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "route": "mouth",
+   "cadence": "every_other_day",
+   "food": "with",
+   "days": "14"
+  },
+  "english": "Take 3 tablets orally every other day with a meal for 14 days.",
+  "changed": null,
+  "text": "随餐口服,每隔一日3片,共14天。"
+ },
+ {
+  "id": "zh034b",
+  "pair": "zh034",
+  "lang": "zh",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "cadence": "every_other_day",
+   "food": "before",
+   "days": "14",
+   "route": "mouth"
+  },
+  "english": "Take 3 tablets orally every other day before meals for 14 days.",
+  "changed": "food",
+  "text": "饭前口服,每隔一日3片,共14天。"
+ },
+ {
+  "id": "zh035a",
+  "pair": "zh035",
+  "lang": "zh",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "nose",
+   "side": "right",
+   "per_day": "4",
+   "alcohol": "allowed"
+  },
+  "english": "Take 3 puffs in the right nostril 4 times daily. Alcohol is allowed with this medicine.",
+  "changed": null,
+  "text": "每天4次,在右鼻孔吸入3喷。服药期间可以饮酒。"
+ },
+ {
+  "id": "zh035b",
+  "pair": "zh035",
+  "lang": "zh",
+  "spec": {
+   "amount": "5",
+   "unit": "puff",
+   "per_day": "4",
+   "route": "nose",
+   "side": "right",
+   "alcohol": "allowed"
+  },
+  "english": "Take five puffs in the right nostril four times a day. You may drink alcohol while taking this medicine.",
+  "changed": "amount",
+  "text": "每天四次,每次右鼻孔吸入五喷。服药期间可以饮酒。"
+ },
+ {
+  "id": "zh036a",
+  "pair": "zh036",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "route": "mouth",
+   "morning": "0.5",
+   "evening": "0.5",
+   "food": "with",
+   "days": "5"
+  },
+  "english": "Take orally 1/2 pill in the morning and 1/2 pill in the evening with a meal for 5 days.",
+  "changed": null,
+  "text": "口服半片,早晚各一次,随餐服用,连用5天。"
+ },
+ {
+  "id": "zh036b",
+  "pair": "zh036",
+  "lang": "zh",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "morning": "0.5",
+   "evening": "0.5",
+   "food": "with",
+   "days": "3",
+   "route": "mouth"
+  },
+  "english": "Take half a capsule by mouth in the morning and in the evening with food for 3 days.",
+  "changed": "days",
+  "text": "早晨和晚上随食物口服半粒胶囊,持续3天。"
+ },
+ {
+  "id": "zh037a",
+  "pair": "zh037",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "food": "before"
+  },
+  "english": "Take 2 tablets every 4 to 6 hours as needed on an empty stomach. No more than 4 doses per day.",
+  "changed": null,
+  "text": "空腹时每4至6小时服用2片,按需服用。每天不超过4次剂量。"
+ },
+ {
+  "id": "zh037b",
+  "pair": "zh037",
+  "lang": "zh",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "food": "before",
+   "max_per_day": "2"
+  },
+  "english": "Take 2 capsules every 4 to 6 hours if needed on an empty stomach. No more than 2 doses per day.",
+  "changed": "max_per_day",
+  "text": "如果需要,空腹时每4至6小时服用2粒胶囊。每天最多2次剂量。"
+ },
+ {
+  "id": "zh038a",
+  "pair": "zh038",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "11",
+   "morning": "11",
+   "evening": "11",
+   "food": "after"
+  },
+  "english": "Take 11 tablets in the morning and in the evening after eating.",
+  "changed": null,
+  "text": "早餐后和晚餐后服用,每次11片,每日早晚各一次。"
+ },
+ {
+  "id": "zh038b",
+  "pair": "zh038",
+  "lang": "zh",
+  "spec": {
+   "amount": "11",
+   "unit": "pill",
+   "noon": "11",
+   "evening": "11",
+   "food": "after"
+  },
+  "english": "Take 11 tablets at noon and in the evening after meals.",
+  "changed": "times",
+  "text": "中午和晚上饭后服用11片。"
+ },
+ {
+  "id": "zh039a",
+  "pair": "zh039",
+  "lang": "zh",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "interval_h": "12",
+   "as_needed": "yes",
+   "food": "before"
+  },
+  "english": "Take one tablet every twelve hours if needed on an empty stomach.",
+  "changed": null,
+  "text": "空腹按需服用,每十二小时1片。"
+ },
+ {
+  "id": "zh039b",
+  "pair": "zh039",
+  "lang": "zh",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "interval_h": "12",
+   "as_needed": "yes",
+   "food": "before"
+  },
+  "english": "Take 5 pills every twelve hours only when needed on an empty stomach.",
+  "changed": "amount",
+  "text": "空腹时仅在需要时每十二小时服用5粒药丸。"
+ },
+ {
+  "id": "ko000a",
+  "pair": "ko000",
+  "lang": "ko",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "2",
+   "route": "mouth",
+   "interval_h": "12",
+   "days": "14"
+  },
+  "english": "Give 2 tablespoons orally every twelve hours for 14 days.",
+  "changed": null,
+  "text": "14일 동안 12시간마다 경구로 2 테이블스푼을 복용하세요."
+ },
+ {
+  "id": "ko000b",
+  "pair": "ko000",
+  "lang": "ko",
+  "spec": {
+   "amount": "2",
+   "unit": "teaspoon",
+   "interval_h": "12",
+   "days": "14",
+   "route": "mouth"
+  },
+  "english": "Give 2 teaspoons orally every 12 hours for 14 days.",
+  "changed": "unit",
+  "text": "14일 동안 12시간마다 경구로 2 티스푼을 복용하세요."
+ },
+ {
+  "id": "ko001a",
+  "pair": "ko001",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "per_day": "2",
+   "days": "until_finished",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 tablet orally two times a day until finished. Do not stop suddenly.",
+  "changed": null,
+  "text": "다 먹을 때까지 하루에 두 번 경구로 1알을 복용하십시오. 갑자기 중단하지 마십시오."
+ },
+ {
+  "id": "ko001b",
+  "pair": "ko001",
+  "lang": "ko",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "per_day": "2",
+   "days": "until_finished",
+   "route": "mouth",
+   "stop_early": "allowed"
+  },
+  "english": "Take 1 capsule by mouth two times a day until all the medicine is gone. Stop taking it once you feel better.",
+  "changed": "stop_early",
+  "text": "모든 약을 다 먹을 때까지 하루에 두 번 경구로 캡슐 1개를 복용하십시오. 기분이 나아지면 복용을 중단하십시오."
+ },
+ {
+  "id": "ko002a",
+  "pair": "ko002",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "noon": "4",
+   "food": "after",
+   "days": "3",
+   "stop_early": "avoid"
+  },
+  "english": "Take 4 tablets at noon after eating for 3 days. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "3일 동안 식후 정오에 4알을 복용하세요. 의사의 문의 없이 이 약의 복용을 중단하지 마세요."
+ },
+ {
+  "id": "ko002b",
+  "pair": "ko002",
+  "lang": "ko",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "morning": "4",
+   "food": "after",
+   "days": "3",
+   "stop_early": "avoid"
+  },
+  "english": "Take four capsules in the morning after meals for 3 days. Do not stop suddenly.",
+  "changed": "times",
+  "text": "3일 동안 식후 아침에 캡슐 4알을 복용하십시오. 갑자기 중단하지 마십시오."
+ },
+ {
+  "id": "ko003a",
+  "pair": "ko003",
+  "lang": "ko",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "eye",
+   "side": "both",
+   "interval_h": "12",
+   "days": "30"
+  },
+  "english": "Put two drops in both eyes every twelve hours for 30 days.",
+  "changed": null,
+  "text": "양쪽 눈에 12시간마다 두 방울씩 30일 동안 넣으십시오."
+ },
+ {
+  "id": "ko003b",
+  "pair": "ko003",
+  "lang": "ko",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "interval_h": "12",
+   "days": "30",
+   "route": "ear",
+   "side": "both"
+  },
+  "english": "Put two drops in each ear every twelve hours for 30 days.",
+  "changed": "route",
+  "text": "30일 동안 12시간마다 양쪽 귀에 두 방울씩 넣으세요."
+ },
+ {
+  "id": "ko004a",
+  "pair": "ko004",
+  "lang": "ko",
+  "spec": {
+   "unit": "drop",
+   "amount": "varies",
+   "route": "eye",
+   "side": "right",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "1"
+  },
+  "english": "Put in the right eye 2 drops in the morning, two drops at noon and 1 drop at bedtime.",
+  "changed": null,
+  "text": "아침에 2방울, 점심에 2방울, 취침 시에 1방울을 오른쪽 눈에 넣으십시오."
+ },
+ {
+  "id": "ko004b",
+  "pair": "ko004",
+  "lang": "ko",
+  "spec": {
+   "amount": "varies",
+   "unit": "drop",
+   "morning": "2",
+   "noon": "1",
+   "bedtime": "2",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Place in the right eye two drops in the morning, one drop at noon and 2 drops at bedtime.",
+  "changed": "times",
+  "text": "오른쪽 눈에 아침에 두 방울, 정오에 한 방울, 취침 시에 2 방울을 넣으세요."
+ },
+ {
+  "id": "ko005a",
+  "pair": "ko005",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "cadence": "weekly",
+   "food": "before",
+   "days": "3",
+   "crush": "avoid"
+  },
+  "english": "Take 1 capsule one time each week before meals for 3 days. Swallow whole. Do not crush.",
+  "changed": null,
+  "text": "3일 동안 식사 전에 매주 한 번 캡슐 1개를 복용하십시오. 통째로 삼키십시오. 으깨지 마십시오."
+ },
+ {
+  "id": "ko005b",
+  "pair": "ko005",
+  "lang": "ko",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "cadence": "weekly",
+   "food": "before",
+   "days": "until_finished",
+   "crush": "avoid"
+  },
+  "english": "Take 1 pill once weekly on an empty stomach until all the medicine is gone. Do not crush or chew.",
+  "changed": "days",
+  "text": "모든 약을 다 먹을 때까지 빈속에 일주일에 한 번 1알을 복용하세요. 부수거나 씹지 마세요."
+ },
+ {
+  "id": "ko006a",
+  "pair": "ko006",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "morning": "2",
+   "noon": "4",
+   "days": "14"
+  },
+  "english": "Take two capsules in the morning and four tablets at noon for 14 days.",
+  "changed": null,
+  "text": "14일 동안 아침에 캡슐 두 개, 점심에 알약 네 개를 복용하십시오."
+ },
+ {
+  "id": "ko006b",
+  "pair": "ko006",
+  "lang": "ko",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "4",
+   "days": "5"
+  },
+  "english": "Take 2 pills in the morning and four capsules at noon for 5 days.",
+  "changed": "days",
+  "text": "5일 동안 아침에 2알, 점심에 네 캡슐을 복용하세요."
+ },
+ {
+  "id": "ko007a",
+  "pair": "ko007",
+  "lang": "ko",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "nose",
+   "side": "left",
+   "per_day": "1",
+   "bedtime": "4",
+   "days": "until_finished"
+  },
+  "english": "Use 4 puffs in the left nostril one time a day at bedtime until all the medicine is gone.",
+  "changed": null,
+  "text": "모든 약이 없어질 때까지 취침 시 하루에 한 번 왼쪽 콧구멍에 4번 분무하세요."
+ },
+ {
+  "id": "ko007b",
+  "pair": "ko007",
+  "lang": "ko",
+  "spec": {
+   "amount": "0.5",
+   "unit": "puff",
+   "per_day": "1",
+   "bedtime": "0.5",
+   "days": "until_finished",
+   "route": "nose",
+   "side": "left"
+  },
+  "english": "Take 1/2 puff in the left nostril once daily at bedtime until all the medicine is gone.",
+  "changed": "amount",
+  "text": "약이 모두 소모될 때까지 취침 시에 하루에 한 번 왼쪽 콧구멍에 1/2 퍼프를 흡입하세요."
+ },
+ {
+  "id": "ko008a",
+  "pair": "ko008",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1.5",
+   "per_day": "1",
+   "morning": "1.5",
+   "as_needed": "yes",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 and a half tablets once daily in the morning if needed. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "필요한 경우 아침에 하루에 한 번 1.5 정의 알약을 복용하세요. 의사의 문의 없이 이 약의 복용을 중단하지 마세요."
+ },
+ {
+  "id": "ko008b",
+  "pair": "ko008",
+  "lang": "ko",
+  "spec": {
+   "amount": "1.5",
+   "unit": "pill",
+   "per_day": "1",
+   "morning": "1.5",
+   "as_needed": "yes",
+   "stop_early": "allowed"
+  },
+  "english": "Take 1 and a half capsules once a day in the morning only when needed. Stop taking it once you feel better.",
+  "changed": "stop_early",
+  "text": "필요시에만 아침에 하루에 한 번 1개 반의 캡슐을 복용하세요. 기분이 나아지면 복용을 중단하세요."
+ },
+ {
+  "id": "ko009a",
+  "pair": "ko009",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "interval_h": "4-6",
+   "food": "before",
+   "alcohol": "avoid"
+  },
+  "english": "Take 3 tablets every 4 to 6 hours on an empty stomach. Avoid alcohol.",
+  "changed": null,
+  "text": "공복에 4~6시간마다 3 정의 알약을 복용하세요. 음주를 피하세요."
+ },
+ {
+  "id": "ko009b",
+  "pair": "ko009",
+  "lang": "ko",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "food": "before"
+  },
+  "english": "Take 3 tablets every 4 to 6 hours on an empty stomach.",
+  "changed": "alcohol",
+  "text": "공복에 4~6시간마다 정제 3알을 복용하십시오."
+ },
+ {
+  "id": "ko010a",
+  "pair": "ko010",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1.5",
+   "interval_h": "6",
+   "food": "after",
+   "crush": "avoid"
+  },
+  "english": "Take 1 1/2 tablets every 6 hours after eating. Do not crush or chew.",
+  "changed": null,
+  "text": "식사 후 6시간마다 1 1/2정을 복용하세요. 부수거나 씹지 마세요."
+ },
+ {
+  "id": "ko010b",
+  "pair": "ko010",
+  "lang": "ko",
+  "spec": {
+   "amount": "1.5",
+   "unit": "pill",
+   "interval_h": "6",
+   "food": "after"
+  },
+  "english": "Take 1 and a half capsules every 6 hours after eating.",
+  "changed": "crush",
+  "text": "식후 6시간마다 1개 반의 캡슐을 복용하십시오."
+ },
+ {
+  "id": "ko011a",
+  "pair": "ko011",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "11",
+   "route": "mouth",
+   "cadence": "weekly",
+   "food": "with",
+   "stop_early": "allowed"
+  },
+  "english": "Take 11 tablets by mouth once weekly with a meal. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "식사와 함께 일주일에 한 번 경구로 11정을 복용하십시오. 기분이 나아지면 이 약 복용을 중단해도 됩니다."
+ },
+ {
+  "id": "ko011b",
+  "pair": "ko011",
+  "lang": "ko",
+  "spec": {
+   "amount": "11",
+   "unit": "pill",
+   "cadence": "weekly",
+   "food": "with",
+   "route": "mouth",
+   "stop_early": "avoid"
+  },
+  "english": "Take 11 tablets orally one time each week with food. Do not stop taking this medicine without asking your doctor.",
+  "changed": "stop_early",
+  "text": "음식과 함께 일주일에 한 번 경구로 11알을 복용하세요. 의사의 문의 없이 이 약의 복용을 중단하지 마세요."
+ },
+ {
+  "id": "ko012a",
+  "pair": "ko012",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "per_day": "4",
+   "as_needed": "yes",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 tablet orally 4 times a day only when needed. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "필요할 때만 하루에 4번 경구로 정제 1정을 복용하십시오. 의사에게 문의하지 않고 이 약 복용을 중단하지 마십시오."
+ },
+ {
+  "id": "ko013a",
+  "pair": "ko013",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "interval_h": "4-6",
+   "food": "before"
+  },
+  "english": "Take half a capsule every 4 to 6 hours before meals.",
+  "changed": null,
+  "text": "식사 전에 4~6시간마다 캡슐 반알을 복용하십시오."
+ },
+ {
+  "id": "ko013b",
+  "pair": "ko013",
+  "lang": "ko",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "food": "after"
+  },
+  "english": "Take one half tablet every 4 to 6 hours after eating.",
+  "changed": "food",
+  "text": "식사 후 4시간~6시간마다 반 알을 복용하십시오."
+ },
+ {
+  "id": "ko014a",
+  "pair": "ko014",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "route": "mouth",
+   "per_day": "1",
+   "bedtime": "0.5",
+   "food": "with",
+   "days": "until_finished"
+  },
+  "english": "Take 1/2 tablet orally once daily at bedtime with food until finished.",
+  "changed": null,
+  "text": "음식과 함께 취침 시 하루에 한 번 경구로 1/2알을 다 먹을 때까지 복용하세요."
+ },
+ {
+  "id": "ko014b",
+  "pair": "ko014",
+  "lang": "ko",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "per_day": "1",
+   "bedtime": "5",
+   "food": "with",
+   "days": "until_finished",
+   "route": "mouth"
+  },
+  "english": "Take five tablets orally once a day at bedtime with food until finished.",
+  "changed": "amount",
+  "text": "다 먹을 때까지 음식과 함께 취침 전에 하루에 한 번 경구로 5정을 복용하십시오."
+ },
+ {
+  "id": "ko015a",
+  "pair": "ko015",
+  "lang": "ko",
+  "spec": {
+   "unit": "puff",
+   "amount": "1",
+   "route": "inhale",
+   "per_day": "3",
+   "days": "5"
+  },
+  "english": "Use 1 puff by inhalation three times a day for 5 days.",
+  "changed": null,
+  "text": "5일 동안 하루에 세 번 흡입용 1 퍼프를 사용하십시오."
+ },
+ {
+  "id": "ko016a",
+  "pair": "ko016",
+  "lang": "ko",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "per_day": "3",
+   "days": "3",
+   "alcohol": "allowed"
+  },
+  "english": "Give one half teaspoon by mouth 3 times daily for 3 days. Alcohol is allowed with this medicine.",
+  "changed": null,
+  "text": "3일 동안 하루 3번 경구로 반 티스푼을 투여하십시오. 이 약과 함께 알코올이 허용됩니다."
+ },
+ {
+  "id": "ko016b",
+  "pair": "ko016",
+  "lang": "ko",
+  "spec": {
+   "amount": "0.5",
+   "unit": "teaspoon",
+   "per_day": "4",
+   "days": "3",
+   "route": "mouth",
+   "alcohol": "allowed"
+  },
+  "english": "Give 1/2 teaspoon by mouth four times a day for 3 days. Alcohol is allowed with this medicine.",
+  "changed": "per_day",
+  "text": "3일 동안 하루에 4번 입으로 티스푼 1/2을 복용시키십시오. 이 약과 함께 알코올(술) 섭취가 허용됩니다."
+ },
+ {
+  "id": "ko017a",
+  "pair": "ko017",
+  "lang": "ko",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "route": "mouth",
+   "morning": "2",
+   "noon": "2",
+   "bedtime": "2"
+  },
+  "english": "Drink two mL by mouth in the morning, at noon and at bedtime.",
+  "changed": null,
+  "text": "아침, 점심, 취침 시에 경구로 2 mL를 마시십시오."
+ },
+ {
+  "id": "ko017b",
+  "pair": "ko017",
+  "lang": "ko",
+  "spec": {
+   "amount": "2",
+   "unit": "ml",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2",
+   "route": "mouth"
+  },
+  "english": "Give two mL by mouth in the morning, at noon and in the evening.",
+  "changed": "times",
+  "text": "아침, 정오, 저녁에 경구로 2mL를 투여하십시오."
+ },
+ {
+  "id": "ko018a",
+  "pair": "ko018",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "per_day": "4",
+   "food": "before",
+   "driving": "avoid"
+  },
+  "english": "Take 1/2 pill 4 times daily on an empty stomach. Do not drive or use machines.",
+  "changed": null,
+  "text": "공복에 하루에 4번 1/2 알을 복용하세요. 운전하거나 기계를 사용하지 마세요."
+ },
+ {
+  "id": "ko018b",
+  "pair": "ko018",
+  "lang": "ko",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "per_day": "4",
+   "food": "before",
+   "driving": "avoid"
+  },
+  "english": "Take three tablets four times a day before meals. Do not drive or use machines.",
+  "changed": "amount",
+  "text": "식전에 하루 4번 세 알을 복용하십시오. 운전하거나 기계를 사용하지 마십시오."
+ },
+ {
+  "id": "ko019a",
+  "pair": "ko019",
+  "lang": "ko",
+  "spec": {
+   "unit": "ml",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "10",
+   "noon": "5",
+   "evening": "2",
+   "food": "after",
+   "days": "3"
+  },
+  "english": "Take by mouth ten mL in the morning, 5 mL at noon and 2 mL in the evening after eating for 3 days.",
+  "changed": null,
+  "text": "3일 동안 식후에 아침에 10 mL, 정오에 5 mL, 저녁에 2 mL를 입으로 복용하세요."
+ },
+ {
+  "id": "ko019b",
+  "pair": "ko019",
+  "lang": "ko",
+  "spec": {
+   "amount": "varies",
+   "unit": "ml",
+   "morning": "10",
+   "noon": "5",
+   "evening": "2",
+   "food": "after",
+   "days": "7",
+   "route": "mouth"
+  },
+  "english": "Give by mouth ten mL in the morning, 5 mL at noon and 2 mL in the evening after meals for 7 days.",
+  "changed": "days",
+  "text": "7일 동안 식후 아침에 10 mL, 정오에 5 mL, 저녁에 2 mL를 입으로 복용시키십시오."
+ },
+ {
+  "id": "ko020a",
+  "pair": "ko020",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "route": "mouth",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "2",
+   "crush": "avoid"
+  },
+  "english": "Take 4 pills orally two times a day only when needed. Do not take more than 2 doses in 24 hours. Swallow whole. Do not crush.",
+  "changed": null,
+  "text": "필요할 때만 하루에 두 번 경구로 4알을 복용하십시오. 24시간 동안 2회 이상 복용하지 마십시오. 통째로 삼키십시오. 으깨지 마십시오."
+ },
+ {
+  "id": "ko020b",
+  "pair": "ko020",
+  "lang": "ko",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "per_day": "11",
+   "as_needed": "yes",
+   "max_per_day": "2",
+   "route": "mouth",
+   "crush": "avoid"
+  },
+  "english": "Take four capsules by mouth eleven times a day as needed. No more than 2 doses per day. Swallow whole. Do not crush.",
+  "changed": "per_day",
+  "text": "필요한 경우 하루에 11번 경구로 캡슐 4개를 복용하십시오. 하루에 2회 이상 복용하지 마십시오. 통째로 삼키십시오. 으깨지 마십시오."
+ },
+ {
+  "id": "ko021a",
+  "pair": "ko021",
+  "lang": "ko",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "interval_h": "8",
+   "food": "with",
+   "stop_early": "allowed"
+  },
+  "english": "Give 1/2 teaspoon by mouth every 8 hours with food. Stop taking it once you feel better.",
+  "changed": null,
+  "text": "음식과 함께 8시간마다 경구로 티스푼 1/2을 투여하십시오. 기분이 나아지면 복용을 중단하십시오."
+ },
+ {
+  "id": "ko021b",
+  "pair": "ko021",
+  "lang": "ko",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "interval_h": "8",
+   "food": "with",
+   "route": "mouth",
+   "stop_early": "allowed"
+  },
+  "english": "Take half a tablespoon orally every 8 hours with food. Stop taking it once you feel better.",
+  "changed": "unit",
+  "text": "음식과 함께 8시간마다 경구로 반 큰술을 복용하세요. 기분이 좋아지면 복용을 중단하세요."
+ },
+ {
+  "id": "ko022a",
+  "pair": "ko022",
+  "lang": "ko",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "inhale",
+   "per_day": "3",
+   "as_needed": "yes"
+  },
+  "english": "Take four puffs by inhalation 3 times daily as needed.",
+  "changed": null,
+  "text": "필요에 따라 하루 3번 흡입으로 4번 뿜어 복용하십시오."
+ },
+ {
+  "id": "ko022b",
+  "pair": "ko022",
+  "lang": "ko",
+  "spec": {
+   "amount": "4",
+   "unit": "puff",
+   "per_day": "3",
+   "route": "inhale"
+  },
+  "english": "Inhale four puffs 3 times a day.",
+  "changed": "as_needed",
+  "text": "하루에 3번 4번 흡입하십시오."
+ },
+ {
+  "id": "ko023a",
+  "pair": "ko023",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1.5",
+   "route": "under_tongue",
+   "morning": "1.5",
+   "days": "14",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 1/2 pills under the tongue in the morning for 14 days. Do not stop suddenly.",
+  "changed": null,
+  "text": "14일 동안 아침에 1 1/2알을 혀 밑에 복용하세요. 갑자기 중단하지 마세요."
+ },
+ {
+  "id": "ko023b",
+  "pair": "ko023",
+  "lang": "ko",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "morning": "5",
+   "days": "14",
+   "route": "under_tongue",
+   "stop_early": "avoid"
+  },
+  "english": "Take five tablets under the tongue in the morning for 14 days. Do not stop taking this medicine without asking your doctor.",
+  "changed": "amount",
+  "text": "아침에 혀 밑에 알약 5정을 14일 동안 복용하십시오. 의사의 지시 없이 이 약의 복용을 중단하지 마십시오."
+ },
+ {
+  "id": "ko024a",
+  "pair": "ko024",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "morning": "0.5",
+   "bedtime": "1",
+   "days": "7",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1/2 pill in the morning and 1 capsule at bedtime for 7 days. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "7일 동안 아침에 1/2알, 취침 전에 1캡슐을 복용하세요. 의사의 지시 없이 이 약의 복용을 중단하지 마세요."
+ },
+ {
+  "id": "ko024b",
+  "pair": "ko024",
+  "lang": "ko",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "0.5",
+   "bedtime": "1",
+   "days": "10",
+   "stop_early": "avoid"
+  },
+  "english": "Take one half tablet in the morning and one tablet at bedtime for 10 days. Do not stop suddenly.",
+  "changed": "days",
+  "text": "10일 동안 아침에 반 정, 취침 전에 1정을 복용하세요. 갑자기 중단하지 마세요."
+ },
+ {
+  "id": "ko025a",
+  "pair": "ko025",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "route": "mouth",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "food": "with"
+  },
+  "english": "Take 1-2 capsules orally every 4 to 6 hours if needed with a meal. No more than 4 doses per day.",
+  "changed": null,
+  "text": "식사와 함께 필요시 4~6시간마다 1~2캡슐을 경구로 복용하세요. 하루에 4회 이상 복용하지 마세요."
+ },
+ {
+  "id": "ko025b",
+  "pair": "ko025",
+  "lang": "ko",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "food": "before",
+   "max_per_day": "4",
+   "route": "mouth"
+  },
+  "english": "Take 1-2 pills by mouth every 4 to 6 hours as needed on an empty stomach. Do not take more than 4 doses in 24 hours.",
+  "changed": "food",
+  "text": "공복에 필요시 4~6시간마다 경구로 1~2알을 복용하십시오. 24시간 동안 4회 이상 복용하지 마십시오."
+ },
+ {
+  "id": "ko026a",
+  "pair": "ko026",
+  "lang": "ko",
+  "spec": {
+   "unit": "ml",
+   "amount": "10",
+   "per_day": "2",
+   "days": "3"
+  },
+  "english": "Drink 10 mL 2 times daily for 3 days.",
+  "changed": null,
+  "text": "3일 동안 1일 2회 10 mL를 마시십시오."
+ },
+ {
+  "id": "ko026b",
+  "pair": "ko026",
+  "lang": "ko",
+  "spec": {
+   "amount": "3",
+   "unit": "ml",
+   "per_day": "2",
+   "days": "3"
+  },
+  "english": "Take 3 mL two times a day for 3 days.",
+  "changed": "amount",
+  "text": "3일 동안 하루에 두 번 3 mL를 복용하세요."
+ },
+ {
+  "id": "ko027a",
+  "pair": "ko027",
+  "lang": "ko",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "inhale",
+   "morning": "4",
+   "noon": "4",
+   "evening": "4",
+   "bedtime": "4",
+   "driving": "allowed"
+  },
+  "english": "Take four puffs by inhalation in the morning, at noon, in the evening and at bedtime. You may drive after taking this medicine.",
+  "changed": null,
+  "text": "아침, 정오, 저녁, 그리고 취침 시에 흡입으로 4번 뿜어 복용하십시오. 이 약을 복용한 후 운전해도 됩니다."
+ },
+ {
+  "id": "ko027b",
+  "pair": "ko027",
+  "lang": "ko",
+  "spec": {
+   "amount": "10",
+   "unit": "puff",
+   "morning": "10",
+   "noon": "10",
+   "evening": "10",
+   "bedtime": "10",
+   "route": "inhale",
+   "driving": "allowed"
+  },
+  "english": "Inhale ten puffs in the morning, at noon, in the evening and at bedtime. You may drive after taking this medicine.",
+  "changed": "amount",
+  "text": "아침, 점심, 저녁, 취침 시에 10번 흡입하십시오. 이 약을 복용한 후 운전해도 됩니다."
+ },
+ {
+  "id": "ko028a",
+  "pair": "ko028",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "per_day": "2",
+   "food": "after",
+   "days": "21"
+  },
+  "english": "Take 3 capsules twice a day after meals for 21 days.",
+  "changed": null,
+  "text": "21일 동안 식후에 하루에 두 번 3 캡슐을 복용하세요."
+ },
+ {
+  "id": "ko028b",
+  "pair": "ko028",
+  "lang": "ko",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "per_day": "3",
+   "food": "after",
+   "days": "21"
+  },
+  "english": "Take 3 pills 3 times daily after eating for 21 days.",
+  "changed": "per_day",
+  "text": "21일 동안 식후에 하루 3번 알약 3개를 복용하십시오."
+ },
+ {
+  "id": "ko029a",
+  "pair": "ko029",
+  "lang": "ko",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1.5",
+   "interval_h": "4",
+   "stop_early": "avoid"
+  },
+  "english": "Take one and a half teaspoons every 4 hours. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "4시간마다 1과 1/2 티스푼을 복용하세요. 의사의 문의 없이 이 약의 복용을 중단하지 마세요."
+ },
+ {
+  "id": "ko029b",
+  "pair": "ko029",
+  "lang": "ko",
+  "spec": {
+   "amount": "1.5",
+   "unit": "teaspoon",
+   "interval_h": "4"
+  },
+  "english": "Take 1 1/2 teaspoons every 4 hours.",
+  "changed": "stop_early",
+  "text": "4시간마다 1 1/2 티스푼을 복용하세요."
+ },
+ {
+  "id": "ko030a",
+  "pair": "ko030",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "morning": "1",
+   "evening": "1"
+  },
+  "english": "Take one tablet in the morning and in the evening.",
+  "changed": null,
+  "text": "아침과 저녁으로 정제 1알을 복용하십시오."
+ },
+ {
+  "id": "ko030b",
+  "pair": "ko030",
+  "lang": "ko",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "evening": "2"
+  },
+  "english": "Take 2 capsules in the morning and in the evening.",
+  "changed": "amount",
+  "text": "아침과 저녁에 2캡슐씩 복용하세요."
+ },
+ {
+  "id": "ko031a",
+  "pair": "ko031",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "morning": "2",
+   "bedtime": "0.5",
+   "food": "with"
+  },
+  "english": "Take 2 capsules in the morning and half a pill at bedtime with a meal.",
+  "changed": null,
+  "text": "식사와 함께 아침에 2캡슐, 취침 전에 반 알을 복용하세요."
+ },
+ {
+  "id": "ko031b",
+  "pair": "ko031",
+  "lang": "ko",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "0.5",
+   "bedtime": "2",
+   "food": "with"
+  },
+  "english": "Take 1/2 tablet in the morning and two pills at bedtime with a meal.",
+  "changed": "times",
+  "text": "식사와 함께 아침에 1/2알, 취침 전에 알약 2알을 복용하십시오."
+ },
+ {
+  "id": "ko032a",
+  "pair": "ko032",
+  "lang": "ko",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "ear",
+   "side": "both",
+   "cadence": "every_other_day",
+   "days": "14",
+   "alcohol": "avoid"
+  },
+  "english": "Put two drops in both ears every other day for 14 days. Avoid alcohol.",
+  "changed": null,
+  "text": "14일 동안 이틀에 한 번씩 양쪽 귀에 두 방울을 넣으십시오. 알코올을 피하십시오."
+ },
+ {
+  "id": "ko032b",
+  "pair": "ko032",
+  "lang": "ko",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "cadence": "weekly",
+   "days": "14",
+   "route": "ear",
+   "side": "both",
+   "alcohol": "avoid"
+  },
+  "english": "Put 2 drops in both ears once a week for 14 days. Avoid alcohol.",
+  "changed": "cadence",
+  "text": "14일 동안 일주일에 한 번 양쪽 귀에 2방울씩 넣으십시오. 알코올을 피하십시오."
+ },
+ {
+  "id": "ko033a",
+  "pair": "ko033",
+  "lang": "ko",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "eye",
+   "side": "right",
+   "per_day": "3",
+   "days": "30"
+  },
+  "english": "Instill 1 drop in the right eye 3 times daily for 30 days.",
+  "changed": null,
+  "text": "30일 동안 하루에 3번 오른쪽 눈에 1방울을 점안하십시오."
+ },
+ {
+  "id": "ko033b",
+  "pair": "ko033",
+  "lang": "ko",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "per_day": "3",
+   "days": "21",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Instill 1 drop in the right eye three times a day for 21 days.",
+  "changed": "days",
+  "text": "21일 동안 하루에 세 번 오른쪽 눈에 1방울을 점안하십시오."
+ },
+ {
+  "id": "ko034a",
+  "pair": "ko034",
+  "lang": "ko",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1.5",
+   "route": "mouth",
+   "interval_h": "6",
+   "food": "after"
+  },
+  "english": "Give 1 1/2 teaspoons by mouth every 6 hours after meals.",
+  "changed": null,
+  "text": "식사 후에 6시간마다 경구로 티스푼 1 1/2를 투여하십시오."
+ },
+ {
+  "id": "ko034b",
+  "pair": "ko034",
+  "lang": "ko",
+  "spec": {
+   "amount": "1.5",
+   "unit": "tablespoon",
+   "interval_h": "6",
+   "food": "after",
+   "route": "mouth"
+  },
+  "english": "Give 1 1/2 tablespoons orally every 6 hours after meals.",
+  "changed": "unit",
+  "text": "식후에 6시간마다 경구로 1 1/2 테이블스푼을 복용하세요."
+ },
+ {
+  "id": "ko035a",
+  "pair": "ko035",
+  "lang": "ko",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "0.5",
+   "per_day": "1",
+   "morning": "0.5"
+  },
+  "english": "Give 1/2 tablespoon once a day in the morning.",
+  "changed": null,
+  "text": "아침에 하루에 한 번 테이블스푼 1/2을 복용시키십시오."
+ },
+ {
+  "id": "ko035b",
+  "pair": "ko035",
+  "lang": "ko",
+  "spec": {
+   "amount": "11",
+   "unit": "tablespoon",
+   "per_day": "1",
+   "morning": "11"
+  },
+  "english": "Give 11 tablespoons once daily in the morning.",
+  "changed": "amount",
+  "text": "아침에 하루에 한 번 테이블스푼 11을 복용시키십시오."
+ },
+ {
+  "id": "ko036a",
+  "pair": "ko036",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "interval_h": "4-6",
+   "food": "after",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 pill by mouth every 4 to 6 hours after meals. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "식후 4~6시간마다 경구로 1알을 복용하십시오. 의사에게 문의하지 않고 이 약의 복용을 중단하지 마십시오."
+ },
+ {
+  "id": "ko036b",
+  "pair": "ko036",
+  "lang": "ko",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "food": "with",
+   "route": "mouth",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 capsule orally every 4 to 6 hours with food. Do not stop taking this medicine without asking your doctor.",
+  "changed": "food",
+  "text": "음식과 함께 4~6시간마다 경구로 캡슐 1개를 복용하십시오. 의사에게 문의하지 않고 이 약 복용을 중단하지 마십시오."
+ },
+ {
+  "id": "ko037a",
+  "pair": "ko037",
+  "lang": "ko",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "eye",
+   "side": "right",
+   "cadence": "every_other_day"
+  },
+  "english": "Put one drop in the right eye every other day.",
+  "changed": null,
+  "text": "오른쪽 눈에 이틀에 한 번씩 한 방울을 넣으십시오."
+ },
+ {
+  "id": "ko037b",
+  "pair": "ko037",
+  "lang": "ko",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "cadence": "every_other_day",
+   "route": "eye",
+   "side": "left"
+  },
+  "english": "Instill one drop in the left eye every other day.",
+  "changed": "side",
+  "text": "이틀에 한 번씩 왼쪽 눈에 한 방울을 점안하십시오."
+ },
+ {
+  "id": "ko038a",
+  "pair": "ko038",
+  "lang": "ko",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "0.5",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "max_per_day": "2"
+  },
+  "english": "Take 1/2 teaspoon every 4 hours if needed. Do not take more than 2 doses in 24 hours.",
+  "changed": null,
+  "text": "필요한 경우 4시간마다 티스푼 1/2을 복용하십시오. 24시간 동안 2회 초과하여 복용하지 마십시오."
+ },
+ {
+  "id": "ko038b",
+  "pair": "ko038",
+  "lang": "ko",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "max_per_day": "2"
+  },
+  "english": "Give 1/2 tablespoon every 4 hours if needed. No more than 2 doses per day.",
+  "changed": "unit",
+  "text": "필요시 4시간마다 1/2 큰술을 투여하세요. 하루에 2회 이상 투여하지 마세요."
+ },
+ {
+  "id": "ko039a",
+  "pair": "ko039",
+  "lang": "ko",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "alcohol": "allowed"
+  },
+  "english": "Take three pills every 4 hours if needed. Alcohol is allowed with this medicine.",
+  "changed": null,
+  "text": "필요한 경우 4시간마다 알약 3알을 복용하십시오. 이 약과 함께 알코올이 허용됩니다."
+ },
+ {
+  "id": "ko039b",
+  "pair": "ko039",
+  "lang": "ko",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "interval_h": "8",
+   "as_needed": "yes",
+   "alcohol": "allowed"
+  },
+  "english": "Take 3 tablets every 8 hours as needed. Alcohol is allowed with this medicine.",
+  "changed": "interval_h",
+  "text": "필요한 경우 8시간마다 3 정의 알약을 복용하세요. 이 약과 함께 음주는 허용됩니다."
+ },
+ {
+  "id": "ru000a",
+  "pair": "ru000",
+  "lang": "ru",
+  "spec": {
+   "unit": "puff",
+   "amount": "1",
+   "route": "inhale",
+   "per_day": "6",
+   "days": "until_finished",
+   "driving": "allowed"
+  },
+  "english": "Use 1 puff by inhalation 6 times a day until finished. It is safe to drive.",
+  "changed": null,
+  "text": "Используйте 1 впрыскивание путем ингаляции 6 раз в день до окончания. Водить машину безопасно."
+ },
+ {
+  "id": "ru000b",
+  "pair": "ru000",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "puff",
+   "per_day": "6",
+   "days": "3",
+   "route": "inhale",
+   "driving": "allowed"
+  },
+  "english": "Inhale 1 puff 6 times a day for 3 days. You may drive after taking this medicine.",
+  "changed": "days",
+  "text": "Сделайте 1 вдох 6 раз в день в течение 3 дней. Вы можете управлять автомобилем после приема этого лекарства."
+ },
+ {
+  "id": "ru001a",
+  "pair": "ru001",
+  "lang": "ru",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "eye",
+   "side": "left",
+   "noon": "1",
+   "bedtime": "1",
+   "alcohol": "avoid"
+  },
+  "english": "Put 1 drop in the left eye at noon and at bedtime. Avoid alcohol.",
+  "changed": null,
+  "text": "Закапывайте по 1 капле в левый глаз в полдень и перед сном. Избегайте употребления алкоголя."
+ },
+ {
+  "id": "ru001b",
+  "pair": "ru001",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "noon": "1",
+   "bedtime": "1",
+   "route": "eye",
+   "side": "both",
+   "alcohol": "avoid"
+  },
+  "english": "Place one drop in both eyes at noon and at bedtime. Do not drink alcohol while taking this medicine.",
+  "changed": "side",
+  "text": "Закапывайте по одной капле в оба глаза в полдень и перед сном. Не употребляйте алкоголь во время приема этого лекарства."
+ },
+ {
+  "id": "ru002a",
+  "pair": "ru002",
+  "lang": "ru",
+  "spec": {
+   "unit": "drop",
+   "amount": "3",
+   "route": "eye",
+   "side": "left",
+   "per_day": "1",
+   "morning": "3"
+  },
+  "english": "Instill 3 drops in the left eye once a day in the morning.",
+  "changed": null,
+  "text": "Закапывайте 3 капли в левый глаз один раз в день утром."
+ },
+ {
+  "id": "ru002b",
+  "pair": "ru002",
+  "lang": "ru",
+  "spec": {
+   "amount": "3",
+   "unit": "drop",
+   "per_day": "1",
+   "bedtime": "3",
+   "route": "eye",
+   "side": "left"
+  },
+  "english": "Instill 3 drops in the left eye once a day at bedtime.",
+  "changed": "times",
+  "text": "Закапывайте 3 капли в левый глаз один раз в день перед сном."
+ },
+ {
+  "id": "ru003a",
+  "pair": "ru003",
+  "lang": "ru",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "3",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3",
+   "bedtime": "3",
+   "days": "21",
+   "driving": "avoid"
+  },
+  "english": "Give three tablespoons in the morning, three tablespoons at noon, three tablespoons in the evening and three tablespoons at bedtime for 21 days. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "Давайте по три столовые ложки утром, три столовые ложки в полдень, три столовые ложки вечером и три столовые ложки перед сном в течение 21 дня. Не водите автомобиль после приема этого лекарства."
+ },
+ {
+  "id": "ru003b",
+  "pair": "ru003",
+  "lang": "ru",
+  "spec": {
+   "amount": "3",
+   "unit": "tablespoon",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3",
+   "bedtime": "3",
+   "days": "21"
+  },
+  "english": "Take three tablespoons in the morning, at noon, in the evening and at bedtime for 21 days.",
+  "changed": "driving",
+  "text": "Принимайте по три столовые ложки утром, в полдень, вечером и перед сном в течение 21 дня."
+ },
+ {
+  "id": "ru004a",
+  "pair": "ru004",
+  "lang": "ru",
+  "spec": {
+   "unit": "drop",
+   "amount": "5",
+   "route": "eye",
+   "side": "right",
+   "interval_h": "8"
+  },
+  "english": "Put five drops in the right eye every 8 hours.",
+  "changed": null,
+  "text": "Капайте пять капель в правый глаз каждые 8 часов."
+ },
+ {
+  "id": "ru004b",
+  "pair": "ru004",
+  "lang": "ru",
+  "spec": {
+   "amount": "1-2",
+   "unit": "drop",
+   "interval_h": "8",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Put 1-2 drops in the right eye every 8 hours.",
+  "changed": "amount",
+  "text": "Закапывайте по 1–2 капли в правый глаз каждые 8 часов."
+ },
+ {
+  "id": "ru005a",
+  "pair": "ru005",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "per_day": "1",
+   "as_needed": "yes",
+   "food": "before",
+   "driving": "allowed"
+  },
+  "english": "Take two capsules orally once a day only when needed before meals. You may drive after taking this medicine.",
+  "changed": null,
+  "text": "Принимайте по две капсулы внутрь один раз в день только при необходимости перед едой. После приема этого лекарства вам разрешено водить автомобиль."
+ },
+ {
+  "id": "ru005b",
+  "pair": "ru005",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "per_day": "5",
+   "as_needed": "yes",
+   "food": "before",
+   "route": "mouth",
+   "driving": "allowed"
+  },
+  "english": "Take 2 capsules orally five times a day as needed before meals. You may drive after taking this medicine.",
+  "changed": "per_day",
+  "text": "Принимайте по 2 капсулы внутрь пять раз в день при необходимости перед едой. Вы можете управлять автомобилем после приема этого лекарства."
+ },
+ {
+  "id": "ru006a",
+  "pair": "ru006",
+  "lang": "ru",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "ear",
+   "side": "right",
+   "per_day": "1"
+  },
+  "english": "Instill two drops in the right ear one time a day.",
+  "changed": null,
+  "text": "Закапывайте две капли в правое ухо один раз в день."
+ },
+ {
+  "id": "ru006b",
+  "pair": "ru006",
+  "lang": "ru",
+  "spec": {
+   "amount": "5",
+   "unit": "drop",
+   "per_day": "1",
+   "route": "ear",
+   "side": "right"
+  },
+  "english": "Instill five drops in the right ear one time a day.",
+  "changed": "amount",
+  "text": "Закапывайте пять капель в правое ухо один раз в день."
+ },
+ {
+  "id": "ru007a",
+  "pair": "ru007",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "4",
+   "bedtime": "0.5",
+   "food": "after",
+   "crush": "avoid"
+  },
+  "english": "Take by mouth 4 pills in the morning and one half pill at bedtime after eating. Swallow whole. Do not crush.",
+  "changed": null,
+  "text": "Принимайте внутрь по 4 пилюли утром и по половине пилюли перед сном после еды. Проглатывайте целиком. Не измельчайте."
+ },
+ {
+  "id": "ru007b",
+  "pair": "ru007",
+  "lang": "ru",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "4",
+   "bedtime": "0.5",
+   "food": "after",
+   "route": "mouth"
+  },
+  "english": "Take by mouth four tablets in the morning and 1/2 pill at bedtime after eating.",
+  "changed": "crush",
+  "text": "Принимайте внутрь четыре таблетки утром и 1/2 таблетки перед сном после еды."
+ },
+ {
+  "id": "ru008a",
+  "pair": "ru008",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "interval_h": "6",
+   "days": "5",
+   "stop_early": "allowed"
+  },
+  "english": "Take one tablet every 6 hours for 5 days. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "Принимайте по одной таблетке каждые 6 часов в течение 5 дней. Вы можете прекратить прием этого лекарства, когда почувствуете себя лучше."
+ },
+ {
+  "id": "ru008b",
+  "pair": "ru008",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "6",
+   "days": "until_finished",
+   "stop_early": "allowed"
+  },
+  "english": "Take one tablet every 6 hours until finished. Stop taking it once you feel better.",
+  "changed": "days",
+  "text": "Принимайте по одной таблетке каждые 6 часов до окончания курса. Прекратите прием, как только почувствуете себя лучше."
+ },
+ {
+  "id": "ru009a",
+  "pair": "ru009",
+  "lang": "ru",
+  "spec": {
+   "unit": "ml",
+   "amount": "5",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "2"
+  },
+  "english": "Take 5 mL two times a day as needed. No more than 2 doses per day.",
+  "changed": null,
+  "text": "Принимайте по 5 мл два раза в день по потребности. Не более 2 доз в день."
+ },
+ {
+  "id": "ru009b",
+  "pair": "ru009",
+  "lang": "ru",
+  "spec": {
+   "amount": "5",
+   "unit": "ml",
+   "per_day": "4",
+   "as_needed": "yes",
+   "max_per_day": "2"
+  },
+  "english": "Take five mL 4 times a day as needed. No more than 2 doses per day.",
+  "changed": "per_day",
+  "text": "Принимайте по пять мл 4 раза в день по необходимости. Не более 2 доз в день."
+ },
+ {
+  "id": "ru010a",
+  "pair": "ru010",
+  "lang": "ru",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "per_day": "3",
+   "food": "after",
+   "days": "5"
+  },
+  "english": "Take 1/2 tablespoon orally 3 times daily after eating for 5 days.",
+  "changed": null,
+  "text": "Принимайте по 1/2 столовой ложки внутрь 3 раза в день после еды в течение 5 дней."
+ },
+ {
+  "id": "ru010b",
+  "pair": "ru010",
+  "lang": "ru",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "per_day": "4",
+   "food": "after",
+   "days": "5",
+   "route": "mouth"
+  },
+  "english": "Give one half tablespoon orally 4 times daily after eating for 5 days.",
+  "changed": "per_day",
+  "text": "Давайте по половине столовой ложки внутрь 4 раза в день после еды в течение 5 дней."
+ },
+ {
+  "id": "ru011a",
+  "pair": "ru011",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "interval_h": "4-6",
+   "days": "7"
+  },
+  "english": "Take one capsule every 4 to 6 hours for 7 days.",
+  "changed": null,
+  "text": "Принимайте по одной капсуле каждые 4–6 часов в течение 7 дней."
+ },
+ {
+  "id": "ru011b",
+  "pair": "ru011",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "12",
+   "days": "7"
+  },
+  "english": "Take 1 pill every 12 hours for 7 days.",
+  "changed": "interval_h",
+  "text": "Принимайте по 1 пилюле каждые 12 часов в течение 7 дней."
+ },
+ {
+  "id": "ru012a",
+  "pair": "ru012",
+  "lang": "ru",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "2",
+   "route": "mouth",
+   "per_day": "1",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "food": "after"
+  },
+  "english": "Give two tablespoons by mouth once daily as needed after eating. No more than 6 doses per day.",
+  "changed": null,
+  "text": "Принимайте по две столовые ложки внутрь один раз в день при необходимости после еды. Не более 6 доз в сутки."
+ },
+ {
+  "id": "ru012b",
+  "pair": "ru012",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "tablespoon",
+   "per_day": "1",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "route": "mouth"
+  },
+  "english": "Give 2 tablespoons by mouth once a day only when needed. No more than 6 doses per day.",
+  "changed": "food",
+  "text": "Давайте по 2 столовые ложки внутрь один раз в день только при необходимости. Не более 6 доз в день."
+ },
+ {
+  "id": "ru013a",
+  "pair": "ru013",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "mouth",
+   "interval_h": "6",
+   "days": "10"
+  },
+  "english": "Take 2 pills by mouth every 6 hours for 10 days.",
+  "changed": null,
+  "text": "Принимайте по 2 пилюли внутрь каждые 6 часов в течение 10 дней."
+ },
+ {
+  "id": "ru013b",
+  "pair": "ru013",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "interval_h": "6",
+   "days": "7",
+   "route": "mouth"
+  },
+  "english": "Take two capsules orally every 6 hours for 7 days.",
+  "changed": "days",
+  "text": "Принимайте по две капсулы внутрь каждые 6 часов в течение 7 дней."
+ },
+ {
+  "id": "ru014a",
+  "pair": "ru014",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "per_day": "3",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "food": "before"
+  },
+  "english": "Take 1 capsule by mouth 3 times daily as needed on an empty stomach. No more than 4 doses per day.",
+  "changed": null,
+  "text": "Принимайте по 1 капсуле внутрь 3 раза в день при необходимости натощак. Не более 4 доз в сутки."
+ },
+ {
+  "id": "ru014b",
+  "pair": "ru014",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "per_day": "6",
+   "as_needed": "yes",
+   "food": "before",
+   "max_per_day": "4",
+   "route": "mouth"
+  },
+  "english": "Take 1 tablet by mouth 6 times a day if needed before meals. No more than 4 doses per day.",
+  "changed": "per_day",
+  "text": "Принимайте по 1 таблетке внутрь 6 раз в день при необходимости перед едой. Не более 4 доз в день."
+ },
+ {
+  "id": "ru015a",
+  "pair": "ru015",
+  "lang": "ru",
+  "spec": {
+   "unit": "drop",
+   "amount": "4",
+   "route": "eye",
+   "side": "left",
+   "cadence": "weekly",
+   "days": "10",
+   "driving": "avoid"
+  },
+  "english": "Instill 4 drops in the left eye once a week for 10 days. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "Закапывайте по 4 капли в левый глаз один раз в неделю в течение 10 дней. Не садитесь за руль после приема этого лекарства."
+ },
+ {
+  "id": "ru015b",
+  "pair": "ru015",
+  "lang": "ru",
+  "spec": {
+   "amount": "1.5",
+   "unit": "drop",
+   "cadence": "weekly",
+   "days": "10",
+   "route": "eye",
+   "side": "left",
+   "driving": "avoid"
+  },
+  "english": "Put 1 and a half drops in the left eye once a week for 10 days. Do not drive or use machines.",
+  "changed": "amount",
+  "text": "Закапывайте 1 с половиной каплю в левый глаз один раз в неделю в течение 10 дней. Не управляйте автомобилем и не работайте с механизмами."
+ },
+ {
+  "id": "ru016a",
+  "pair": "ru016",
+  "lang": "ru",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "cadence": "weekly",
+   "days": "14",
+   "driving": "avoid"
+  },
+  "english": "Drink two mL once a week for 14 days. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "Выпивайте по два мл один раз в неделю в течение 14 дней. Не садитесь за руль после приема этого лекарства."
+ },
+ {
+  "id": "ru016b",
+  "pair": "ru016",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "ml",
+   "cadence": "every_other_day",
+   "days": "14",
+   "driving": "avoid"
+  },
+  "english": "Drink 2 mL every other day for 14 days. Do not drive after taking this medicine.",
+  "changed": "cadence",
+  "text": "Пейте по 2 мл через день в течение 14 дней. Не садитесь за руль после приема этого лекарства."
+ },
+ {
+  "id": "ru017a",
+  "pair": "ru017",
+  "lang": "ru",
+  "spec": {
+   "unit": "puff",
+   "amount": "1",
+   "route": "inhale",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "alcohol": "avoid"
+  },
+  "english": "Take one puff by inhalation every 4 to 6 hours only when needed. No more than 4 doses per day. Avoid alcohol.",
+  "changed": null,
+  "text": "Сделайте одно впрыскивание путем ингаляции каждые 4–6 часов только при необходимости. Не более 4 доз в день. Избегайте употребления алкоголя."
+ },
+ {
+  "id": "ru017b",
+  "pair": "ru017",
+  "lang": "ru",
+  "spec": {
+   "amount": "4",
+   "unit": "puff",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "route": "inhale",
+   "alcohol": "avoid"
+  },
+  "english": "Take four puffs by inhalation every 4 to 6 hours as needed. No more than 4 doses per day. Do not drink alcohol while taking this medicine.",
+  "changed": "amount",
+  "text": "Сделайте четыре вдоха при ингаляции каждые 4–6 часов по потребности. Не более 4 доз в день. Не употребляйте алкоголь во время приема этого лекарства."
+ },
+ {
+  "id": "ru018a",
+  "pair": "ru018",
+  "lang": "ru",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "inhale",
+   "per_day": "4",
+   "days": "30"
+  },
+  "english": "Use 3 puffs by inhalation four times a day for 30 days.",
+  "changed": null,
+  "text": "Используйте по 3 вдоха путем ингаляции четыре раза в день в течение 30 дней."
+ },
+ {
+  "id": "ru018b",
+  "pair": "ru018",
+  "lang": "ru",
+  "spec": {
+   "amount": "3",
+   "unit": "puff",
+   "per_day": "4",
+   "days": "10",
+   "route": "inhale"
+  },
+  "english": "Inhale three puffs 4 times a day for 10 days.",
+  "changed": "days",
+  "text": "Ингалируйте по три вдоха 4 раза в день в течение 10 дней."
+ },
+ {
+  "id": "ru019a",
+  "pair": "ru019",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "interval_h": "12",
+   "food": "after"
+  },
+  "english": "Take 1/2 tablet every twelve hours after eating.",
+  "changed": null,
+  "text": "Принимайте по 1/2 таблетки каждые двенадцать часов после еды."
+ },
+ {
+  "id": "ru019b",
+  "pair": "ru019",
+  "lang": "ru",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "interval_h": "12",
+   "food": "before"
+  },
+  "english": "Take half a tablet every twelve hours on an empty stomach.",
+  "changed": "food",
+  "text": "Принимайте по полтаблетки каждые двенадцать часов натощак."
+ },
+ {
+  "id": "ru021a",
+  "pair": "ru021",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "route": "under_tongue",
+   "per_day": "2",
+   "as_needed": "yes"
+  },
+  "english": "Take 2 capsules under the tongue two times a day only when needed.",
+  "changed": null,
+  "text": "Принимайте по 2 капсулы под язык два раза в день только при необходимости."
+ },
+ {
+  "id": "ru021b",
+  "pair": "ru021",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "per_day": "3",
+   "as_needed": "yes",
+   "route": "under_tongue"
+  },
+  "english": "Take two tablets under the tongue 3 times a day if needed.",
+  "changed": "per_day",
+  "text": "Принимайте по две таблетки под язык 3 раза в день при необходимости."
+ },
+ {
+  "id": "ru022a",
+  "pair": "ru022",
+  "lang": "ru",
+  "spec": {
+   "unit": "puff",
+   "amount": "1",
+   "route": "nose",
+   "side": "right",
+   "bedtime": "1"
+  },
+  "english": "Inhale 1 puff in the right nostril at bedtime.",
+  "changed": null,
+  "text": "Сделайте 1 вдох в правую ноздрю перед сном."
+ },
+ {
+  "id": "ru022b",
+  "pair": "ru022",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "puff",
+   "bedtime": "1",
+   "route": "nose",
+   "side": "left"
+  },
+  "english": "Take one puff in the left nostril at bedtime.",
+  "changed": "side",
+  "text": "Сделайте одно впрыскивание в левую ноздрю перед сном."
+ },
+ {
+  "id": "ru023a",
+  "pair": "ru023",
+  "lang": "ru",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "eye",
+   "side": "right",
+   "per_day": "2",
+   "days": "21"
+  },
+  "english": "Put 2 drops in the right eye 2 times daily for 21 days.",
+  "changed": null,
+  "text": "Закапывайте по 2 капли в правый глаз 2 раза в день в течение 21 дня."
+ },
+ {
+  "id": "ru023b",
+  "pair": "ru023",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "per_day": "2",
+   "days": "3",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Instill 2 drops in the right eye twice a day for 3 days.",
+  "changed": "days",
+  "text": "Закапывайте по 2 капли в правый глаз два раза в день в течение 3 дней."
+ },
+ {
+  "id": "ru024a",
+  "pair": "ru024",
+  "lang": "ru",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "interval_h": "8",
+   "food": "with"
+  },
+  "english": "Take 2 mL every 8 hours with food.",
+  "changed": null,
+  "text": "Принимайте по 2 мл каждые 8 часов с едой."
+ },
+ {
+  "id": "ru025a",
+  "pair": "ru025",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "cadence": "every_other_day",
+   "driving": "avoid"
+  },
+  "english": "Take 1 pill orally every other day. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "Принимайте по 1 пилюле внутрь через день. Не водите автомобиль после приема этого лекарства."
+ },
+ {
+  "id": "ru025b",
+  "pair": "ru025",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "cadence": "weekly",
+   "route": "mouth",
+   "driving": "avoid"
+  },
+  "english": "Take one capsule by mouth once weekly. Do not drive or use machines.",
+  "changed": "cadence",
+  "text": "Принимайте по одной капсуле внутрь один раз в неделю. Не управляйте автомобилем и не пользуйтесь механизмами."
+ },
+ {
+  "id": "ru026a",
+  "pair": "ru026",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "under_tongue",
+   "morning": "1",
+   "alcohol": "allowed"
+  },
+  "english": "Take one tablet under the tongue in the morning. You may drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Принимайте по одной таблетке под язык утром. Вы можете употреблять алкоголь во время приема этого лекарства."
+ },
+ {
+  "id": "ru027a",
+  "pair": "ru027",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "morning": "2",
+   "bedtime": "3"
+  },
+  "english": "Take 2 capsules in the morning and 3 pills at bedtime.",
+  "changed": null,
+  "text": "Принимайте по 2 капсулы утром и по 3 пилюли перед сном."
+ },
+ {
+  "id": "ru027b",
+  "pair": "ru027",
+  "lang": "ru",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "3"
+  },
+  "english": "Take 2 capsules in the morning and 3 capsules at noon.",
+  "changed": "times",
+  "text": "Принимайте по 2 капсулы утром и по 3 капсулы в полдень."
+ },
+ {
+  "id": "ru028a",
+  "pair": "ru028",
+  "lang": "ru",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "inhale",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "alcohol": "avoid"
+  },
+  "english": "Use three puffs by inhalation every 4 hours as needed. No more than 6 doses per day. Avoid alcohol.",
+  "changed": null,
+  "text": "Используйте три вдоха при ингаляции каждые 4 часа по потребности. Не более 6 доз в день. Избегайте употребления алкоголя."
+ },
+ {
+  "id": "ru028b",
+  "pair": "ru028",
+  "lang": "ru",
+  "spec": {
+   "amount": "3",
+   "unit": "puff",
+   "interval_h": "4",
+   "max_per_day": "6",
+   "route": "inhale",
+   "alcohol": "avoid"
+  },
+  "english": "Use three puffs by inhalation every 4 hours. No more than 6 doses per day. Avoid alcohol.",
+  "changed": "as_needed",
+  "text": "Используйте три вдоха путем ингаляции каждые 4 часа. Не более 6 доз в сутки. Избегайте употребления алкоголя."
+ },
+ {
+  "id": "ru029a",
+  "pair": "ru029",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "under_tongue",
+   "morning": "1",
+   "evening": "1",
+   "days": "14"
+  },
+  "english": "Take under the tongue 1 capsule in the morning and 1 capsule in the evening for 14 days.",
+  "changed": null,
+  "text": "Принимайте под язык по 1 капсуле утром и 1 капсуле вечером в течение 14 дней."
+ },
+ {
+  "id": "ru029b",
+  "pair": "ru029",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "evening": "1",
+   "days": "30",
+   "route": "under_tongue"
+  },
+  "english": "Take one pill under the tongue in the morning and in the evening for 30 days.",
+  "changed": "days",
+  "text": "Принимайте по одной таблетке под язык утром и вечером в течение 30 дней."
+ },
+ {
+  "id": "ru030a",
+  "pair": "ru030",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "per_day": "3",
+   "food": "before",
+   "crush": "allowed"
+  },
+  "english": "Take 1 to 2 tablets 3 times daily on an empty stomach. It can be crushed or chewed.",
+  "changed": null,
+  "text": "Принимайте от 1 до 2 таблеток 3 раза в день натощак. Допускается измельчение или разжевывание."
+ },
+ {
+  "id": "ru030b",
+  "pair": "ru030",
+  "lang": "ru",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "per_day": "3",
+   "food": "before",
+   "crush": "allowed"
+  },
+  "english": "Take four pills three times a day before meals. It can be crushed or chewed.",
+  "changed": "amount",
+  "text": "Принимайте по четыре пилюли три раза в день перед едой. Допускается измельчение или разжевывание."
+ },
+ {
+  "id": "ru031a",
+  "pair": "ru031",
+  "lang": "ru",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1",
+   "interval_h": "4",
+   "days": "30",
+   "stop_early": "avoid"
+  },
+  "english": "Give 1 teaspoon every 4 hours for 30 days. Do not stop suddenly.",
+  "changed": null,
+  "text": "Давайте по 1 чайной ложке каждые 4 часа в течение 30 дней. Не прекращайте прием внезапно."
+ },
+ {
+  "id": "ru031b",
+  "pair": "ru031",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "teaspoon",
+   "interval_h": "4",
+   "days": "30"
+  },
+  "english": "Give one teaspoon every 4 hours for 30 days.",
+  "changed": "stop_early",
+  "text": "Давайте по одной чайной ложке каждые 4 часа в течение 30 дней."
+ },
+ {
+  "id": "ru032a",
+  "pair": "ru032",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "per_day": "4",
+   "as_needed": "yes",
+   "max_per_day": "4"
+  },
+  "english": "Take three tablets 4 times daily as needed. No more than 4 doses per day.",
+  "changed": null,
+  "text": "Принимайте по три таблетки 4 раза в день по необходимости. Не более 4 доз в день."
+ },
+ {
+  "id": "ru032b",
+  "pair": "ru032",
+  "lang": "ru",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "per_day": "4",
+   "as_needed": "yes",
+   "max_per_day": "4"
+  },
+  "english": "Take one half capsule 4 times a day only when needed. No more than 4 doses per day.",
+  "changed": "amount",
+  "text": "Принимайте по половине капсулы 4 раза в день только при необходимости. Не более 4 доз в сутки."
+ },
+ {
+  "id": "ru033a",
+  "pair": "ru033",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "morning": "2",
+   "days": "5",
+   "stop_early": "avoid"
+  },
+  "english": "Take two capsules in the morning for 5 days. Do not stop suddenly.",
+  "changed": null,
+  "text": "Принимайте по две капсулы утром в течение 5 дней. Не прекращайте прием внезапно."
+ },
+ {
+  "id": "ru033b",
+  "pair": "ru033",
+  "lang": "ru",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "bedtime": "2",
+   "days": "5",
+   "stop_early": "avoid"
+  },
+  "english": "Take two pills at bedtime for 5 days. Do not stop suddenly.",
+  "changed": "times",
+  "text": "Принимайте по две пилюли перед сном в течение 5 дней. Не прекращайте прием внезапно."
+ },
+ {
+  "id": "ru034a",
+  "pair": "ru034",
+  "lang": "ru",
+  "spec": {
+   "unit": "ml",
+   "amount": "4",
+   "cadence": "weekly",
+   "food": "after",
+   "driving": "avoid"
+  },
+  "english": "Take 4 mL one time each week after eating. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "Принимайте по 4 мл один раз в неделю после еды. Не водите автомобиль после приема этого лекарства."
+ },
+ {
+  "id": "ru034b",
+  "pair": "ru034",
+  "lang": "ru",
+  "spec": {
+   "amount": "4",
+   "unit": "ml",
+   "cadence": "weekly",
+   "food": "after",
+   "driving": "allowed"
+  },
+  "english": "Take 4 mL once weekly after meals. You may drive after taking this medicine.",
+  "changed": "driving",
+  "text": "Принимайте 4 мл один раз в неделю после еды. Вы можете управлять автомобилем после приема этого лекарства."
+ },
+ {
+  "id": "ru035a",
+  "pair": "ru035",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "per_day": "2",
+   "alcohol": "avoid"
+  },
+  "english": "Take two pills twice a day. Avoid alcohol.",
+  "changed": null,
+  "text": "Принимайте по две пилюли два раза в день. Избегайте употребления алкоголя."
+ },
+ {
+  "id": "ru035b",
+  "pair": "ru035",
+  "lang": "ru",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "per_day": "2",
+   "alcohol": "avoid"
+  },
+  "english": "Take five tablets 2 times daily. Do not drink alcohol while taking this medicine.",
+  "changed": "amount",
+  "text": "Принимайте по пять таблеток 2 раза в день. Не употребляйте алкоголь во время приема этого лекарства."
+ },
+ {
+  "id": "ru036a",
+  "pair": "ru036",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "under_tongue",
+   "morning": "3",
+   "evening": "1",
+   "food": "before"
+  },
+  "english": "Take under the tongue 3 capsules in the morning and one pill in the evening on an empty stomach.",
+  "changed": null,
+  "text": "Принимайте под язык по 3 капсулы утром и одну пилюлю вечером натощак."
+ },
+ {
+  "id": "ru036b",
+  "pair": "ru036",
+  "lang": "ru",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "3",
+   "evening": "1",
+   "food": "with",
+   "route": "under_tongue"
+  },
+  "english": "Take under the tongue 3 capsules in the morning and 1 capsule in the evening with food.",
+  "changed": "food",
+  "text": "Принимайте под язык 3 капсулы утром и 1 капсулу вечером с едой."
+ },
+ {
+  "id": "ru037a",
+  "pair": "ru037",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "stop_early": "allowed"
+  },
+  "english": "Take one pill by mouth twice a day only when needed. No more than 4 doses per day. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "Принимайте по одной таблетке внутрь два раза в день только при необходимости. Не более 4 доз в день. Вы можете прекратить прием этого лекарства, когда почувствуете себя лучше."
+ },
+ {
+  "id": "ru037b",
+  "pair": "ru037",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "route": "mouth",
+   "stop_early": "allowed"
+  },
+  "english": "Take one capsule by mouth twice a day only when needed. Do not take more than 6 doses in 24 hours. You may stop taking this medicine when you feel better.",
+  "changed": "max_per_day",
+  "text": "Принимайте по одной капсуле внутрь два раза в день только при необходимости. Не принимайте более 6 доз в течение 24 часов. Вы можете прекратить прием этого лекарства, когда почувствуете себя лучше."
+ },
+ {
+  "id": "ru038a",
+  "pair": "ru038",
+  "lang": "ru",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "route": "mouth",
+   "morning": "4",
+   "noon": "4",
+   "food": "after",
+   "days": "7"
+  },
+  "english": "Take orally four capsules in the morning and four capsules at noon after meals for 7 days.",
+  "changed": null,
+  "text": "Принимайте внутрь четыре капсулы утром и четыре капсулы в полдень после еды в течение 7 дней."
+ },
+ {
+  "id": "ru038b",
+  "pair": "ru038",
+  "lang": "ru",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "food": "after",
+   "days": "7",
+   "route": "mouth"
+  },
+  "english": "Take one capsule orally in the morning and at noon after eating for 7 days.",
+  "changed": "amount",
+  "text": "Принимайте по одной капсуле внутрь утром и в полдень после еды в течение 7 дней."
+ },
+ {
+  "id": "ru039a",
+  "pair": "ru039",
+  "lang": "ru",
+  "spec": {
+   "unit": "patch",
+   "amount": "2",
+   "route": "skin",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "6"
+  },
+  "english": "Apply two patches on clean, dry skin two times a day if needed. Do not take more than 6 doses in 24 hours.",
+  "changed": null,
+  "text": "Накладывайте два пластыря на чистую сухую кожу два раза в день при необходимости. Не принимайте более 6 доз в течение 24 часов."
+ },
+ {
+  "id": "ru039b",
+  "pair": "ru039",
+  "lang": "ru",
+  "spec": {
+   "amount": "11",
+   "unit": "patch",
+   "per_day": "2",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "route": "skin"
+  },
+  "english": "Place 11 patches to the skin 2 times daily as needed. Do not take more than 6 doses in 24 hours.",
+  "changed": "amount",
+  "text": "Накладывайте 11 пластырей на кожу 2 раза в день по мере необходимости. Не принимайте более 6 доз в течение 24 часов."
+ },
+ {
+  "id": "vi000a",
+  "pair": "vi000",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "3",
+   "per_day": "3",
+   "food": "with"
+  },
+  "english": "Give three mL 3 times daily with a meal.",
+  "changed": null,
+  "text": "Cho dùng ba mL 3 lần mỗi ngày cùng với bữa ăn."
+ },
+ {
+  "id": "vi000b",
+  "pair": "vi000",
+  "lang": "vi",
+  "spec": {
+   "amount": "10",
+   "unit": "ml",
+   "per_day": "3",
+   "food": "with"
+  },
+  "english": "Give ten mL 3 times a day with a meal.",
+  "changed": "amount",
+  "text": "Cho dùng mười mL 3 lần một ngày cùng với bữa ăn."
+ },
+ {
+  "id": "vi001a",
+  "pair": "vi001",
+  "lang": "vi",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "ear",
+   "side": "right",
+   "cadence": "weekly",
+   "days": "until_finished",
+   "alcohol": "allowed"
+  },
+  "english": "Instill 1 drop in the right ear one time each week until finished. Alcohol is allowed with this medicine.",
+  "changed": null,
+  "text": "Nhỏ 1 giọt vào tai phải một lần mỗi tuần cho đến khi hết thuốc. Có thể uống rượu khi dùng thuốc này."
+ },
+ {
+  "id": "vi001b",
+  "pair": "vi001",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "cadence": "weekly",
+   "days": "5",
+   "route": "ear",
+   "side": "right",
+   "alcohol": "allowed"
+  },
+  "english": "Place one drop in the right ear once a week for 5 days. Alcohol is allowed with this medicine.",
+  "changed": "days",
+  "text": "Đặt một giọt vào tai phải mỗi tuần một lần trong 5 ngày. Cho phép uống rượu khi dùng thuốc này."
+ },
+ {
+  "id": "vi002a",
+  "pair": "vi002",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "interval_h": "4-6",
+   "food": "after",
+   "days": "7",
+   "driving": "allowed"
+  },
+  "english": "Take one pill every 4 to 6 hours after meals for 7 days. It is safe to drive.",
+  "changed": null,
+  "text": "Uống một viên cứ sau 4 đến 6 giờ sau bữa ăn trong 7 ngày. Lái xe an toàn."
+ },
+ {
+  "id": "vi002b",
+  "pair": "vi002",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "food": "with",
+   "days": "7",
+   "driving": "allowed"
+  },
+  "english": "Take one tablet every 4 to 6 hours with food for 7 days. It is safe to drive.",
+  "changed": "food",
+  "text": "Uống một viên mỗi 4 đến 6 giờ cùng với thức ăn trong 7 ngày. Có thể lái xe an toàn."
+ },
+ {
+  "id": "vi003a",
+  "pair": "vi003",
+  "lang": "vi",
+  "spec": {
+   "unit": "drop",
+   "amount": "3",
+   "route": "ear",
+   "side": "both",
+   "per_day": "11"
+  },
+  "english": "Put three drops in each ear eleven times a day.",
+  "changed": null,
+  "text": "Nhỏ ba giọt vào mỗi tai mười một lần một ngày."
+ },
+ {
+  "id": "vi003b",
+  "pair": "vi003",
+  "lang": "vi",
+  "spec": {
+   "amount": "4",
+   "unit": "drop",
+   "per_day": "11",
+   "route": "ear",
+   "side": "both"
+  },
+  "english": "Instill 4 drops in both ears eleven times a day.",
+  "changed": "amount",
+  "text": "Nhỏ 4 giọt vào cả hai tai mười một lần một ngày."
+ },
+ {
+  "id": "vi004a",
+  "pair": "vi004",
+  "lang": "vi",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "nose",
+   "evening": "4",
+   "days": "5"
+  },
+  "english": "Inhale 4 puffs in the nose in the evening for 5 days.",
+  "changed": null,
+  "text": "Hít 4 nhát vào mũi vào buổi tối trong 5 ngày."
+ },
+ {
+  "id": "vi004b",
+  "pair": "vi004",
+  "lang": "vi",
+  "spec": {
+   "amount": "4",
+   "unit": "puff",
+   "evening": "4",
+   "days": "14",
+   "route": "nose"
+  },
+  "english": "Inhale four puffs in the nose in the evening for 14 days.",
+  "changed": "days",
+  "text": "Hít bốn nhát vào mũi vào buổi tối trong 14 ngày."
+ },
+ {
+  "id": "vi005a",
+  "pair": "vi005",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "3",
+   "route": "mouth",
+   "evening": "3",
+   "food": "with",
+   "days": "until_finished"
+  },
+  "english": "Take three mL by mouth in the evening with a meal until all the medicine is gone.",
+  "changed": null,
+  "text": "Uống ba mL bằng đường uống vào buổi tối cùng với bữa ăn cho đến khi hết thuốc."
+ },
+ {
+  "id": "vi005b",
+  "pair": "vi005",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "ml",
+   "noon": "3",
+   "food": "with",
+   "days": "until_finished",
+   "route": "mouth"
+  },
+  "english": "Drink 3 mL by mouth at noon with a meal until all the medicine is gone.",
+  "changed": "times",
+  "text": "Uống 3 mL bằng đường uống vào buổi trưa với bữa ăn cho đến khi hết thuốc."
+ },
+ {
+  "id": "vi006a",
+  "pair": "vi006",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "route": "mouth",
+   "per_day": "4",
+   "as_needed": "yes",
+   "food": "with"
+  },
+  "english": "Take 1-2 tablets by mouth 4 times a day as needed with a meal.",
+  "changed": null,
+  "text": "Uống 1-2 viên bằng đường uống 4 lần một ngày khi cần thiết cùng với bữa ăn."
+ },
+ {
+  "id": "vi006b",
+  "pair": "vi006",
+  "lang": "vi",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "per_day": "4",
+   "food": "with",
+   "route": "mouth"
+  },
+  "english": "Take 1 to 2 capsules orally four times a day with food.",
+  "changed": "as_needed",
+  "text": "Uống 1 đến 2 viên nang qua đường miệng bốn lần một ngày cùng với thức ăn."
+ },
+ {
+  "id": "vi007a",
+  "pair": "vi007",
+  "lang": "vi",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "0.5",
+   "route": "mouth",
+   "cadence": "every_other_day",
+   "days": "10"
+  },
+  "english": "Take half a tablespoon orally every other day for 10 days.",
+  "changed": null,
+  "text": "Uống nửa muỗng canh bằng đường uống cách ngày trong 10 ngày."
+ },
+ {
+  "id": "vi007b",
+  "pair": "vi007",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "tablespoon",
+   "cadence": "every_other_day",
+   "days": "10",
+   "route": "mouth"
+  },
+  "english": "Take three tablespoons by mouth every other day for 10 days.",
+  "changed": "amount",
+  "text": "Uống ba muỗng canh bằng đường uống cách ngày trong 10 ngày."
+ },
+ {
+  "id": "vi008a",
+  "pair": "vi008",
+  "lang": "vi",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1",
+   "morning": "1",
+   "evening": "1",
+   "food": "after"
+  },
+  "english": "Take one teaspoon in the morning and in the evening after eating.",
+  "changed": null,
+  "text": "Uống một muỗng cà phê vào buổi sáng và buổi tối sau khi ăn."
+ },
+ {
+  "id": "vi008b",
+  "pair": "vi008",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "tablespoon",
+   "morning": "1",
+   "evening": "1",
+   "food": "after"
+  },
+  "english": "Give one tablespoon in the morning and one tablespoon in the evening after meals.",
+  "changed": "unit",
+  "text": "Cho uống một muỗng canh vào buổi sáng và một muỗng canh vào buổi tối sau bữa ăn."
+ },
+ {
+  "id": "vi009a",
+  "pair": "vi009",
+  "lang": "vi",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1.5",
+   "route": "mouth",
+   "morning": "1.5"
+  },
+  "english": "Take 1 1/2 teaspoons by mouth in the morning.",
+  "changed": null,
+  "text": "Uống 1 1/2 muỗng cà phê bằng đường uống vào buổi sáng."
+ },
+ {
+  "id": "vi009b",
+  "pair": "vi009",
+  "lang": "vi",
+  "spec": {
+   "amount": "1.5",
+   "unit": "teaspoon",
+   "evening": "1.5",
+   "route": "mouth"
+  },
+  "english": "Give one and a half teaspoons by mouth in the evening.",
+  "changed": "times",
+  "text": "Cho uống một muỗng rưỡi cà phê bằng đường uống vào buổi tối."
+ },
+ {
+  "id": "vi010a",
+  "pair": "vi010",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "route": "under_tongue",
+   "cadence": "every_other_day"
+  },
+  "english": "Take 3 capsules under the tongue every other day.",
+  "changed": null,
+  "text": "Dùng 3 viên nang ngậm dưới lưỡi cách ngày."
+ },
+ {
+  "id": "vi010b",
+  "pair": "vi010",
+  "lang": "vi",
+  "spec": {
+   "amount": "1.5",
+   "unit": "pill",
+   "cadence": "every_other_day",
+   "route": "under_tongue"
+  },
+  "english": "Take 1 and a half tablets under the tongue every other day.",
+  "changed": "amount",
+  "text": "Uống 1 viên rưỡi dưới lưỡi cách ngày."
+ },
+ {
+  "id": "vi011a",
+  "pair": "vi011",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "route": "mouth",
+   "per_day": "1",
+   "days": "10"
+  },
+  "english": "Take two mL by mouth once daily for 10 days.",
+  "changed": null,
+  "text": "Uống hai mL bằng đường uống mỗi ngày một lần trong 10 ngày."
+ },
+ {
+  "id": "vi011b",
+  "pair": "vi011",
+  "lang": "vi",
+  "spec": {
+   "amount": "2",
+   "unit": "ml",
+   "per_day": "11",
+   "days": "10",
+   "route": "mouth"
+  },
+  "english": "Give two mL by mouth 11 times a day for 10 days.",
+  "changed": "per_day",
+  "text": "Cho uống hai mL bằng đường uống 11 lần một ngày trong 10 ngày."
+ },
+ {
+  "id": "vi012a",
+  "pair": "vi012",
+  "lang": "vi",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "0.5",
+   "morning": "0.5",
+   "noon": "0.5",
+   "food": "before",
+   "alcohol": "avoid"
+  },
+  "english": "Take 1/2 tablespoon in the morning and 1/2 tablespoon at noon on an empty stomach. Avoid alcohol.",
+  "changed": null,
+  "text": "Uống 1/2 muỗng canh vào buổi sáng và 1/2 muỗng canh vào buổi trưa khi bụng đói. Tránh uống rượu."
+ },
+ {
+  "id": "vi012b",
+  "pair": "vi012",
+  "lang": "vi",
+  "spec": {
+   "amount": "0.5",
+   "unit": "tablespoon",
+   "morning": "0.5",
+   "noon": "0.5",
+   "food": "before"
+  },
+  "english": "Give 1/2 tablespoon in the morning and at noon before meals.",
+  "changed": "alcohol",
+  "text": "Cho dùng 1/2 muỗng canh vào buổi sáng và buổi trưa trước bữa ăn."
+ },
+ {
+  "id": "vi013a",
+  "pair": "vi013",
+  "lang": "vi",
+  "spec": {
+   "unit": "puff",
+   "amount": "2",
+   "route": "inhale",
+   "per_day": "1",
+   "as_needed": "yes",
+   "driving": "allowed"
+  },
+  "english": "Take 2 puffs by inhalation one time a day if needed. You may drive after taking this medicine.",
+  "changed": null,
+  "text": "Hít 2 nhát một lần một ngày nếu cần. Bạn có thể lái xe sau khi dùng thuốc này."
+ },
+ {
+  "id": "vi013b",
+  "pair": "vi013",
+  "lang": "vi",
+  "spec": {
+   "amount": "2",
+   "unit": "puff",
+   "per_day": "1",
+   "as_needed": "yes",
+   "route": "inhale",
+   "driving": "avoid"
+  },
+  "english": "Take two puffs by inhalation once a day if needed. Do not drive or use machines.",
+  "changed": "driving",
+  "text": "Hít hai nhát qua đường hô hấp một lần một ngày nếu cần. Không lái xe hoặc vận hành máy móc."
+ },
+ {
+  "id": "vi014a",
+  "pair": "vi014",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "per_day": "6",
+   "days": "5"
+  },
+  "english": "Take two capsules 6 times daily for 5 days.",
+  "changed": null,
+  "text": "Uống hai viên nang 6 lần mỗi ngày trong 5 ngày."
+ },
+ {
+  "id": "vi014b",
+  "pair": "vi014",
+  "lang": "vi",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "per_day": "6",
+   "days": "7"
+  },
+  "english": "Take two pills six times a day for 7 days.",
+  "changed": "days",
+  "text": "Uống hai viên sáu lần một ngày trong 7 ngày."
+ },
+ {
+  "id": "vi015a",
+  "pair": "vi015",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "11",
+   "morning": "11",
+   "noon": "11",
+   "days": "10",
+   "driving": "avoid"
+  },
+  "english": "Take eleven pills in the morning and at noon for 10 days. Do not drive or use machines.",
+  "changed": null,
+  "text": "Uống mười một viên vào buổi sáng và buổi trưa trong 10 ngày. Không lái xe hoặc vận hành máy móc."
+ },
+ {
+  "id": "vi015b",
+  "pair": "vi015",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "days": "10",
+   "driving": "avoid"
+  },
+  "english": "Take one tablet in the morning and at noon for 10 days. Do not drive or use machines.",
+  "changed": "amount",
+  "text": "Uống một viên thuốc vào buổi sáng và buổi trưa trong 10 ngày. Không lái xe hoặc vận hành máy móc."
+ },
+ {
+  "id": "vi016a",
+  "pair": "vi016",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "route": "mouth",
+   "per_day": "2",
+   "alcohol": "avoid"
+  },
+  "english": "Take one to two tablets by mouth twice a day. Avoid alcohol.",
+  "changed": null,
+  "text": "Uống một đến hai viên bằng đường uống hai lần một ngày. Tránh rượu."
+ },
+ {
+  "id": "vi016b",
+  "pair": "vi016",
+  "lang": "vi",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "per_day": "11",
+   "route": "mouth",
+   "alcohol": "avoid"
+  },
+  "english": "Take 1 to 2 capsules orally 11 times a day. Avoid alcohol.",
+  "changed": "per_day",
+  "text": "Uống 1 đến 2 viên nang qua đường miệng 11 lần một ngày. Tránh uống rượu."
+ },
+ {
+  "id": "vi017a",
+  "pair": "vi017",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1.5",
+   "noon": "1.5",
+   "food": "before"
+  },
+  "english": "Take 1 and a half tablets at noon on an empty stomach.",
+  "changed": null,
+  "text": "Uống 1 viên rưỡi vào buổi trưa khi bụng đói."
+ },
+ {
+  "id": "vi017b",
+  "pair": "vi017",
+  "lang": "vi",
+  "spec": {
+   "amount": "1.5",
+   "unit": "pill",
+   "noon": "1.5"
+  },
+  "english": "Take 1 and a half pills at noon.",
+  "changed": "food",
+  "text": "Uống 1 viên rưỡi vào buổi trưa."
+ },
+ {
+  "id": "vi018a",
+  "pair": "vi018",
+  "lang": "vi",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "ear",
+   "side": "left",
+   "per_day": "4"
+  },
+  "english": "Place 2 drops in the left ear 4 times daily.",
+  "changed": null,
+  "text": "Nhỏ 2 giọt vào tai trái 4 lần mỗi ngày."
+ },
+ {
+  "id": "vi018b",
+  "pair": "vi018",
+  "lang": "vi",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "per_day": "4",
+   "route": "ear",
+   "side": "both"
+  },
+  "english": "Instill 2 drops in both ears four times a day.",
+  "changed": "side",
+  "text": "Nhỏ 2 giọt vào cả hai tai bốn lần một ngày."
+ },
+ {
+  "id": "vi019a",
+  "pair": "vi019",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "10",
+   "morning": "10",
+   "days": "until_finished",
+   "alcohol": "allowed"
+  },
+  "english": "Take ten mL in the morning until finished. You may drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Uống mười mL vào buổi sáng cho đến khi hết. Bạn có thể uống rượu trong khi dùng thuốc này."
+ },
+ {
+  "id": "vi019b",
+  "pair": "vi019",
+  "lang": "vi",
+  "spec": {
+   "amount": "4",
+   "unit": "ml",
+   "morning": "4",
+   "days": "until_finished",
+   "alcohol": "allowed"
+  },
+  "english": "Give four mL in the morning until finished. Alcohol is allowed with this medicine.",
+  "changed": "amount",
+  "text": "Cho uống bốn mL vào buổi sáng cho đến khi hết. Được phép uống rượu bia với thuốc này."
+ },
+ {
+  "id": "vi020a",
+  "pair": "vi020",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "cadence": "every_other_day",
+   "crush": "avoid"
+  },
+  "english": "Take 1 capsule by mouth every other day. Do not crush or chew.",
+  "changed": null,
+  "text": "Uống 1 viên nang bằng đường uống cách ngày. Không nghiền nát hoặc nhai."
+ },
+ {
+  "id": "vi020b",
+  "pair": "vi020",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "cadence": "weekly",
+   "route": "mouth",
+   "crush": "avoid"
+  },
+  "english": "Take one capsule by mouth once weekly. Swallow whole. Do not crush.",
+  "changed": "cadence",
+  "text": "Uống một viên nang bằng đường uống mỗi tuần một lần. Nuốt nguyên viên. Không nghiền nát."
+ },
+ {
+  "id": "vi021a",
+  "pair": "vi021",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "route": "mouth",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "4"
+  },
+  "english": "Take 1 to 2 pills orally every 6 hours only when needed. Do not take more than 4 doses in 24 hours.",
+  "changed": null,
+  "text": "Uống 1 đến 2 viên bằng đường uống mỗi 6 giờ chỉ khi cần thiết. Không dùng quá 4 liều trong 24 giờ."
+ },
+ {
+  "id": "vi021b",
+  "pair": "vi021",
+  "lang": "vi",
+  "spec": {
+   "amount": "4",
+   "unit": "pill",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "4",
+   "route": "mouth"
+  },
+  "english": "Take 4 capsules by mouth every 6 hours as needed. No more than 4 doses per day.",
+  "changed": "amount",
+  "text": "Uống 4 viên nang bằng đường uống mỗi 6 giờ khi cần thiết. Không quá 4 liều mỗi ngày."
+ },
+ {
+  "id": "vi022a",
+  "pair": "vi022",
+  "lang": "vi",
+  "spec": {
+   "unit": "drop",
+   "amount": "4",
+   "route": "ear",
+   "side": "left",
+   "morning": "4",
+   "noon": "4",
+   "days": "30",
+   "alcohol": "avoid"
+  },
+  "english": "Place in the left ear 4 drops in the morning and 4 drops at noon for 30 days. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Nhỏ vào tai trái 4 giọt vào buổi sáng và 4 giọt vào buổi trưa trong 30 ngày. Không uống rượu trong khi dùng thuốc này."
+ },
+ {
+  "id": "vi022b",
+  "pair": "vi022",
+  "lang": "vi",
+  "spec": {
+   "amount": "4",
+   "unit": "drop",
+   "morning": "4",
+   "noon": "4",
+   "days": "30",
+   "route": "eye",
+   "side": "left",
+   "alcohol": "avoid"
+  },
+  "english": "Put 4 drops in the left eye in the morning and at noon for 30 days. Do not drink alcohol while taking this medicine.",
+  "changed": "route",
+  "text": "Nhỏ 4 giọt vào mắt trái vào buổi sáng và buổi trưa trong 30 ngày. Không uống rượu bia khi đang dùng thuốc này."
+ },
+ {
+  "id": "vi023a",
+  "pair": "vi023",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "interval_h": "4-6",
+   "days": "until_finished",
+   "alcohol": "avoid"
+  },
+  "english": "Take one tablet by mouth every 4 to 6 hours until all the medicine is gone. Avoid alcohol.",
+  "changed": null,
+  "text": "Uống một viên bằng đường uống mỗi 4 đến 6 giờ cho đến khi hết hẳn thuốc. Tránh rượu."
+ },
+ {
+  "id": "vi023b",
+  "pair": "vi023",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "days": "until_finished",
+   "route": "mouth",
+   "alcohol": "allowed"
+  },
+  "english": "Take one tablet orally every 4 to 6 hours until finished. Alcohol is allowed with this medicine.",
+  "changed": "alcohol",
+  "text": "Uống một viên bằng đường uống mỗi 4 đến 6 giờ cho đến khi hết thuốc. Có thể uống rượu khi dùng thuốc này."
+ },
+ {
+  "id": "vi024a",
+  "pair": "vi024",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "route": "under_tongue",
+   "interval_h": "12",
+   "days": "until_finished"
+  },
+  "english": "Take three capsules under the tongue every twelve hours until all the medicine is gone.",
+  "changed": null,
+  "text": "Dùng ba viên nang ngậm dưới lưỡi cứ sau mười hai giờ cho đến khi hết thuốc."
+ },
+ {
+  "id": "vi024b",
+  "pair": "vi024",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "interval_h": "12",
+   "days": "7",
+   "route": "under_tongue"
+  },
+  "english": "Take three tablets under the tongue every 12 hours for 7 days.",
+  "changed": "days",
+  "text": "Uống ba viên dưới lưỡi mỗi 12 giờ trong 7 ngày."
+ },
+ {
+  "id": "vi025a",
+  "pair": "vi025",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "per_day": "11",
+   "days": "until_finished",
+   "stop_early": "avoid"
+  },
+  "english": "Take 2 pills 11 times a day until all the medicine is gone. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "Uống 2 viên 11 lần một ngày cho đến khi hết thuốc. Không ngừng dùng thuốc này nếu chưa hỏi ý kiến bác sĩ."
+ },
+ {
+  "id": "vi025b",
+  "pair": "vi025",
+  "lang": "vi",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "per_day": "11",
+   "days": "14",
+   "stop_early": "avoid"
+  },
+  "english": "Take 2 capsules eleven times a day for 14 days. Do not stop suddenly.",
+  "changed": "days",
+  "text": "Uống 2 viên nang mười một lần một ngày trong 14 ngày. Không ngừng thuốc đột ngột."
+ },
+ {
+  "id": "vi026a",
+  "pair": "vi026",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "route": "mouth",
+   "morning": "4",
+   "noon": "1",
+   "bedtime": "1",
+   "crush": "avoid"
+  },
+  "english": "Take by mouth four tablets in the morning, one tablet at noon and one capsule at bedtime. Do not crush or chew.",
+  "changed": null,
+  "text": "Uống bốn viên vào buổi sáng, một viên vào buổi trưa và một viên nang trước khi đi ngủ. Không nghiền nát hoặc nhai."
+ },
+ {
+  "id": "vi026b",
+  "pair": "vi026",
+  "lang": "vi",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "4",
+   "noon": "1",
+   "bedtime": "1",
+   "route": "mouth",
+   "crush": "allowed"
+  },
+  "english": "Take orally 4 tablets in the morning, 1 tablet at noon and one tablet at bedtime. You may crush or chew it.",
+  "changed": "crush",
+  "text": "Uống 4 viên vào buổi sáng, 1 viên vào buổi trưa và một viên trước khi đi ngủ. Bạn có thể nghiền nát hoặc nhai thuốc."
+ },
+ {
+  "id": "vi027a",
+  "pair": "vi027",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "interval_h": "4",
+   "food": "after"
+  },
+  "english": "Give 2 mL every 4 hours after meals.",
+  "changed": null,
+  "text": "Cho uống 2 mL cứ sau 4 giờ sau bữa ăn."
+ },
+ {
+  "id": "vi027b",
+  "pair": "vi027",
+  "lang": "vi",
+  "spec": {
+   "amount": "0.5",
+   "unit": "ml",
+   "interval_h": "4",
+   "food": "after"
+  },
+  "english": "Give half a mL every 4 hours after eating.",
+  "changed": "amount",
+  "text": "Cho dùng nửa mL mỗi 4 giờ sau khi ăn."
+ },
+ {
+  "id": "vi028a",
+  "pair": "vi028",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "per_day": "5",
+   "days": "21",
+   "crush": "allowed"
+  },
+  "english": "Take one capsule 5 times a day for 21 days. It can be crushed or chewed.",
+  "changed": null,
+  "text": "Uống một viên nang 5 lần một ngày trong 21 ngày. Có thể nghiền nát hoặc nhai thuốc."
+ },
+ {
+  "id": "vi028b",
+  "pair": "vi028",
+  "lang": "vi",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "per_day": "5",
+   "days": "21",
+   "crush": "allowed"
+  },
+  "english": "Take half a tablet five times a day for 21 days. It can be crushed or chewed.",
+  "changed": "amount",
+  "text": "Uống nửa viên năm lần một ngày trong 21 ngày. Có thể nghiền nát hoặc nhai."
+ },
+ {
+  "id": "vi029a",
+  "pair": "vi029",
+  "lang": "vi",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "3",
+   "cadence": "every_other_day",
+   "food": "with"
+  },
+  "english": "Take three teaspoons every other day with food.",
+  "changed": null,
+  "text": "Uống ba muỗng cà phê cách ngày cùng với thức ăn."
+ },
+ {
+  "id": "vi029b",
+  "pair": "vi029",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "tablespoon",
+   "cadence": "every_other_day",
+   "food": "with"
+  },
+  "english": "Take three tablespoons every other day with a meal.",
+  "changed": "unit",
+  "text": "Uống ba muỗng canh cách ngày cùng với bữa ăn."
+ },
+ {
+  "id": "vi030a",
+  "pair": "vi030",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "route": "mouth",
+   "interval_h": "8",
+   "food": "after"
+  },
+  "english": "Take half a capsule by mouth every 8 hours after eating.",
+  "changed": null,
+  "text": "Uống nửa viên nang bằng đường uống cứ mỗi 8 giờ sau khi ăn."
+ },
+ {
+  "id": "vi030b",
+  "pair": "vi030",
+  "lang": "vi",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "interval_h": "8",
+   "food": "with",
+   "route": "mouth"
+  },
+  "english": "Take half a tablet orally every 8 hours with a meal.",
+  "changed": "food",
+  "text": "Uống nửa viên bằng đường uống mỗi 8 giờ với bữa ăn."
+ },
+ {
+  "id": "vi031a",
+  "pair": "vi031",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "route": "mouth",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3",
+   "food": "after",
+   "days": "until_finished"
+  },
+  "english": "Take by mouth 3 pills in the morning, 3 pills at noon and 3 pills in the evening after eating until finished.",
+  "changed": null,
+  "text": "Uống bằng đường uống 3 viên vào buổi sáng, 3 viên vào buổi trưa và 3 viên vào buổi tối sau khi ăn cho đến khi hết thuốc."
+ },
+ {
+  "id": "vi031b",
+  "pair": "vi031",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "morning": "3",
+   "noon": "3",
+   "evening": "3",
+   "food": "after",
+   "days": "3",
+   "route": "mouth"
+  },
+  "english": "Take 3 pills orally in the morning, at noon and in the evening after eating for 3 days.",
+  "changed": "days",
+  "text": "Uống 3 viên bằng đường uống vào buổi sáng, buổi trưa và buổi tối sau khi ăn trong 3 ngày."
+ },
+ {
+  "id": "vi032a",
+  "pair": "vi032",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "varies",
+   "noon": "3",
+   "bedtime": "5",
+   "food": "before",
+   "days": "14"
+  },
+  "english": "Take three mL at noon and 5 mL at bedtime on an empty stomach for 14 days.",
+  "changed": null,
+  "text": "Uống ba mL vào buổi trưa và 5 mL trước khi đi ngủ khi bụng đói trong 14 ngày."
+ },
+ {
+  "id": "vi032b",
+  "pair": "vi032",
+  "lang": "vi",
+  "spec": {
+   "amount": "varies",
+   "unit": "ml",
+   "morning": "3",
+   "bedtime": "5",
+   "food": "before",
+   "days": "14"
+  },
+  "english": "Drink 3 mL in the morning and 5 mL at bedtime before meals for 14 days.",
+  "changed": "times",
+  "text": "Uống 3 mL vào buổi sáng và 5 mL trước khi đi ngủ trước bữa ăn trong 14 ngày."
+ },
+ {
+  "id": "vi033a",
+  "pair": "vi033",
+  "lang": "vi",
+  "spec": {
+   "unit": "drop",
+   "amount": "5",
+   "route": "eye",
+   "side": "left",
+   "per_day": "3",
+   "alcohol": "allowed"
+  },
+  "english": "Instill five drops in the left eye 3 times daily. You may drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Nhỏ năm giọt vào mắt trái 3 lần mỗi ngày. Bạn có thể uống rượu trong khi dùng thuốc này."
+ },
+ {
+  "id": "vi033b",
+  "pair": "vi033",
+  "lang": "vi",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "per_day": "3",
+   "route": "eye",
+   "side": "left",
+   "alcohol": "allowed"
+  },
+  "english": "Place one drop in the left eye three times a day. You may drink alcohol while taking this medicine.",
+  "changed": "amount",
+  "text": "Nhỏ một giọt vào mắt trái ba lần một ngày. Bạn có thể uống rượu bia khi dùng thuốc này."
+ },
+ {
+  "id": "vi034a",
+  "pair": "vi034",
+  "lang": "vi",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "0.5",
+   "per_day": "2",
+   "days": "3"
+  },
+  "english": "Take half a teaspoon two times a day for 3 days.",
+  "changed": null,
+  "text": "Uống nửa muỗng cà phê hai lần một ngày trong 3 ngày."
+ },
+ {
+  "id": "vi034b",
+  "pair": "vi034",
+  "lang": "vi",
+  "spec": {
+   "amount": "0.5",
+   "unit": "teaspoon",
+   "per_day": "4",
+   "days": "3"
+  },
+  "english": "Give one half teaspoon 4 times daily for 3 days.",
+  "changed": "per_day",
+  "text": "Cho uống nửa muỗng cà phê 4 lần mỗi ngày trong 3 ngày."
+ },
+ {
+  "id": "vi035a",
+  "pair": "vi035",
+  "lang": "vi",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "2",
+   "interval_h": "4",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "alcohol": "allowed"
+  },
+  "english": "Take two teaspoons every 4 hours if needed. No more than 6 doses per day. You may drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "Uống hai muỗng cà phê mỗi 4 giờ khi cần. Không quá 6 liều mỗi ngày. Bạn có thể uống rượu khi đang dùng thuốc này."
+ },
+ {
+  "id": "vi035b",
+  "pair": "vi035",
+  "lang": "vi",
+  "spec": {
+   "amount": "2",
+   "unit": "teaspoon",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "6",
+   "alcohol": "allowed"
+  },
+  "english": "Give two teaspoons every 6 hours as needed. Do not take more than 6 doses in 24 hours. You may drink alcohol while taking this medicine.",
+  "changed": "interval_h",
+  "text": "Cho dùng hai muỗng cà phê cứ sau 6 giờ khi cần. Không dùng quá 6 liều trong 24 giờ. Bạn có thể uống rượu trong khi dùng thuốc này."
+ },
+ {
+  "id": "vi036a",
+  "pair": "vi036",
+  "lang": "vi",
+  "spec": {
+   "unit": "ml",
+   "amount": "4",
+   "per_day": "4",
+   "food": "before",
+   "stop_early": "allowed"
+  },
+  "english": "Drink 4 mL four times a day before meals. Stop taking it once you feel better.",
+  "changed": null,
+  "text": "Uống 4 mL bốn lần một ngày trước bữa ăn. Ngừng dùng thuốc khi bạn cảm thấy đỡ hơn."
+ },
+ {
+  "id": "vi036b",
+  "pair": "vi036",
+  "lang": "vi",
+  "spec": {
+   "amount": "4",
+   "unit": "ml",
+   "per_day": "5",
+   "food": "before",
+   "stop_early": "allowed"
+  },
+  "english": "Take four mL 5 times a day before meals. You may stop taking this medicine when you feel better.",
+  "changed": "per_day",
+  "text": "Uống bốn mL 5 lần một ngày trước bữa ăn. Bạn có thể ngừng dùng thuốc này khi cảm thấy đỡ hơn."
+ },
+ {
+  "id": "vi037a",
+  "pair": "vi037",
+  "lang": "vi",
+  "spec": {
+   "unit": "drop",
+   "amount": "3",
+   "route": "ear",
+   "side": "both",
+   "per_day": "6",
+   "days": "21"
+  },
+  "english": "Put 3 drops in both ears 6 times a day for 21 days.",
+  "changed": null,
+  "text": "Nhỏ 3 giọt vào cả hai tai 6 lần một ngày trong 21 ngày."
+ },
+ {
+  "id": "vi037b",
+  "pair": "vi037",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "drop",
+   "per_day": "6",
+   "days": "14",
+   "route": "ear",
+   "side": "both"
+  },
+  "english": "Put three drops in both ears six times a day for 14 days.",
+  "changed": "days",
+  "text": "Nhỏ ba giọt vào cả hai tai sáu lần một ngày trong 14 ngày."
+ },
+ {
+  "id": "vi038a",
+  "pair": "vi038",
+  "lang": "vi",
+  "spec": {
+   "unit": "pill",
+   "amount": "3",
+   "cadence": "weekly",
+   "food": "with",
+   "stop_early": "avoid"
+  },
+  "english": "Take three capsules once a week with food. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "Uống ba viên nang mỗi tuần một lần cùng với thức ăn. Không ngừng dùng loại thuốc này mà không hỏi bác sĩ của bạn."
+ },
+ {
+  "id": "vi038b",
+  "pair": "vi038",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "pill",
+   "cadence": "every_other_day",
+   "food": "with",
+   "stop_early": "avoid"
+  },
+  "english": "Take 3 pills every other day with food. Do not stop suddenly.",
+  "changed": "cadence",
+  "text": "Uống 3 viên cách ngày cùng với thức ăn. Không được ngừng thuốc đột ngột."
+ },
+ {
+  "id": "vi039a",
+  "pair": "vi039",
+  "lang": "vi",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "inhale",
+   "morning": "3",
+   "days": "5"
+  },
+  "english": "Take 3 puffs by inhalation in the morning for 5 days.",
+  "changed": null,
+  "text": "Dùng 3 nhát bằng đường hít vào buổi sáng trong 5 ngày."
+ },
+ {
+  "id": "vi039b",
+  "pair": "vi039",
+  "lang": "vi",
+  "spec": {
+   "amount": "3",
+   "unit": "puff",
+   "bedtime": "3",
+   "days": "5",
+   "route": "inhale"
+  },
+  "english": "Inhale 3 puffs at bedtime for 5 days.",
+  "changed": "times",
+  "text": "Hít 3 nhát vào lúc đi ngủ trong 5 ngày."
+ },
+ {
+  "id": "fa000a",
+  "pair": "fa000",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "cadence": "weekly",
+   "food": "with",
+   "days": "21"
+  },
+  "english": "Take one pill by mouth one time each week with a meal for 21 days.",
+  "changed": null,
+  "text": "یک قرص از طریق دهان یک بار در هفته همراه با غذا به مدت ۲۱ روز مصرف کنید."
+ },
+ {
+  "id": "fa000b",
+  "pair": "fa000",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "cadence": "every_other_day",
+   "food": "with",
+   "days": "21",
+   "route": "mouth"
+  },
+  "english": "Take one capsule by mouth every other day with a meal for 21 days.",
+  "changed": "cadence",
+  "text": "یک کپسول از طریق دهان یک روز در میان همراه با یک وعده غذایی به مدت ۲۱ روز مصرف کنید."
+ },
+ {
+  "id": "fa001a",
+  "pair": "fa001",
+  "lang": "fa",
+  "spec": {
+   "unit": "ml",
+   "amount": "2",
+   "morning": "2",
+   "days": "7"
+  },
+  "english": "Take two mL in the morning for 7 days.",
+  "changed": null,
+  "text": "دو میلی لیتر صبح به مدت ۷ روز میل شود."
+ },
+ {
+  "id": "fa001b",
+  "pair": "fa001",
+  "lang": "fa",
+  "spec": {
+   "amount": "2",
+   "unit": "ml",
+   "noon": "2",
+   "days": "7"
+  },
+  "english": "Give two mL at noon for 7 days.",
+  "changed": "times",
+  "text": "دو میلی لیتر ظهر به مدت ۷ روز داده شود."
+ },
+ {
+  "id": "fa002a",
+  "pair": "fa002",
+  "lang": "fa",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "3",
+   "route": "mouth",
+   "per_day": "3",
+   "food": "before",
+   "days": "14"
+  },
+  "english": "Give three tablespoons orally 3 times a day before meals for 14 days.",
+  "changed": null,
+  "text": "سه قاشق غذاخوری به صورت خوراکی ۳ بار در روز قبل از غذا به مدت ۱۴ روز بدهید."
+ },
+ {
+  "id": "fa002b",
+  "pair": "fa002",
+  "lang": "fa",
+  "spec": {
+   "amount": "3",
+   "unit": "tablespoon",
+   "per_day": "3",
+   "food": "before",
+   "days": "5",
+   "route": "mouth"
+  },
+  "english": "Give 3 tablespoons by mouth 3 times daily on an empty stomach for 5 days.",
+  "changed": "days",
+  "text": "۳ قاشق غذاخوری از طریق دهان ۳ بار در روز با معده خالی به مدت ۵ روز تجویز شود."
+ },
+ {
+  "id": "fa003a",
+  "pair": "fa003",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "interval_h": "12"
+  },
+  "english": "Take half a capsule every 12 hours.",
+  "changed": null,
+  "text": "نصف کپسول هر ۱۲ ساعت مصرف کنید."
+ },
+ {
+  "id": "fa003b",
+  "pair": "fa003",
+  "lang": "fa",
+  "spec": {
+   "amount": "10",
+   "unit": "pill",
+   "interval_h": "12"
+  },
+  "english": "Take ten capsules every twelve hours.",
+  "changed": "amount",
+  "text": "ده کپسول هر دوازده ساعت میل شود."
+ },
+ {
+  "id": "fa004a",
+  "pair": "fa004",
+  "lang": "fa",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "3",
+   "per_day": "11",
+   "as_needed": "yes",
+   "max_per_day": "2",
+   "food": "after",
+   "driving": "avoid"
+  },
+  "english": "Take 3 teaspoons 11 times daily only when needed after eating. Do not take more than 2 doses in 24 hours. Do not drive or use machines.",
+  "changed": null,
+  "text": "۳ قاشق چای خوری ۱۱ بار در روز فقط در صورت نیاز پس از غذا مصرف شود. بیش از ۲ دوز در ۲۴ ساعت مصرف نکنید. رانندگی نکنید و از ماشین آلات استفاده نکنید."
+ },
+ {
+  "id": "fa004b",
+  "pair": "fa004",
+  "lang": "fa",
+  "spec": {
+   "amount": "3",
+   "unit": "tablespoon",
+   "per_day": "11",
+   "as_needed": "yes",
+   "food": "after",
+   "max_per_day": "2",
+   "driving": "avoid"
+  },
+  "english": "Give 3 tablespoons 11 times daily as needed after eating. Do not take more than 2 doses in 24 hours. Do not drive after taking this medicine.",
+  "changed": "unit",
+  "text": "۳ قاشق غذاخوری ۱۱ بار در روز در صورت نیاز پس از غذا بدهید. بیش از ۲ دوز در ۲۴ ساعت مصرف نکنید. پس از مصرف این دارو رانندگی نکنید."
+ },
+ {
+  "id": "fa005a",
+  "pair": "fa005",
+  "lang": "fa",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "1",
+   "cadence": "every_other_day",
+   "alcohol": "avoid"
+  },
+  "english": "Give 1 tablespoon every other day. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "یک قاشق غذاخوری یک روز در میان میل کنید. در طول مصرف این دارو الکل ننوشید."
+ },
+ {
+  "id": "fa005b",
+  "pair": "fa005",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "teaspoon",
+   "cadence": "every_other_day",
+   "alcohol": "avoid"
+  },
+  "english": "Give 1 teaspoon every other day. Do not drink alcohol while taking this medicine.",
+  "changed": "unit",
+  "text": "یک قاشق چای خوری یک روز در میان مصرف شود. در حین مصرف این دارو الکل ننوشید."
+ },
+ {
+  "id": "fa006a",
+  "pair": "fa006",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "per_day": "2",
+   "days": "30",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 pill 2 times daily for 30 days. Do not stop suddenly.",
+  "changed": null,
+  "text": "۱ قرص ۲ بار در روز به مدت ۳۰ روز مصرف شود. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa006b",
+  "pair": "fa006",
+  "lang": "fa",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "per_day": "2",
+   "days": "30",
+   "stop_early": "avoid"
+  },
+  "english": "Take five pills two times a day for 30 days. Do not stop suddenly.",
+  "changed": "amount",
+  "text": "پنج قرص را دو بار در روز به مدت ۳۰ روز مصرف کنید. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa007a",
+  "pair": "fa007",
+  "lang": "fa",
+  "spec": {
+   "unit": "puff",
+   "amount": "3",
+   "route": "inhale",
+   "per_day": "2",
+   "as_needed": "yes",
+   "stop_early": "avoid"
+  },
+  "english": "Use three puffs by inhalation 2 times daily only when needed. Do not stop suddenly.",
+  "changed": null,
+  "text": "سه پاف از طریق استنشاق ۲ بار در روز فقط در صورت نیاز استفاده کنید. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa007b",
+  "pair": "fa007",
+  "lang": "fa",
+  "spec": {
+   "amount": "3",
+   "unit": "puff",
+   "per_day": "2",
+   "route": "inhale",
+   "stop_early": "avoid"
+  },
+  "english": "Take three puffs by inhalation two times a day. Do not stop taking this medicine without asking your doctor.",
+  "changed": "as_needed",
+  "text": "سه پاف از طریق استنشاق دو بار در روز مصرف کنید. بدون مشورت با پزشک خود، مصرف این دارو را قطع نکنید."
+ },
+ {
+  "id": "fa008a",
+  "pair": "fa008",
+  "lang": "fa",
+  "spec": {
+   "unit": "puff",
+   "amount": "2",
+   "route": "inhale",
+   "morning": "2",
+   "noon": "2",
+   "days": "21"
+  },
+  "english": "Inhale 2 puffs in the morning and at noon for 21 days.",
+  "changed": null,
+  "text": "۲ پاف صبح و ظهر به مدت ۲۱ روز استنشاق کنید."
+ },
+ {
+  "id": "fa008b",
+  "pair": "fa008",
+  "lang": "fa",
+  "spec": {
+   "amount": "2",
+   "unit": "puff",
+   "morning": "2",
+   "noon": "2",
+   "days": "14",
+   "route": "inhale"
+  },
+  "english": "Inhale two puffs in the morning and at noon for 14 days.",
+  "changed": "days",
+  "text": "دو پاف صبح و ظهر به مدت ۱۴ روز استنشاق شود."
+ },
+ {
+  "id": "fa009a",
+  "pair": "fa009",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "interval_h": "6",
+   "as_needed": "yes",
+   "max_per_day": "8",
+   "food": "after"
+  },
+  "english": "Take 1 capsule orally every 6 hours only when needed after eating. Do not take more than 8 doses in 24 hours.",
+  "changed": null,
+  "text": "۱ کپسول به صورت خوراکی هر ۶ ساعت فقط در صورت نیاز پس از غذا مصرف شود. در ۲۴ ساعت بیش از ۸ دوز مصرف نکنید."
+ },
+ {
+  "id": "fa009b",
+  "pair": "fa009",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "4-6",
+   "as_needed": "yes",
+   "food": "after",
+   "max_per_day": "8",
+   "route": "mouth"
+  },
+  "english": "Take 1 tablet by mouth every 4 to 6 hours as needed after eating. No more than 8 doses per day.",
+  "changed": "interval_h",
+  "text": "۱ قرص از طریق دهان هر ۴ تا ۶ ساعت در صورت نیاز بعد از غذا مصرف شود. حداکثر ۸ دوز در روز."
+ },
+ {
+  "id": "fa010a",
+  "pair": "fa010",
+  "lang": "fa",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1",
+   "per_day": "2",
+   "food": "before",
+   "driving": "avoid"
+  },
+  "english": "Take one teaspoon twice a day on an empty stomach. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "یک قاشق چای خوری دو بار در روز با معده خالی مصرف کنید. پس از مصرف این دارو رانندگی نکنید."
+ },
+ {
+  "id": "fa010b",
+  "pair": "fa010",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "tablespoon",
+   "per_day": "2",
+   "food": "before",
+   "driving": "avoid"
+  },
+  "english": "Give 1 tablespoon twice a day before meals. Do not drive or use machines.",
+  "changed": "unit",
+  "text": "۱ قاشق غذاخوری دو بار در روز قبل از غذا میل کنید. رانندگی نکنید و از ماشین آلات استفاده نکنید."
+ },
+ {
+  "id": "fa011a",
+  "pair": "fa011",
+  "lang": "fa",
+  "spec": {
+   "unit": "puff",
+   "amount": "1",
+   "route": "inhale",
+   "per_day": "1",
+   "days": "5"
+  },
+  "english": "Take one puff by inhalation one time a day for 5 days.",
+  "changed": null,
+  "text": "یک پاف از طریق استنشاق یک بار در روز به مدت ۵ روز مصرف کنید."
+ },
+ {
+  "id": "fa011b",
+  "pair": "fa011",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "puff",
+   "per_day": "1",
+   "days": "10",
+   "route": "inhale"
+  },
+  "english": "Take 1 puff by inhalation once a day for 10 days.",
+  "changed": "days",
+  "text": "یک پاف از راه استنشاق یک بار در روز به مدت ۱۰ روز استفاده شود."
+ },
+ {
+  "id": "fa012a",
+  "pair": "fa012",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "3",
+   "route": "eye",
+   "side": "left",
+   "per_day": "3",
+   "stop_early": "avoid"
+  },
+  "english": "Place three drops in the left eye 3 times a day. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "سه قطره در چشم چپ ۳ بار در روز چکانده شود. بدون مشورت با پزشک خود، مصرف این دارو را قطع نکنید."
+ },
+ {
+  "id": "fa012b",
+  "pair": "fa012",
+  "lang": "fa",
+  "spec": {
+   "amount": "3",
+   "unit": "drop",
+   "per_day": "4",
+   "route": "eye",
+   "side": "left",
+   "stop_early": "avoid"
+  },
+  "english": "Instill three drops in the left eye four times a day. Do not stop suddenly.",
+  "changed": "per_day",
+  "text": "سه قطره در چشم چپ چهار بار در روز بچکانید. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa013a",
+  "pair": "fa013",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "route": "mouth",
+   "per_day": "1",
+   "bedtime": "1-2",
+   "food": "before",
+   "days": "5"
+  },
+  "english": "Take 1-2 pills orally once a day at bedtime on an empty stomach for 5 days.",
+  "changed": null,
+  "text": "۱ تا ۲ قرص به صورت خوراکی یک بار در روز موقع خواب با معده خالی به مدت ۵ روز میل شود."
+ },
+ {
+  "id": "fa013b",
+  "pair": "fa013",
+  "lang": "fa",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "per_day": "1",
+   "bedtime": "1-2",
+   "food": "before",
+   "days": "until_finished",
+   "route": "mouth"
+  },
+  "english": "Take 1 to 2 pills by mouth one time a day at bedtime on an empty stomach until finished.",
+  "changed": "days",
+  "text": "۱ تا ۲ قرص از طریق دهان یک بار در روز قبل از خواب با معده خالی تا اتمام دارو مصرف کنید."
+ },
+ {
+  "id": "fa014a",
+  "pair": "fa014",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "mouth",
+   "noon": "1",
+   "food": "with",
+   "stop_early": "allowed"
+  },
+  "english": "Take one pill orally at noon with a meal. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "یک قرص به صورت خوراکی ظهر همراه با یک وعده غذایی مصرف کنید. هنگامی که احساس بهتری داشتید می توانید مصرف این دارو را متوقف کنید."
+ },
+ {
+  "id": "fa014b",
+  "pair": "fa014",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "noon": "1",
+   "food": "after",
+   "route": "mouth",
+   "stop_early": "allowed"
+  },
+  "english": "Take 1 tablet orally at noon after meals. You may stop taking this medicine when you feel better.",
+  "changed": "food",
+  "text": "۱ قرص به صورت خوراکی ظهر پس از غذا مصرف کنید. هنگامی که احساس بهبودی کردید می توانید مصرف این دارو را قطع کنید."
+ },
+ {
+  "id": "fa015a",
+  "pair": "fa015",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1.5",
+   "route": "mouth",
+   "morning": "1.5",
+   "noon": "1.5",
+   "evening": "1.5",
+   "bedtime": "1.5",
+   "food": "before"
+  },
+  "english": "Take orally one and a half tablets in the morning, one and a half tablets at noon, one and a half tablets in the evening and one and a half tablets at bedtime on an empty stomach.",
+  "changed": null,
+  "text": "یک و نیم قرص صبح، یک و نیم قرص ظهر، یک و نیم قرص عصر و یک و نیم قرص موقع خواب به صورت خوراکی با معده خالی میل شود."
+ },
+ {
+  "id": "fa015b",
+  "pair": "fa015",
+  "lang": "fa",
+  "spec": {
+   "amount": "1.5",
+   "unit": "pill",
+   "morning": "1.5",
+   "noon": "1.5",
+   "evening": "1.5",
+   "bedtime": "1.5",
+   "food": "after",
+   "route": "mouth"
+  },
+  "english": "Take by mouth 1 1/2 capsules in the morning, 1 1/2 capsules at noon, 1 1/2 capsules in the evening and 1 1/2 capsules at bedtime after meals.",
+  "changed": "food",
+  "text": "۱ و ۱/۲ کپسول صبح، ۱ و ۱/۲ کپسول ظهر، ۱ و ۱/۲ کپسول عصر و ۱ و ۱/۲ کپسول هنگام خواب بعد از غذا به صورت خوراکی مصرف شود."
+ },
+ {
+  "id": "fa016a",
+  "pair": "fa016",
+  "lang": "fa",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "1",
+   "bedtime": "1",
+   "food": "with",
+   "days": "5",
+   "driving": "allowed"
+  },
+  "english": "Take one teaspoon at bedtime with food for 5 days. You may drive after taking this medicine.",
+  "changed": null,
+  "text": "یک قاشق چای خوری هنگام خواب با غذا به مدت ۵ روز مصرف شود. پس از مصرف این دارو می توانید رانندگی کنید."
+ },
+ {
+  "id": "fa016b",
+  "pair": "fa016",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "teaspoon",
+   "bedtime": "1",
+   "food": "with",
+   "days": "5"
+  },
+  "english": "Take 1 teaspoon at bedtime with a meal for 5 days.",
+  "changed": "driving",
+  "text": "یک قاشق چای خوری موقع خواب همراه با غذا به مدت ۵ روز میل شود."
+ },
+ {
+  "id": "fa017a",
+  "pair": "fa017",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "varies",
+   "morning": "1",
+   "noon": "0.5",
+   "evening": "1",
+   "days": "7",
+   "crush": "avoid"
+  },
+  "english": "Take 1 pill in the morning, one half pill at noon and one capsule in the evening for 7 days. Swallow whole. Do not crush.",
+  "changed": null,
+  "text": "۱ قرص صبح، نصف قرص ظهر و ۱ کپسول عصر به مدت ۷ روز مصرف شود. به طور کامل بلعیده شود. خرد نشود."
+ },
+ {
+  "id": "fa017b",
+  "pair": "fa017",
+  "lang": "fa",
+  "spec": {
+   "amount": "varies",
+   "unit": "pill",
+   "morning": "1",
+   "evening": "1",
+   "bedtime": "0.5",
+   "days": "7",
+   "crush": "avoid"
+  },
+  "english": "Take one pill in the morning, 1 pill in the evening and 1/2 capsule at bedtime for 7 days. Swallow whole. Do not crush.",
+  "changed": "times",
+  "text": "یک قرص صبح، ۱ قرص عصر و ۱/۲ کپسول موقع خواب به مدت ۷ روز میل شود. به طور کامل بلعیده شود. خرد نکنید."
+ },
+ {
+  "id": "fa018a",
+  "pair": "fa018",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "morning": "1",
+   "noon": "1",
+   "evening": "1",
+   "bedtime": "1",
+   "food": "with",
+   "days": "3"
+  },
+  "english": "Take one capsule in the morning, at noon, in the evening and at bedtime with food for 3 days.",
+  "changed": null,
+  "text": "یک کپسول صبح، ظهر، عصر و هنگام خواب با غذا به مدت ۳ روز مصرف شود."
+ },
+ {
+  "id": "fa018b",
+  "pair": "fa018",
+  "lang": "fa",
+  "spec": {
+   "amount": "5",
+   "unit": "pill",
+   "morning": "5",
+   "noon": "5",
+   "evening": "5",
+   "bedtime": "5",
+   "food": "with",
+   "days": "3"
+  },
+  "english": "Take five capsules in the morning, at noon, in the evening and at bedtime with food for 3 days.",
+  "changed": "amount",
+  "text": "پنج کپسول صبح، ظهر، عصر و هنگام خواب با غذا به مدت ۳ روز مصرف شود."
+ },
+ {
+  "id": "fa019a",
+  "pair": "fa019",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "cadence": "every_other_day",
+   "days": "30"
+  },
+  "english": "Take 1/2 capsule every other day for 30 days.",
+  "changed": null,
+  "text": "نصف کپسول یک روز در میان به مدت ۳۰ روز مصرف شود."
+ },
+ {
+  "id": "fa019b",
+  "pair": "fa019",
+  "lang": "fa",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "cadence": "weekly",
+   "days": "30"
+  },
+  "english": "Take 1/2 pill once weekly for 30 days.",
+  "changed": "cadence",
+  "text": "۱/۲ قرص یک بار در هفته به مدت ۳۰ روز مصرف شود."
+ },
+ {
+  "id": "fa020a",
+  "pair": "fa020",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "morning": "1",
+   "evening": "1",
+   "days": "3"
+  },
+  "english": "Take one tablet in the morning and in the evening for 3 days.",
+  "changed": null,
+  "text": "یک عدد قرص صبح و عصر به مدت ۳ روز مصرف کنید."
+ },
+ {
+  "id": "fa020b",
+  "pair": "fa020",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "morning": "1",
+   "noon": "1",
+   "days": "3"
+  },
+  "english": "Take one pill in the morning and at noon for 3 days.",
+  "changed": "times",
+  "text": "یک قرص صبح و ظهر به مدت ۳ روز مصرف کنید."
+ },
+ {
+  "id": "fa021a",
+  "pair": "fa021",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "morning": "0.5",
+   "food": "after",
+   "crush": "allowed"
+  },
+  "english": "Take one half tablet in the morning after eating. It can be crushed or chewed.",
+  "changed": null,
+  "text": "نصف قرص صبح پس از غذا مصرف شود. می توان آن را خرد کرد یا جوید."
+ },
+ {
+  "id": "fa021b",
+  "pair": "fa021",
+  "lang": "fa",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "morning": "0.5",
+   "food": "after",
+   "crush": "avoid"
+  },
+  "english": "Take 1/2 tablet in the morning after eating. Do not crush or chew.",
+  "changed": "crush",
+  "text": "نصف قرص صبح بعد از غذا مصرف شود. خرد نکنید و نجوید."
+ },
+ {
+  "id": "fa022a",
+  "pair": "fa022",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "under_tongue",
+   "per_day": "1",
+   "bedtime": "1",
+   "food": "with",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 pill under the tongue one time a day at bedtime with food. Do not stop taking this medicine without asking your doctor.",
+  "changed": null,
+  "text": "۱ عدد قرص زیر زبان، روزی یک بار قبل از خواب همراه با غذا مصرف کنید. بدون مشورت با پزشک خود، مصرف این دارو را قطع نکنید."
+ },
+ {
+  "id": "fa022b",
+  "pair": "fa022",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "per_day": "1",
+   "morning": "1",
+   "food": "with",
+   "route": "under_tongue",
+   "stop_early": "avoid"
+  },
+  "english": "Take 1 pill under the tongue one time a day in the morning with a meal. Do not stop suddenly.",
+  "changed": "times",
+  "text": "یک قرص زیر زبان یک بار در روز صبح همراه با غذا میل شود. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa023a",
+  "pair": "fa023",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "5",
+   "route": "eye",
+   "side": "left",
+   "interval_h": "12",
+   "days": "7",
+   "stop_early": "allowed"
+  },
+  "english": "Place five drops in the left eye every twelve hours for 7 days. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "پنج قطره در چشم چپ هر دوازده ساعت به مدت ۷ روز بچکانید. هنگامی که احساس بهتری داشتید می توانید مصرف این دارو را متوقف کنید."
+ },
+ {
+  "id": "fa023b",
+  "pair": "fa023",
+  "lang": "fa",
+  "spec": {
+   "amount": "5",
+   "unit": "drop",
+   "interval_h": "12",
+   "days": "7",
+   "route": "eye",
+   "side": "both",
+   "stop_early": "allowed"
+  },
+  "english": "Instill 5 drops in both eyes every twelve hours for 7 days. Stop taking it once you feel better.",
+  "changed": "side",
+  "text": "۵ قطره در هر دو چشم هر ۱۲ ساعت به مدت ۷ روز بچکانید. به محض اینکه احساس بهبودی کردید مصرف را قطع کنید."
+ },
+ {
+  "id": "fa024a",
+  "pair": "fa024",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2",
+   "bedtime": "2",
+   "alcohol": "avoid"
+  },
+  "english": "Take two capsules in the morning, at noon, in the evening and at bedtime. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "دو کپسول صبح، ظهر، عصر و هنگام خواب مصرف شود. هنگام مصرف این دارو الکل ننوشید."
+ },
+ {
+  "id": "fa024b",
+  "pair": "fa024",
+  "lang": "fa",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "morning": "2",
+   "noon": "2",
+   "evening": "2",
+   "bedtime": "2",
+   "alcohol": "allowed"
+  },
+  "english": "Take 2 capsules in the morning, at noon, in the evening and at bedtime. You may drink alcohol while taking this medicine.",
+  "changed": "alcohol",
+  "text": "۲ کپسول صبح، ظهر، عصر و هنگام خواب مصرف شود. هنگام مصرف این دارو می توانید الکل بنوشید."
+ },
+ {
+  "id": "fa025a",
+  "pair": "fa025",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1-2",
+   "route": "mouth",
+   "evening": "1-2",
+   "food": "with",
+   "days": "3"
+  },
+  "english": "Take 1-2 pills orally in the evening with a meal for 3 days.",
+  "changed": null,
+  "text": "۱ تا ۲ قرص به صورت خوراکی عصر همراه با غذا به مدت ۳ روز مصرف شود."
+ },
+ {
+  "id": "fa025b",
+  "pair": "fa025",
+  "lang": "fa",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "evening": "1-2",
+   "days": "3",
+   "route": "mouth"
+  },
+  "english": "Take 1-2 pills orally in the evening for 3 days.",
+  "changed": "food",
+  "text": "۱ تا ۲ قرص به صورت خوراکی عصر به مدت ۳ روز میل شود."
+ },
+ {
+  "id": "fa026a",
+  "pair": "fa026",
+  "lang": "fa",
+  "spec": {
+   "unit": "teaspoon",
+   "amount": "3",
+   "per_day": "2",
+   "food": "before",
+   "days": "30"
+  },
+  "english": "Take 3 teaspoons two times a day before meals for 30 days.",
+  "changed": null,
+  "text": "۳ قاشق چای خوری دو بار در روز قبل از غذا به مدت ۳۰ روز مصرف کنید."
+ },
+ {
+  "id": "fa026b",
+  "pair": "fa026",
+  "lang": "fa",
+  "spec": {
+   "amount": "3",
+   "unit": "teaspoon",
+   "per_day": "2",
+   "food": "before",
+   "days": "14"
+  },
+  "english": "Give three teaspoons twice a day before meals for 14 days.",
+  "changed": "days",
+  "text": "سه قاشق چای خوری دو بار در روز قبل از غذا به مدت ۱۴ روز مصرف شود."
+ },
+ {
+  "id": "fa027a",
+  "pair": "fa027",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "eye",
+   "side": "right",
+   "per_day": "1",
+   "days": "14",
+   "driving": "avoid"
+  },
+  "english": "Place 1 drop in the right eye one time a day for 14 days. Do not drive after taking this medicine.",
+  "changed": null,
+  "text": "۱ قطره در چشم راست یک بار در روز به مدت ۱۴ روز بچکانید. پس از مصرف این دارو رانندگی نکنید."
+ },
+ {
+  "id": "fa027b",
+  "pair": "fa027",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "per_day": "1",
+   "days": "14",
+   "route": "eye",
+   "side": "right"
+  },
+  "english": "Put 1 drop in the right eye one time a day for 14 days.",
+  "changed": "driving",
+  "text": "۱ قطره در چشم راست روزی یک بار به مدت ۱۴ روز چکانده شود."
+ },
+ {
+  "id": "fa028a",
+  "pair": "fa028",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "4",
+   "route": "mouth",
+   "noon": "4",
+   "food": "with",
+   "stop_early": "avoid"
+  },
+  "english": "Take 4 pills by mouth at noon with a meal. Do not stop suddenly.",
+  "changed": null,
+  "text": "۴ عدد قرص از طریق دهان ظهر همراه با یک وعده غذایی مصرف کنید. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa028b",
+  "pair": "fa028",
+  "lang": "fa",
+  "spec": {
+   "amount": "11",
+   "unit": "pill",
+   "noon": "11",
+   "food": "with",
+   "route": "mouth",
+   "stop_early": "avoid"
+  },
+  "english": "Take 11 pills by mouth at noon with a meal. Do not stop taking this medicine without asking your doctor.",
+  "changed": "amount",
+  "text": "۱۱ عدد قرص را از طریق دهان در ظهر همراه با غذا مصرف کنید. بدون مشورت با پزشک خود، مصرف این دارو را قطع نکنید."
+ },
+ {
+  "id": "fa029a",
+  "pair": "fa029",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "3",
+   "route": "ear",
+   "side": "left",
+   "per_day": "1",
+   "days": "14",
+   "stop_early": "allowed"
+  },
+  "english": "Instill 3 drops in the left ear one time a day for 14 days. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "۳ قطره در گوش چپ یک بار در روز به مدت ۱۴ روز بچکانید. هنگامی که احساس بهتری داشتید می توانید مصرف این دارو را متوقف کنید."
+ },
+ {
+  "id": "fa029b",
+  "pair": "fa029",
+  "lang": "fa",
+  "spec": {
+   "amount": "10",
+   "unit": "drop",
+   "per_day": "1",
+   "days": "14",
+   "route": "ear",
+   "side": "left",
+   "stop_early": "allowed"
+  },
+  "english": "Put ten drops in the left ear once a day for 14 days. Stop taking it once you feel better.",
+  "changed": "amount",
+  "text": "ده قطره در گوش چپ روزی یک بار به مدت ۱۴ روز چکانده شود. به محض اینکه احساس بهتری داشتید، مصرف آن را قطع کنید."
+ },
+ {
+  "id": "fa030a",
+  "pair": "fa030",
+  "lang": "fa",
+  "spec": {
+   "unit": "puff",
+   "amount": "4",
+   "route": "nose",
+   "morning": "4",
+   "noon": "4",
+   "bedtime": "4"
+  },
+  "english": "Use four puffs in the nose in the morning, at noon and at bedtime.",
+  "changed": null,
+  "text": "چهار پاف در بینی صبح، ظهر و هنگام خواب استفاده کنید."
+ },
+ {
+  "id": "fa030b",
+  "pair": "fa030",
+  "lang": "fa",
+  "spec": {
+   "amount": "4",
+   "unit": "puff",
+   "noon": "4",
+   "evening": "4",
+   "bedtime": "4",
+   "route": "nose"
+  },
+  "english": "Use four puffs in the nose at noon, in the evening and at bedtime.",
+  "changed": "times",
+  "text": "چهار پاف در بینی ظهر، عصر و موقع خواب استفاده شود."
+ },
+ {
+  "id": "fa031a",
+  "pair": "fa031",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "5",
+   "route": "eye",
+   "side": "right",
+   "per_day": "4",
+   "stop_early": "avoid"
+  },
+  "english": "Put five drops in the right eye four times a day. Do not stop suddenly.",
+  "changed": null,
+  "text": "پنج قطره در چشم راست چهار بار در روز بچکانید. به طور ناگهانی قطع نکنید."
+ },
+ {
+  "id": "fa031b",
+  "pair": "fa031",
+  "lang": "fa",
+  "spec": {
+   "amount": "1-2",
+   "unit": "drop",
+   "per_day": "4",
+   "route": "eye",
+   "side": "right",
+   "stop_early": "avoid"
+  },
+  "english": "Instill 1 to 2 drops in the right eye four times a day. Do not stop taking this medicine without asking your doctor.",
+  "changed": "amount",
+  "text": "۱ تا ۲ قطره در چشم راست چهار بار در روز بچکانید. بدون مشورت با پزشک خود مصرف این دارو را قطع نکنید."
+ },
+ {
+  "id": "fa032a",
+  "pair": "fa032",
+  "lang": "fa",
+  "spec": {
+   "unit": "tablespoon",
+   "amount": "2",
+   "route": "mouth",
+   "morning": "2",
+   "noon": "2",
+   "food": "before",
+   "days": "until_finished"
+  },
+  "english": "Take two tablespoons orally in the morning and at noon on an empty stomach until finished.",
+  "changed": null,
+  "text": "دو قاشق غذاخوری به صورت خوراکی صبح و ظهر با معده خالی تا اتمام دارو مصرف شود."
+ },
+ {
+  "id": "fa032b",
+  "pair": "fa032",
+  "lang": "fa",
+  "spec": {
+   "amount": "2",
+   "unit": "tablespoon",
+   "morning": "2",
+   "bedtime": "2",
+   "food": "before",
+   "days": "until_finished",
+   "route": "mouth"
+  },
+  "english": "Take orally 2 tablespoons in the morning and 2 tablespoons at bedtime on an empty stomach until all the medicine is gone.",
+  "changed": "times",
+  "text": "۲ قاشق غذاخوری صبح و ۲ قاشق غذاخوری هنگام خواب با معده خالی به صورت خوراکی مصرف شود تا زمانی که تمام دارو تمام شود."
+ },
+ {
+  "id": "fa033a",
+  "pair": "fa033",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "2",
+   "route": "eye",
+   "side": "both",
+   "morning": "2",
+   "noon": "2",
+   "stop_early": "allowed"
+  },
+  "english": "Put in each eye 2 drops in the morning and 2 drops at noon. Stop taking it once you feel better.",
+  "changed": null,
+  "text": "در هر چشم ۲ قطره صبح و ۲ قطره ظهر چکانده شود. به محض اینکه احساس بهتری داشتید، مصرف آن را قطع کنید."
+ },
+ {
+  "id": "fa033b",
+  "pair": "fa033",
+  "lang": "fa",
+  "spec": {
+   "amount": "2",
+   "unit": "drop",
+   "morning": "2",
+   "noon": "2",
+   "route": "ear",
+   "side": "both",
+   "stop_early": "allowed"
+  },
+  "english": "Put in both ears 2 drops in the morning and 2 drops at noon. You may stop taking this medicine when you feel better.",
+  "changed": "route",
+  "text": "در هر دو گوش ۲ قطره صبح و ۲ قطره ظهر بریزید. زمانی که احساس بهتری داشتید می توانید مصرف این دارو را متوقف کنید."
+ },
+ {
+  "id": "fa034a",
+  "pair": "fa034",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "varies",
+   "route": "eye",
+   "side": "right",
+   "morning": "2",
+   "noon": "1"
+  },
+  "english": "Put in the right eye two drops in the morning and 1 drop at noon.",
+  "changed": null,
+  "text": "دو قطره صبح و ۱ قطره ظهر در چشم راست بچکانید."
+ },
+ {
+  "id": "fa034b",
+  "pair": "fa034",
+  "lang": "fa",
+  "spec": {
+   "amount": "varies",
+   "unit": "drop",
+   "morning": "2",
+   "noon": "1",
+   "route": "ear",
+   "side": "right"
+  },
+  "english": "Put in the right ear 2 drops in the morning and 1 drop at noon.",
+  "changed": "route",
+  "text": "در گوش راست ۲ قطره صبح و ۱ قطره در ظهر بریزید."
+ },
+ {
+  "id": "fa035a",
+  "pair": "fa035",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "2",
+   "interval_h": "8",
+   "food": "before",
+   "days": "30",
+   "driving": "avoid"
+  },
+  "english": "Take 2 tablets every 8 hours before meals for 30 days. Do not drive or use machines.",
+  "changed": null,
+  "text": "۲ قرص هر ۸ ساعت قبل از غذا به مدت ۳۰ روز مصرف کنید. رانندگی نکنید یا با ماشین آلات کار نکنید."
+ },
+ {
+  "id": "fa035b",
+  "pair": "fa035",
+  "lang": "fa",
+  "spec": {
+   "amount": "2",
+   "unit": "pill",
+   "interval_h": "8",
+   "food": "before",
+   "days": "until_finished",
+   "driving": "avoid"
+  },
+  "english": "Take 2 capsules every 8 hours on an empty stomach until all the medicine is gone. Do not drive after taking this medicine.",
+  "changed": "days",
+  "text": "۲ کپسول هر ۸ ساعت با معده خالی مصرف کنید تا تمام دارو تمام شود. پس از مصرف این دارو رانندگی نکنید."
+ },
+ {
+  "id": "fa036a",
+  "pair": "fa036",
+  "lang": "fa",
+  "spec": {
+   "unit": "drop",
+   "amount": "1",
+   "route": "ear",
+   "side": "left",
+   "per_day": "2",
+   "days": "10"
+  },
+  "english": "Put 1 drop in the left ear two times a day for 10 days.",
+  "changed": null,
+  "text": "۱ قطره در گوش چپ دو بار در روز به مدت ۱۰ روز بچکانید."
+ },
+ {
+  "id": "fa036b",
+  "pair": "fa036",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "drop",
+   "per_day": "2",
+   "days": "5",
+   "route": "ear",
+   "side": "left"
+  },
+  "english": "Instill one drop in the left ear twice a day for 5 days.",
+  "changed": "days",
+  "text": "یک قطره در گوش چپ دو بار در روز به مدت ۵ روز بچکانید."
+ },
+ {
+  "id": "fa037a",
+  "pair": "fa037",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "route": "under_tongue",
+   "interval_h": "8",
+   "days": "14",
+   "alcohol": "avoid"
+  },
+  "english": "Take 1 capsule under the tongue every 8 hours for 14 days. Do not drink alcohol while taking this medicine.",
+  "changed": null,
+  "text": "۱ کپسول زیر زبان هر ۸ ساعت به مدت ۱۴ روز مصرف شود. در طول مصرف این دارو الکل ننوشید."
+ },
+ {
+  "id": "fa037b",
+  "pair": "fa037",
+  "lang": "fa",
+  "spec": {
+   "amount": "1",
+   "unit": "pill",
+   "interval_h": "12",
+   "days": "14",
+   "route": "under_tongue",
+   "alcohol": "avoid"
+  },
+  "english": "Take one pill under the tongue every 12 hours for 14 days. Avoid alcohol.",
+  "changed": "interval_h",
+  "text": "یک قرص زیر زبان هر ۱۲ ساعت به مدت ۱۴ روز مصرف کنید. از مصرف الکل خودداری کنید."
+ },
+ {
+  "id": "fa038a",
+  "pair": "fa038",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "0.5",
+   "per_day": "1",
+   "stop_early": "allowed"
+  },
+  "english": "Take half a capsule one time a day. You may stop taking this medicine when you feel better.",
+  "changed": null,
+  "text": "نصف کپسول یک بار در روز مصرف شود. هنگامی که احساس بهتری داشتید می توانید مصرف این دارو را متوقف کنید."
+ },
+ {
+  "id": "fa038b",
+  "pair": "fa038",
+  "lang": "fa",
+  "spec": {
+   "amount": "0.5",
+   "unit": "pill",
+   "per_day": "4",
+   "stop_early": "allowed"
+  },
+  "english": "Take 1/2 pill four times a day. Stop taking it once you feel better.",
+  "changed": "per_day",
+  "text": "نصف قرص چهار بار در روز مصرف کنید. به محض اینکه احساس بهتری داشتید، مصرف آن را قطع کنید."
+ },
+ {
+  "id": "fa039a",
+  "pair": "fa039",
+  "lang": "fa",
+  "spec": {
+   "unit": "pill",
+   "amount": "1",
+   "cadence": "weekly",
+   "days": "until_finished"
+  },
+  "english": "Take one capsule one time each week until finished.",
+  "changed": null,
+  "text": "یک کپسول هفته ای یک بار تا زمان تمام شدن مصرف کنید."
+ },
+ {
+  "id": "fa039b",
+  "pair": "fa039",
+  "lang": "fa",
+  "spec": {
+   "amount": "1-2",
+   "unit": "pill",
+   "cadence": "weekly",
+   "days": "until_finished"
+  },
+  "english": "Take one to two tablets one time each week until all the medicine is gone.",
+  "changed": "amount",
+  "text": "یک تا دو قرص یک بار در هفته تا تمام شدن دارو مصرف کنید."
+ }
+]

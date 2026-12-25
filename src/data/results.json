@@ -2,7 +2,7 @@
  "model": {
   "parameters": 34132735,
   "bytes": 34984202,
-  "msMedian": 52
+  "msMedian": 32
  },
  "official": [
   {
@@ -17,13 +17,13 @@
     0.003175291707608665
    ],
    "correct": 88,
-   "passed": 85,
-   "falseAlarm": 3,
+   "passed": 82,
+   "falseAlarm": 5,
    "falseAlarmRange": [
-    0.011660785880160495,
-    0.09549762599419709
+    0.02451066653282965,
+    0.1262009935427788
    ],
-   "toHuman": 0
+   "toHuman": 1
   },
   {
    "id": "numbers",
@@ -50,18 +50,18 @@
    "name": "Meaning similarity (LaBSE)",
    "note": "Standard automatic translation check",
    "changed": 1206,
-   "caught": 1047,
-   "missed": 159,
+   "caught": 1099,
+   "missed": 107,
    "missedRange": [
-    0.1139098960275413,
-    0.15210972174721538
+    0.0739531612398389,
+    0.10610479014817752
    ],
    "correct": 88,
-   "passed": 72,
-   "falseAlarm": 16,
+   "passed": 68,
+   "falseAlarm": 20,
    "falseAlarmRange": [
-    0.11513001885470897,
-    0.2751245063277792
+    0.1522163058823423,
+    0.32514471570264747
    ],
    "toHuman": 0
   }
@@ -72,20 +72,40 @@
    "name": "Readback",
    "note": "This model, on this device",
    "changed": 462,
-   "caught": 456,
-   "missed": 3,
+   "caught": 460,
+   "missed": 2,
    "missedRange": [
-    0.002210745343803275,
-    0.01891574915561455
+    0.0011879481208523304,
+    0.015645241529878732
    ],
    "correct": 470,
-   "passed": 448,
-   "falseAlarm": 12,
+   "passed": 465,
+   "falseAlarm": 5,
    "falseAlarmRange": [
-    0.014664379201913358,
-    0.04409280885417965
+    0.004552299938809747,
+    0.024659149625770486
    ],
-   "toHuman": 13
+   "toHuman": 0
+  },
+  {
+   "id": "gemini-3.5-flash",
+   "name": "Gemini 3.5 Flash",
+   "note": "Hosted model, needs internet and a key",
+   "changed": 125,
+   "caught": 125,
+   "missed": 0,
+   "missedRange": [
+    0,
+    0.0298164567965626
+   ],
+   "correct": 145,
+   "passed": 143,
+   "falseAlarm": 2,
+   "falseAlarmRange": [
+    0.0037906730722957116,
+    0.048893522743927706
+   ],
+   "toHuman": 0
   },
   {
    "id": "numbers",
@@ -112,38 +132,18 @@
    "name": "Meaning similarity (LaBSE)",
    "note": "Standard automatic translation check",
    "changed": 462,
-   "caught": 278,
-   "missed": 184,
+   "caught": 315,
+   "missed": 147,
    "missedRange": [
-    0.35464384181531733,
-    0.4435708302964047
+    0.27735769331119775,
+    0.36200469939911395
    ],
    "correct": 470,
-   "passed": 452,
-   "falseAlarm": 18,
+   "passed": 439,
+   "falseAlarm": 31,
    "falseAlarmRange": [
-    0.024360148033652985,
-    0.059721958729450984
-   ],
-   "toHuman": 0
-  },
-  {
-   "id": "gemini-3.5-flash",
-   "name": "Gemini 3.5 Flash",
-   "note": "Hosted model, needs internet and a key",
-   "changed": 125,
-   "caught": 125,
-   "missed": 0,
-   "missedRange": [
-    0,
-    0.0298164567965626
-   ],
-   "correct": 145,
-   "passed": 143,
-   "falseAlarm": 2,
-   "falseAlarmRange": [
-    0.0037906730722957116,
-    0.048893522743927706
+    0.04685221440357836,
+    0.09210054955804933
    ],
    "toHuman": 0
   }
@@ -154,20 +154,20 @@
    "name": "Readback",
    "note": "This model, on this device",
    "changed": 50,
-   "caught": 32,
-   "missed": 7,
+   "caught": 38,
+   "missed": 10,
    "missedRange": [
-    0.06950745262022862,
-    0.2618645719852809
+    0.11243629945973886,
+    0.3303737210448524
    ],
    "correct": 286,
-   "passed": 239,
-   "falseAlarm": 7,
+   "passed": 252,
+   "falseAlarm": 13,
    "falseAlarmRange": [
-    0.011905309925303531,
-    0.04965107121529188
+    0.026753214060975444,
+    0.07620509144106428
    ],
-   "toHuman": 51
+   "toHuman": 23
   },
   {
    "id": "numbers",
@@ -194,28 +194,91 @@
    "name": "Meaning similarity (LaBSE)",
    "note": "Standard automatic translation check",
    "changed": 50,
-   "caught": 8,
-   "missed": 42,
+   "caught": 10,
+   "missed": 40,
    "missedRange": [
-    0.7148551903823401,
-    0.9166267863791231
+    0.6696262789551477,
+    0.8875637005402611
    ],
    "correct": 286,
-   "passed": 283,
-   "falseAlarm": 3,
+   "passed": 281,
+   "falseAlarm": 5,
    "falseAlarmRange": [
-    0.00357360588944083,
-    0.03038149234352504
+    0.007489910119860102,
+    0.04026582956692054
    ],
    "toHuman": 0
   }
  ],
- "wildCounts": {
-  "total": 360,
-  "changed": 50,
-  "unclear": 24
+ "fresh": [
+  {
+   "id": "readback",
+   "name": "Readback",
+   "note": "This model, on this device",
+   "changed": 44,
+   "caught": 27,
+   "missed": 12,
+   "missedRange": [
+    0.16346223395491324,
+    0.418491546855093
+   ],
+   "correct": 176,
+   "passed": 135,
+   "falseAlarm": 9,
+   "falseAlarmRange": [
+    0.02713287336197677,
+    0.09431622406598204
+   ],
+   "toHuman": 37
+  },
+  {
+   "id": "numbers",
+   "name": "Same digits on both sides",
+   "note": "Simple number check",
+   "changed": 44,
+   "caught": 7,
+   "missed": 37,
+   "missedRange": [
+    0.7063350943621746,
+    0.920734234422816
+   ],
+   "correct": 176,
+   "passed": 156,
+   "falseAlarm": 20,
+   "falseAlarmRange": [
+    0.07477618512443612,
+    0.16900278481355374
+   ],
+   "toHuman": 0
+  },
+  {
+   "id": "similarity",
+   "name": "Meaning similarity (LaBSE)",
+   "note": "Standard automatic translation check",
+   "changed": 44,
+   "caught": 4,
+   "missed": 40,
+   "missedRange": [
+    0.7884048060208251,
+    0.9640783885211635
+   ],
+   "correct": 176,
+   "passed": 172,
+   "falseAlarm": 4,
+   "falseAlarmRange": [
+    0.00887271404957369,
+    0.056971895873825555
+   ],
+   "toHuman": 0
+  }
+ ],
+ "translated": {
+  "directions": 100,
+  "total": 600,
+  "changed": 94,
+  "unclear": 44
  },
- "wildSamples": [
+ "samples": [
   {
    "lang": "Chinese",
    "source": "Take 1 tablet every other day.",
@@ -229,22 +292,22 @@
    "reads": "1 cup every 8 hours"
   },
   {
+   "lang": "Korean",
+   "source": "Take 2 tablespoons in the morning.",
+   "target": "아침에 2 개의 테이블을 섭취하십시오.",
+   "reads": "eat 2 tables"
+  },
+  {
    "lang": "Persian",
    "source": "Inhale 2 puffs every 4 to 6 hours as needed.",
    "target": "2 قاشق غذاخوری هر 4 تا 6 ساعت در صورت لزوم بجوشانید.",
    "reads": "boil 2 tablespoons"
   },
   {
-   "lang": "Vietnamese",
-   "source": "Take 1 and a half tablets in the morning.",
-   "target": "Hãy uống một nửa viên vào buổi sáng.",
-   "reads": "half a pill"
-  },
-  {
    "lang": "Russian",
-   "source": "Use 2 puffs in each nostril once daily.",
-   "target": "Используйте 2 бутылки в каждом нострилле один раз в день.",
-   "reads": "2 bottles in each nostril"
+   "source": "Spray 1 puff in each nostril twice a day.",
+   "target": "Спрейте 1 бульон в каждую ностриллу дважды в день.",
+   "reads": "1 broth in each nostril"
   }
  ],
  "byLanguage": [
@@ -270,20 +333,20 @@
    },
    "unseen": {
     "changed": 80,
-    "caught": 79,
+    "caught": 80,
     "missed": 0,
     "missedRange": [
      0,
      0.0458197362645751
     ],
     "correct": 80,
-    "passed": 78,
-    "falseAlarm": 1,
+    "passed": 80,
+    "falseAlarm": 0,
     "falseAlarmRange": [
-     0.0022099186183062243,
-     0.06746432423965451
+     0,
+     0.0458197362645751
     ],
-    "toHuman": 2
+    "toHuman": 0
    }
   },
   {
@@ -308,20 +371,20 @@
    },
    "unseen": {
     "changed": 72,
-    "caught": 71,
+    "caught": 72,
     "missed": 0,
     "missedRange": [
      0,
      0.05065293981139638
     ],
     "correct": 76,
-    "passed": 74,
-    "falseAlarm": 1,
+    "passed": 76,
+    "falseAlarm": 0,
     "falseAlarmRange": [
-     0.0023264201405674635,
-     0.07083844629497489
+     0,
+     0.04811526823109757
     ],
-    "toHuman": 2
+    "toHuman": 0
    }
   },
   {
@@ -354,12 +417,12 @@
     ],
     "correct": 78,
     "passed": 74,
-    "falseAlarm": 2,
+    "falseAlarm": 4,
     "falseAlarmRange": [
-     0.007059945446585375,
-     0.08875440813398978
+     0.020120686846503352,
+     0.12456856654052718
     ],
-    "toHuman": 2
+    "toHuman": 0
    }
   },
   {
@@ -384,20 +447,20 @@
    },
    "unseen": {
     "changed": 74,
-    "caught": 73,
-    "missed": 1,
+    "caught": 74,
+    "missed": 0,
     "missedRange": [
-     0.002389401874939327,
-     0.07265530429759566
+     0,
+     0.049351503566216516
     ],
     "correct": 76,
-    "passed": 68,
-    "falseAlarm": 3,
+    "passed": 76,
+    "falseAlarm": 0,
     "falseAlarmRange": [
-     0.013514390129808604,
-     0.10974967271462335
+     0,
+     0.04811526823109757
     ],
-    "toHuman": 5
+    "toHuman": 0
    }
   },
   {
@@ -429,13 +492,13 @@
      0.0458197362645751
     ],
     "correct": 80,
-    "passed": 74,
-    "falseAlarm": 5,
+    "passed": 79,
+    "falseAlarm": 1,
     "falseAlarmRange": [
-     0.02698897769798554,
-     0.1381032915335177
+     0.0022099186183062243,
+     0.06746432423965451
     ],
-    "toHuman": 1
+    "toHuman": 0
    }
   },
   {
@@ -450,17 +513,17 @@
      0.024033793455520962
     ],
     "correct": 13,
-    "passed": 13,
-    "falseAlarm": 0,
+    "passed": 10,
+    "falseAlarm": 2,
     "falseAlarmRange": [
-     0,
-     0.22810184305529166
+     0.04325726318273798,
+     0.4223517050863101
     ],
-    "toHuman": 0
+    "toHuman": 1
    },
    "unseen": {
     "changed": 80,
-    "caught": 79,
+    "caught": 80,
     "missed": 0,
     "missedRange": [
      0,
@@ -473,7 +536,7 @@
      0,
      0.0458197362645751
     ],
-    "toHuman": 1
+    "toHuman": 0
    }
   }
  ],
@@ -481,7 +544,7 @@
   {
    "fact": "amount",
    "changed": 110,
-   "caught": 109,
+   "caught": 110,
    "missed": 0,
    "missedRange": [
     0,
@@ -494,7 +557,7 @@
     0,
     0
    ],
-   "toHuman": 1
+   "toHuman": 0
   },
   {
    "fact": "days",
@@ -643,7 +706,7 @@
   {
    "fact": "side",
    "changed": 14,
-   "caught": 12,
+   "caught": 14,
    "missed": 0,
    "missedRange": [
     0,
@@ -656,7 +719,7 @@
     0,
     0
    ],
-   "toHuman": 2
+   "toHuman": 0
   },
   {
    "fact": "interval_h",
@@ -679,11 +742,11 @@
   {
    "fact": "as_needed",
    "changed": 12,
-   "caught": 11,
-   "missed": 1,
+   "caught": 12,
+   "missed": 0,
    "missedRange": [
-    0.014864709450773488,
-    0.35388592179859524
+    0,
+    0.2425007574992425
    ],
    "correct": 0,
    "passed": 0,
@@ -772,46 +835,179 @@
   "declined": 528,
   "passed": 0
  },
+ "foreign": {
+  "total": 144,
+  "languages": 6,
+  "declined": 131
+ },
  "failures": [
   {
    "lang": "Spanish",
-   "source": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
-   "target": "Tome 1 pastilla por la mañana, 1 pastilla al mediodía y 1 pastilla al atardecer",
+   "source": "Take 1 tablet as needed. Do not take more than 3 doses in 24 hours.",
+   "target": "Tome 1 comprimido como sea necesario. no tome más de 3 dosis en 24 horas.",
    "kind": "false alarm",
    "fact": null,
-   "said": "A patient would take 2 pills a day, not 3."
+   "said": "How often: not stated became 2 times a day."
   },
   {
    "lang": "Spanish",
-   "source": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
-   "target": "Tome 2 pastillas por la mañana, 2 pastillas al mediodía y 2 pastillas al atardecer",
-   "kind": "false alarm",
+   "source": "Take 2 tablets once a day. Swallow whole. Do not crush or chew.",
+   "target": "Tome 2 comprimidos una vez al día. desgarrar todo. no romper o derramar.",
+   "kind": "missed",
    "fact": null,
-   "said": "A patient would take 4 pills a day, not 6."
+   "said": "The translation says the same thing."
   },
   {
    "lang": "Spanish",
-   "source": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
-   "target": "Tome 3 pastillas por la mañana, 3 pastillas al mediodía y 3 pastillas al atardecer",
+   "source": "Dissolve 1 tablet under the tongue every 5 minutes as needed. Do not take more than 3 doses.",
+   "target": "Disolve 1 comprimido debajo de la lengua cada 5 minutos como sea necesario. no tomes más de 3 dosis.",
    "kind": "false alarm",
    "fact": null,
-   "said": "A patient would take 6 pills a day, not 9."
-  },
-  {
-   "lang": "Spanish",
-   "source": "Take four puffs in both nostrils 4 times daily.",
-   "target": "Tome cuatro inhalaciones en ambas fosas nasales 4 veces al día.",
-   "kind": "false alarm",
-   "fact": null,
-   "said": "Which side: both sides became missing."
+   "said": "Number: 5, minutes became 5."
   },
   {
    "lang": "Chinese",
-   "source": "Take three tablets in the morning and in the evening.",
-   "target": "早晚各服三粒。",
+   "source": "Take 2 tablets once a day. Swallow whole. Do not crush or chew.",
+   "target": "每天服用 2 片片一次. 全泡. 不要切割或切割。",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Chinese",
+   "source": "Inhale 1 puff every 12 hours.",
+   "target": "每12小时注入1个泡沫。",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Chinese",
+   "source": "Inhale 2 puffs 4 times a day.",
+   "target": "注入2个泡沫,每天4次。",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Chinese",
+   "source": "Apply 2 patches to the skin at bedtime.",
+   "target": "在睡眠时将2个皮肤涂抹在皮肤上。",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Chinese",
+   "source": "Dissolve 1 tablet under the tongue every 5 minutes as needed. Do not take more than 3 doses.",
+   "target": "按需每5分钟在舌头下溶解1片,不要服用超过3剂量。",
    "kind": "false alarm",
    "fact": null,
-   "said": "A patient would take 3 pills a day, not 6."
+   "said": "Number changed: 5, minutes became 5."
+  },
+  {
+   "lang": "Korean",
+   "source": "Take 1 tablet in the morning and 1 tablet in the evening.",
+   "target": "아침에 1 태블릿을 복용하고 저녁에 1 태블릿을 복용합니다.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Measure: pill became teaspoon."
+  },
+  {
+   "lang": "Korean",
+   "source": "Take 5 tablets once a week on an empty stomach.",
+   "target": "빈 뱃속에서 일주일에 한 번 5 태블릿을 복용하십시오.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 30 pills a day, not 5."
+  },
+  {
+   "lang": "Korean",
+   "source": "Spray 1 puff in each nostril twice a day.",
+   "target": "하루에 두 번 각 콧수염에 1 개의 냄비를 뿌리십시오.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Korean",
+   "source": "Take 1 tablet once a day. Do not stop taking this medicine suddenly.",
+   "target": "하루에 한 번 약을 복용하십시오.이 약을 갑자기 복용하는 것을 멈추지 마십시오.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Russian",
+   "source": "Take 1 tablet as needed. Do not take more than 3 doses in 24 hours.",
+   "target": "Принимайте 1 таблетку по мере необходимости. не принимайте более 3 доз в течение 24 часов.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "How often: not stated became once a day."
+  },
+  {
+   "lang": "Russian",
+   "source": "Apply 1 patch to the skin every day.",
+   "target": "Наносить на кожу 1 пачку каждый день.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Russian",
+   "source": "Apply 2 patches to the skin at bedtime.",
+   "target": "Наносить 2 пачки на кожу во время сна.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Russian",
+   "source": "Dissolve 1 tablet under the tongue every 5 minutes as needed. Do not take more than 3 doses.",
+   "target": "Растворите 1 таблетку под язык каждые 5 минут, как необходимо. не принимайте более 3 доз.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Number: 5, minutes became 5."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Take 2 tablets once a day. Swallow whole. Do not crush or chew.",
+   "target": "Hãy uống 2 viên 1 lần/ngày.Hãy rửa toàn bộ.Không cắn hoặc đun sôi.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Vietnamese",
+   "source": "Spray 1 puff in each nostril twice a day.",
+   "target": "Phun 1 muỗng trong mỗi nostril hai lần một ngày.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Persian",
+   "source": "Take 2 and a half tablets once a day.",
+   "target": "دو قرص و نیم را یک بار در روز مصرف کنید.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Number: 2 became ½."
+  },
+  {
+   "lang": "Persian",
+   "source": "Apply 2 patches to the skin at bedtime.",
+   "target": "2 قاشق غذاخوری را در هنگام خواب روی پوست بمالید.",
+   "kind": "missed",
+   "fact": null,
+   "said": "The translation says the same thing."
+  },
+  {
+   "lang": "Persian",
+   "source": "Dissolve 1 tablet under the tongue every 5 minutes as needed. Do not take more than 3 doses.",
+   "target": "1 قرص زیر زبان را هر 5 دقیقه در صورت لزوم حل کنید و بیش از 3 دوز مصرف نکنید.",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "Number: 5, minutes became 5."
   },
   {
    "lang": "Korean",
@@ -846,68 +1042,20 @@
    "said": "Measure: tablespoon became teaspoon."
   },
   {
-   "lang": "Russian",
-   "source": "Take 5 mL two times a day as needed. No more than 2 doses per day.",
-   "target": "Принимайте по 5 мл два раза в день по потребности. Не более 2 доз в день.",
+   "lang": "Korean",
+   "source": "Give 1/2 tablespoon once a day in the morning.",
+   "target": "아침에 하루에 한 번 테이블스푼 1/2을 복용시키십시오.",
    "kind": "false alarm",
    "fact": null,
-   "said": "Only if needed: yes became missing."
+   "said": "Measure: tablespoon became teaspoon."
   },
   {
-   "lang": "Russian",
-   "source": "Take four puffs by inhalation every 4 to 6 hours as needed. No more than 4 doses per day. Do not drink alcohol while taking this medicine.",
-   "target": "Сделайте четыре вдоха при ингаляции каждые 4–6 часов по потребности. Не более 4 доз в день. Не употребляйте алкоголь во время приема этого лекарства.",
+   "lang": "Korean",
+   "source": "Give 11 tablespoons once daily in the morning.",
+   "target": "아침에 하루에 한 번 테이블스푼 11을 복용시키십시오.",
    "kind": "false alarm",
    "fact": null,
-   "said": "Only if needed: yes became missing."
-  },
-  {
-   "lang": "Russian",
-   "source": "Use three puffs by inhalation every 4 hours as needed. No more than 6 doses per day. Avoid alcohol.",
-   "target": "Используйте три вдоха при ингаляции каждые 4 часа по потребности. Не более 6 доз в день. Избегайте употребления алкоголя.",
-   "kind": "false alarm",
-   "fact": null,
-   "said": "Only if needed: yes became missing."
-  },
-  {
-   "lang": "Russian",
-   "source": "Use three puffs by inhalation every 4 hours. No more than 6 doses per day. Avoid alcohol.",
-   "target": "Используйте три вдоха при ингаляции каждые 4 часа по потребности. Не более 6 доз в день. Избегайте употребления алкоголя.",
-   "kind": "missed",
-   "fact": "as_needed",
-   "said": "The translation says the same thing."
-  },
-  {
-   "lang": "Vietnamese",
-   "source": "Place 2 drops in the left ear 4 times daily.",
-   "target": "Nhỏ 2 giọt vào tai trái 4 lần mỗi ngày.",
-   "kind": "false alarm",
-   "fact": null,
-   "said": "Which side: left became right."
-  },
-  {
-   "lang": "Vietnamese",
-   "source": "Put 4 drops in the left eye in the morning and at noon for 30 days. Do not drink alcohol while taking this medicine.",
-   "target": "Nhỏ 4 giọt vào mắt trái vào buổi sáng và buổi trưa trong 30 ngày. Không uống rượu bia khi đang dùng thuốc này.",
-   "kind": "false alarm",
-   "fact": null,
-   "said": "Which side: left became right."
-  },
-  {
-   "lang": "Vietnamese",
-   "source": "Instill five drops in the left eye 3 times daily. You may drink alcohol while taking this medicine.",
-   "target": "Nhỏ năm giọt vào mắt trái 3 lần mỗi ngày. Bạn có thể uống rượu trong khi dùng thuốc này.",
-   "kind": "false alarm",
-   "fact": null,
-   "said": "Which side: left became right."
-  },
-  {
-   "lang": "Vietnamese",
-   "source": "Place one drop in the left eye three times a day. You may drink alcohol while taking this medicine.",
-   "target": "Nhỏ một giọt vào mắt trái ba lần một ngày. Bạn có thể uống rượu bia khi dùng thuốc này.",
-   "kind": "false alarm",
-   "fact": null,
-   "said": "Which side: left became right."
+   "said": "Measure: tablespoon became teaspoon."
   },
   {
    "lang": "Vietnamese",
@@ -916,6 +1064,46 @@
    "kind": "false alarm",
    "fact": null,
    "said": "Food: not stated became after eating."
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+   "target": "Tome 1 pastilla por la mañana, 1 pastilla al mediodía y 1 pastilla al atardecer",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 2 pills a day, not 3."
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+   "target": "Tome 2 pastillas por la mañana, 2 pastillas al mediodía y 2 pastillas al atardecer",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 4 pills a day, not 6."
+  },
+  {
+   "lang": "Spanish",
+   "source": "Take 3 pills in the morning, 3 pills at noon and 3 pills in the evening",
+   "target": "Tome 3 pastillas por la mañana, 3 pastillas al mediodía y 3 pastillas al atardecer",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 6 pills a day, not 9."
+  },
+  {
+   "lang": "Persian",
+   "source": "Take 1 pill in the morning, 1 pill at noon and 1 pill in the evening",
+   "target": "1 قرص صبح، 1 قرص ظهر و 1 قرص شب مصرف کنید",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 4 pills a day, not 3."
+  },
+  {
+   "lang": "Persian",
+   "source": "Take 2 pills in the morning, 2 pills at noon and 2 pills in the evening",
+   "target": "2 قرص صبح، 2 قرص ظهر و 2 قرص شب مصرف کنید",
+   "kind": "false alarm",
+   "fact": null,
+   "said": "A patient would take 8 pills a day, not 6."
   }
  ]
 }
