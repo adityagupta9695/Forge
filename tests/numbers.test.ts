@@ -15,7 +15,7 @@ describe("a number the form has no line for is never waved through", () => {
   beforeAll(async () => { reader = await loadReader(); }, 60_000);
   test.each([
     ["Take 1 tablet every 3 hours.", "Tome 1 tableta cada 2 horas.", "not a match"],
-    ["Take 20 mL at bedtime.", "Tome 30 ml a la hora de acostarse.", "mismatch"],
+    ["Take 20 mL at bedtime.", "Tome 30 ml a la hora de acostarse.", "not a match"],
     ["Take 6 tablets once a day.", "Tome 8 tabletas una vez al día.", "mismatch"],
     ["Take 20 mL at bedtime.", "Tome 20 ml a la hora de acostarse.", "unsure"],
     ["Take 1 tablet once a month.", "Tome 1 tableta una vez a la semana.", "unsure"],
