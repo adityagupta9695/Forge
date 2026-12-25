@@ -1,10 +1,11 @@
-"""Line-by-line judgement of the unedited M2M100 translations in data/mt_wild.json and data/mt_fresh.json.
+"""Line-by-line judgement of the unedited M2M100 translations in data/mt_wild.json, mt_fresh.json and mt_round3.json.
 
 "changed" means a patient following the text would do something different, or a fact is gone.
 "unclear" means the wording is broken but the intended fact can still be guessed; these are not scored.
 Everything else keeps the meaning. Made by the project with AI help, not by certified translators.
 
-Round 2 was judged before Readback was run on it. There, a leftover English noun ("2 puffs") counts as unclear.
+Rounds 2 and 3 were judged before Readback was run on them. There, a leftover English noun ("2 puffs") counts as unclear.
+Round 3 follows the calls made in the first two: "in bed" for "at bedtime" is unclear, "afternoon" for "noon" is changed.
 """
 import json
 from collections import Counter
@@ -43,6 +44,22 @@ CHANGED_2 = {
 }
 UNCLEAR_2 = {"es": [1, 9, 18, 23, 31, 32, 33, 34, 35, 37], "zh": [7, 33], "ko": [4, 8, 14, 36], "ru": [31, 32], "vi": [34, 35], "fa": []}
 
+CHANGED_3 = {
+    "es": {7: "1 and a half teaspoons", 10: "in the morning and the afternoon", 15: "1 teaspoon", 17: "1 and a half teaspoons", 23: "2 cups",
+           34: "1 pill in the afternoon, not noon"},
+    "zh": {1: "half a tablet every morning, then take it in the afternoon; that amount is gone", 7: "half a tablespoon",
+           9: "1 capsule every 6 hours; under the tongue and only if needed are gone", 12: "half a pill", 15: "1 cup", 17: "half a soup before dinner",
+           18: "only if needed is gone", 23: "2 cups", 25: "3 capsules a day; twice is gone", 36: "1 plug-in every 3 days; patch is gone"},
+    "ko": {5: "inhale 3 pots", 10: "in the morning and the afternoon", 15: "1 glass", 18: "take medicine twice a day; amount is gone",
+           19: "2 pills a day; 3 times is gone", 26: "bedtime is gone", 35: "10 mL in the afternoon, not noon"},
+    "ru": {22: "1 pack on the skin"},
+    "vi": {5: "drink 3 drops by breathing", 7: "1 and a half teaspoons", 12: "half a pill", 15: "1 teaspoon", 17: "1 and a half teaspoons", 23: "2 glasses of tea"},
+    "fa": {1: "in the morning and the afternoon", 5: "3 tablespoons by breathing", 7: "in the afternoon, not noon", 10: "in the morning and the afternoon",
+           18: "no more than 6 tablets, not 6 doses", 22: "1 spoon on the skin", 24: "1.2 tablets", 27: "the alcohol warning is gone",
+           29: "in the afternoon, not noon", 34: "1 tablet in the afternoon, not noon", 35: "10 mL in the afternoon, not noon", 37: "only if needed is gone"},
+}
+UNCLEAR_3 = {"es": [5, 12, 22, 26, 27, 36], "zh": [5, 6, 22], "ko": [1, 7, 9, 12, 17], "ru": [5, 12, 36], "vi": [22, 36], "fa": [21]}
+
 
 def label(file, size, changed, unclear):
     rows = json.loads((DATA / file).read_text(encoding="utf-8"))
@@ -62,3 +79,4 @@ def label(file, size, changed, unclear):
 if __name__ == "__main__":
     label("mt_wild.json", 60, CHANGED, UNCLEAR)
     label("mt_fresh.json", 40, CHANGED_2, UNCLEAR_2)
+    label("mt_round3.json", 40, CHANGED_3, UNCLEAR_3)

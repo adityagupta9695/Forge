@@ -4,7 +4,8 @@
   official  California Board of Pharmacy human translations, every direction against every translation.
   unseen    directions and phrasings from a different writer, each with a one-fact twin.
   wild      unedited output of an open translation model, judged line by line in mt_review.py. Some rules were tuned after seeing it.
-  fresh     40 more directions from the same translator, judged before the reader saw them. Nothing was tuned on it.
+  fresh     40 more directions from the same translator, judged before the reader saw them. Later fixes used its results.
+  round3    40 more, drawn by a fixed seed and judged before the reader saw them. Nothing was tuned on it.
   scope     health text that is not a dosing direction; the right answer is to decline.
 """
 import json
@@ -20,7 +21,7 @@ def j(name):
 
 def main():
     rng = random.Random(99)
-    out = {"dev": [], "official": [], "unseen": [], "wild": [], "fresh": [], "scope": []}
+    out = {"dev": [], "official": [], "unseen": [], "wild": [], "fresh": [], "round3": [], "scope": []}
     for i, r in enumerate(j("dev_readings.json")):
         if r["lang"] == "en":
             continue
@@ -42,7 +43,7 @@ def main():
                 slot = next((x["changed"] for x in rs if x["changed"]), None)
                 out["unseen"].append({"id": f"{a['id']}>{b['id'][-1]}", "lang": a["lang"], "source": a["english"], "target": b["text"],
                                       "same": a is b, **({} if a is b else {"fact": slot})})
-    for name in ("wild", "fresh"):
+    for name in ("wild", "fresh", "round3"):
         out[name] = [{"id": r["id"], "lang": r["lang"], "source": r["source"], "target": r["target"], "same": r["label"] == "ok"}
                      for r in j(f"mt_{name}.json") if r["label"] != "unclear"]
     for i, r in enumerate(x for x in j("out_of_scope.json") if x["split"] == "test" and x["lang"] != "en"):

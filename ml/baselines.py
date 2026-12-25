@@ -44,7 +44,7 @@ def similarity() -> None:
     grid = np.arange(0.3, 1.0, 0.005)
     good, bad = np.array([s for s, y in dev if y]), np.array([s for s, y in dev if not y])
     best = max(grid, key=lambda t: (good >= t).mean() + (bad < t).mean())
-    votes = {p["id"]: "match" if sim(p) >= best else "mismatch" for s in ("official", "unseen", "wild", "fresh", "scope") for p in PAIRS[s]}
+    votes = {p["id"]: "match" if sim(p) >= best else "mismatch" for s in ("official", "unseen", "wild", "fresh", "round3", "scope") for p in PAIRS[s]}
     changed = [sim(p) for p in PAIRS["unseen"] if not p["same"]]
     print("LaBSE threshold", round(float(best), 3), "| median similarity: correct", round(float(np.median([sim(p) for p in PAIRS["unseen"] if p["same"]])), 3),
           "dangerous", round(float(np.median(changed)), 3))
@@ -55,7 +55,7 @@ def similarity() -> None:
 def numbers() -> None:
     def ds(t):
         return sorted(re.findall(r"\d+", norm(t)))
-    votes = {p["id"]: "match" if ds(p["source"]) == ds(p["target"]) else "mismatch" for s in ("official", "unseen", "wild", "fresh", "scope") for p in PAIRS[s]}
+    votes = {p["id"]: "match" if ds(p["source"]) == ds(p["target"]) else "mismatch" for s in ("official", "unseen", "wild", "fresh", "round3", "scope") for p in PAIRS[s]}
     save({"id": "numbers", "name": "Same digits on both sides", "note": "Simple number check", "votes": votes})
 
 

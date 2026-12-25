@@ -3,16 +3,18 @@
 No errors are injected. Whatever goes wrong here is a genuine machine translation mistake.
 
   round 1  60 directions. Some rules and training wording were adjusted after reading its results.
-  round 2  40 other directions, written and judged before Readback was run on any of them.
+  round 2  40 other directions, written and judged before Readback was run on any of them. Later fixes used its results.
+  round 3  40 more, drawn by a fixed seed instead of by hand, and judged before Readback was run on any of them.
 """
 import argparse
 import json
+import random
 
 import torch
 from transformers import M2M100ForConditionalGeneration, M2M100Tokenizer
 
-from corpus import DATA, norm
-from spec import LANGS
+from corpus import DATA, held_out, norm
+from spec import LANGS, english, is_board_schedule, key, sample
 
 SIGS = """Take 1 tablet once a day.
 Take 1 tablet twice a day.
@@ -117,11 +119,43 @@ Take 1 tablet 5 times a day for 7 days.
 Take 1 tablet once a day. Do not stop taking this medicine suddenly.""".splitlines()
 
 
+# Directions the form has no line for. A few belong in every round, because real labels contain them.
+OUTSIDE = """Take 2.5 mL twice a day.
+Take 7.5 mL at bedtime with food.
+Take 20 mL every 6 hours as needed.
+Take 1 tablet every 3 hours as needed.
+Take 1 tablet every 10 minutes as needed. Do not take more than 3 doses.
+Take 1 tablet once a month.
+Inject 10 units before meals.
+Take 2 and a half tablets in the morning.
+Take 6 tablets once a week.
+Take 1 capsule 3 times a day for 28 days.
+Put 1 drop in the left eye every 2 hours.
+Apply 1 patch every 3 days.""".splitlines()
+
+
+def third(seed: int = 2026) -> list[str]:
+    """36 directions from the sampler and 4 from OUTSIDE. Drawn, not chosen, so nobody could pick easy ones."""
+    rng, out, test = random.Random(seed), [], held_out()
+    while len(out) < 36:
+        sp = sample(rng)
+        # Eleven is there for one Spanish word, and few real labels say that alcohol or driving is fine.
+        if "11" in sp.values() or "allowed" in sp.values() or is_board_schedule(sp) or key(sp) in test:
+            continue
+        text = english(sp, rng)
+        if text not in (*SIGS, *SECOND, *out):
+            out.append(text)
+    return out + rng.sample(OUTSIDE, 4)
+
+
+ROUNDS = {1: (lambda: SIGS, "mt_wild.json", "w"), 2: (lambda: SECOND, "mt_fresh.json", "f"), 3: (third, "mt_round3.json", "t")}
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--round", type=int, default=1)
-    second = ap.parse_args().round == 2
-    sigs, file, prefix = (SECOND, "mt_fresh.json", "f") if second else (SIGS, "mt_wild.json", "w")
+    ap.add_argument("--round", type=int, default=1, choices=ROUNDS)
+    pick, file, prefix = ROUNDS[ap.parse_args().round]
+    sigs = pick()
     name = "facebook/m2m100_418M"
     tok = M2M100Tokenizer.from_pretrained(name, src_lang="en")
     model = M2M100ForConditionalGeneration.from_pretrained(name, torch_dtype=torch.float16).cuda().eval()
