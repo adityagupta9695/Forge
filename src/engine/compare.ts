@@ -117,10 +117,11 @@ export function judge(source: Reading, target: Reading, meta: Meta): Report {
   const real = all.filter((f) => f.severity !== "note");
   const certain = real.filter((f) => f.confidence >= meta.mismatchFloor);
   const floor = Math.min(...Object.values(source.confidence), ...Object.values(target.confidence));
-  const base = { findings: all, source, target, floor, unread: odd };
+  const declined = source.scope < meta.scopeFloor || target.scope < meta.scopeFloor;
+  const base = { findings: all, source, target, floor, unread: odd, declined };
   const a = dailyTotal(source.slots), b = dailyTotal(target.slots);
 
-  if (source.scope < meta.scopeFloor || target.scope < meta.scopeFloor) {
+  if (declined) {
     const which = source.scope < meta.scopeFloor ? "original" : "translation";
     const rule = real.filter((f) => f.slots.length === 0 && f.severity === "critical");
     if (rule.length) return { ...base, findings: rule, verdict: "mismatch", headline: `${rule[0].label} changed: ${rule[0].prescribed} became ${rule[0].patient}.`, reason: "Found by exact comparison of the printed strengths." };

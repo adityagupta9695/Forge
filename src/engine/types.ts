@@ -46,6 +46,8 @@ export interface Report {
   target: Reading;
   /** Numbers or words on either side that the form has no line for. When there are any, the readings are incomplete. */
   unread: string[];
+  /** One side is not a dosing direction Readback can read, so its slots mean nothing and must not be shown as a dose. */
+  declined: boolean;
   /** Weakest confidence over every fact in both readings. */
   floor: number;
 }

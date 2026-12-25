@@ -28,6 +28,15 @@ describe("every example gives the verdict it promises", () => {
   }, 20_000);
 });
 
+test("text that is not a dosing direction is marked as declined, so no dose is drawn for it", async () => {
+  const [rash, dose] = await Promise.all([
+    reader.check("Call your doctor if you get a rash.", "Llame a su médico si le sale un sarpullido."),
+    reader.check("Take 1 tablet once a day.", "Tome 1 tableta una vez al día."),
+  ]);
+  expect(rash).toMatchObject({ verdict: "unsure", declined: true });
+  expect(dose).toMatchObject({ verdict: "match", declined: false });
+}, 20_000);
+
 test("a report is plain data, so the worker can send it to the page", async () => {
   const r = await reader.check(EXAMPLES[0].source, EXAMPLES[0].target);
   expect(structuredClone(r)).toEqual(r);

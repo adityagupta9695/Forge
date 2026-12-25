@@ -55,8 +55,8 @@ function Result({ checked, busy }: { checked: Checked; busy: boolean }) {
   };
   const tall = Math.max(rows(r.source.slots), rows(r.target.slots));
   const weekly = skipsDays(r.source.slots) || skipsDays(r.target.slots);
-  // Never draw pills for a dose that was not fully read.
-  const readable = r.unread.length === 0 && (r.verdict !== "unsure" || r.floor > 0.5);
+  // Never draw pills for text that was declined or not fully read.
+  const readable = !r.declined && r.unread.length === 0 && (r.verdict !== "unsure" || r.floor > 0.5);
   return (
     <div className={`result ${r.verdict}${busy ? " busy" : ""}`} aria-live="polite">
       <div className="verdict">
