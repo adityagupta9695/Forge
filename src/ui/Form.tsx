@@ -30,7 +30,7 @@ export function Form({ report }: { report: Report }) {
   const changed = said.filter((l) => l.changed).length;
   return (
     <details className="form">
-      <summary>See both forms, all {LINES.length} lines <span>{changed ? `${changed} changed, ` : ""}{said.length - changed} agree, {silent.length} not mentioned</span></summary>
+      <summary>See both forms, all {LINES.length} lines <span>{changed ? `${changed} ${changed === 1 ? "line" : "lines"} changed, ` : ""}{said.length - changed} agree, {silent.length} not mentioned</span></summary>
       <table>
         <thead><tr><th scope="col">Line</th><th scope="col">Original</th><th scope="col">Translation</th><th scope="col">Result</th></tr></thead>
         <tbody>{said.map(({ slot, label, same, changed }) => (

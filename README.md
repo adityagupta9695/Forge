@@ -39,7 +39,7 @@ It works in Spanish, Chinese, Korean, Russian, Vietnamese and Persian. The model
 |  | Same digits on both sides | 28 of 42 (66.7%) | 58 of 178 (32.6%) | 0.0% |
 |  | Meaning similarity (LaBSE) | 41 of 42 (97.6%) | 4 of 178 (2.2%) | 0.0% |
 
-Readback also declined 528 of 528 health texts that were not dosing directions. It takes about 32 ms per label on a laptop.
+Readback also declined 528 of 528 health texts that were not dosing directions. It takes under 50 ms per label on a laptop.
 <!-- results:end -->
 
 Each row is scored on the same pairs. "Let through" is the number that matters most: a dangerous label called fine. The full tables, by language and with every round, are in [docs/BENCHMARK.md](docs/BENCHMARK.md).

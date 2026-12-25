@@ -124,7 +124,7 @@ const readme = `${root}README.md`;
 writeFileSync(readme, readFileSync(readme, "utf8").replace(/(<!-- results:start -->)[^]*?(<!-- results:end -->)/, (_, open, close) => [open,
   "| Test | Method | Dangerous labels let through | Good labels rejected | Sent to a person |", "|---|---|---|---|---|",
   ...short("Official human translations", results.official), ...short("Unseen directions", results.unseen), ...short("Real machine translations", results.round3),
-  "", `Readback also declined ${results.outside.declined} of ${results.outside.total} health texts that were not dosing directions. It takes about ${results.model.msMedian} ms per label on a laptop.`, close].join("\n")));
+  "", `Readback also declined ${results.outside.declined} of ${results.outside.total} health texts that were not dosing directions. It takes under ${Math.ceil(results.model.msMedian / 50) * 50} ms per label on a laptop.`, close].join("\n")));
 console.log(readBack());
 function readBack() {
   const f = (r: ReturnType<typeof table>[number]) => `${r.name.padEnd(26)} caught ${pct(r.caught, r.changed)} missed ${r.missed}/${r.changed} falseAlarm ${r.falseAlarm}/${r.correct} human ${pct(r.toHuman, r.changed + r.correct)}`;

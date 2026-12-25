@@ -43,7 +43,7 @@ export function How() {
       <div className="columns">
         <div>
           <h3>The model</h3>
-          <p>{million(model.parameters)} parameters in {(model.bytes / 1e6).toFixed(0)} MB, and about {model.msMedian} ms to read a label on a laptop. It learned from tens of thousands of label phrasings, made in pairs that differ by one fact, so it had to learn the fact and not the style.</p>
+          <p>{million(model.parameters)} parameters in {(model.bytes / 1e6).toFixed(0)} MB, and under {Math.ceil(model.msMedian / 50) * 50} ms to read a label on a laptop. It learned from tens of thousands of label phrasings, made in pairs that differ by one fact, so it had to learn the fact and not the style.</p>
         </div>
         <div>
           <h3>What it can’t do</h3>
