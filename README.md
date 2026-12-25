@@ -31,15 +31,15 @@ It works in Spanish, Chinese, Korean, Russian, Vietnamese and Persian. The model
 | **Official human translations** | **Readback** | 0 of 1206 (0.0%) | 5 of 88 (5.7%) | 0.1% |
 |  | Same digits on both sides | 56 of 1206 (4.6%) | 15 of 88 (17.0%) | 0.0% |
 |  | Meaning similarity (LaBSE) | 107 of 1206 (8.9%) | 20 of 88 (22.7%) | 0.0% |
-| **Unseen directions** | **Readback** | 2 of 462 (0.4%) | 5 of 470 (1.1%) | 0.0% |
+| **Unseen directions** | **Readback** | 0 of 462 (0.0%) | 1 of 470 (0.2%) | 0.0% |
 |  | Gemini 3.5 Flash | 0 of 125 (0.0%) | 2 of 145 (1.4%) | 0.0% |
 |  | Same digits on both sides | 110 of 462 (23.8%) | 103 of 470 (21.9%) | 0.0% |
 |  | Meaning similarity (LaBSE) | 147 of 462 (31.8%) | 31 of 470 (6.6%) | 0.0% |
-| **Real machine translations** | **Readback** | 12 of 44 (27.3%) | 9 of 176 (5.1%) | 16.8% |
-|  | Same digits on both sides | 37 of 44 (84.1%) | 20 of 176 (11.4%) | 0.0% |
-|  | Meaning similarity (LaBSE) | 40 of 44 (90.9%) | 4 of 176 (2.3%) | 0.0% |
+| **Real machine translations** | **Readback** | 5 of 42 (11.9%) | 2 of 178 (1.1%) | 13.2% |
+|  | Same digits on both sides | 28 of 42 (66.7%) | 58 of 178 (32.6%) | 0.0% |
+|  | Meaning similarity (LaBSE) | 41 of 42 (97.6%) | 4 of 178 (2.2%) | 0.0% |
 
-Readback also declined 528 of 528 health texts that were not dosing directions. It takes about 33 ms per label on a laptop.
+Readback also declined 528 of 528 health texts that were not dosing directions. It takes about 32 ms per label on a laptop.
 <!-- results:end -->
 
 Each row is scored on the same pairs. "Let through" is the number that matters most: a dangerous label called fine. The full tables, by language and with every round, are in [docs/BENCHMARK.md](docs/BENCHMARK.md).
@@ -48,12 +48,13 @@ Each row is scored on the same pairs. "Let through" is the number that matters m
 
 - **Official human translations.** The California State Board of Pharmacy publishes 15 standard directions translated by people. Every direction is checked against every translation in the same language. None of those schedules appear in training.
 - **Unseen directions.** New directions and wording from a different AI system than the training data. Each wrong label differs from the right one by a single fact.
-- **Real machine translations.** Unedited output from an open translation model, with no planted errors. The judgements were committed before Readback was run on them.
+- **Real machine translations.** Unedited output from an open translation model, with no planted errors. A fixed seed drew the directions, and the judgements were committed before Readback was run on them.
 
 ## What to know before trusting it
 
 - **It is a prototype and a second check.** It is not a translator and not medical advice. No clinic has tested it.
-- **It still misses real mistakes.** In the third test it let 12 of 44 through, against 2 of 462 planted ones. Most were garbled words rather than changed numbers, such as "inject 2 foams" for "inhale 2 puffs" or "tear" for "swallow whole". That is why a match is not a green light on its own.
+- **It still misses real mistakes.** In the third test it let 5 of 42 through. Two had lost the amount or changed what a daily limit counts, one said "inhale 3 pots" for "3 puffs", and two moved noon to the afternoon. An earlier round let 12 of 44 through. That is why a match is not a green light on its own.
+- **Zero misses in the second test needed a fix.** It first let 2 of 462 through, both on one Korean word for tablespoon. A rule now reads that word.
 - **A large cloud model did slightly better.** Gemini 3.5 Flash missed none of the 125 wrong labels in its sample. That test was written and checked by other Gemini models, which may help it. Readback's case is that it is private, free, offline and close behind.
 - **It reads fixed dosing directions only.** Tapers, sliding scales and discharge notes should be declined.
 - **It cannot tell if a dose is right for a patient or a drug.** It only checks that two labels agree.

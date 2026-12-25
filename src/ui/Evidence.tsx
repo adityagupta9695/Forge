@@ -4,7 +4,7 @@ interface Score { changed: number; caught: number; missed: number; correct: numb
 interface Row extends Score { id: string; name: string; note: string }
 interface Results {
   model: { parameters: number; bytes: number; msMedian: number };
-  official: Row[]; unseen: Row[]; wild: Row[]; fresh: Row[];
+  official: Row[]; unseen: Row[]; wild: Row[]; fresh: Row[]; round3: Row[];
   translated: { directions: number; total: number; changed: number; unclear: number };
   samples: { lang: string; source: string; target: string; reads: string }[];
   byLanguage: { id: string; name: string; official: Score; unseen: Score }[];
@@ -76,8 +76,8 @@ export function Evidence() {
           <li key={s.target}><b>{s.lang}: “{s.reads}”</b><span>{s.source}</span><span dir="auto">{s.target}</span></li>
         ))}
       </ul>
-      <p className="lead">The scores below use the {results.fresh[0].changed + results.fresh[0].correct} clear results that were judged before Readback saw any of them. Real mistakes are messier than planted ones, and this is where it has the most room to improve.</p>
-      <ScoreTable rows={results.fresh} caption="Unedited M2M100 output, judged line by line by the project, not by certified translators" />
+      <p className="lead">The scores below use the {results.round3[0].changed + results.round3[0].correct} clear results that were judged before Readback saw any of them. Real mistakes are messier than planted ones, and this is where it has the most room to improve.</p>
+      <ScoreTable rows={results.round3} caption="Unedited M2M100 output, judged line by line by the project, not by certified translators" />
       <h3>By language</h3>
       <div className="scroll" tabIndex={0} role="region" aria-label="Results by language">
         <table className="sheet">

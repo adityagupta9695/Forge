@@ -13,7 +13,7 @@
 
 The 19 facts are amount, unit, times per day, hours between doses, every other day or weekly, four times of day (each with its own amount), only if needed, food, number of days, daily limit, route, side of the body, and four warnings (alcohol, driving, crushing, stopping early). They are defined in [`ml/spec.py`](../ml/spec.py).
 
-Everything after the reading is plain code: [`compare.ts`](../src/engine/compare.ts) finds differences, [`rules.ts`](../src/engine/rules.ts) checks printed strengths, cups, patches, drops and leftover English, and [`numbers.ts`](../src/engine/numbers.ts) refuses any label with a number the form has no line for.
+Everything after the reading is plain code: [`compare.ts`](../src/engine/compare.ts) finds differences, [`rules.ts`](../src/engine/rules.ts) checks printed strengths, cups, spoons, patches, drops, stray injections and leftover English, and [`numbers.ts`](../src/engine/numbers.ts) refuses any label with a number the form has no line for.
 
 ## Training text
 
@@ -46,6 +46,7 @@ Adaption also gives each dataset a general quality score. The first batch went f
 | Unseen | Gemini, then read back by a second Gemini model. Disagreements were dropped | 932 (462 wrong) | None of its schedules, in any language |
 | Real translations, round 1 | M2M100, unedited | 336 (50 wrong) | Everyday directions, so some schedules overlap |
 | Real translations, round 2 | M2M100, unedited | 220 (44 wrong) | Same as above |
+| Real translations, round 3 | M2M100, unedited | 220 (42 wrong) | None of the held-out test schedules. Its directions come from the code that also writes training rows, so some schedules overlap |
 | Not directions | Gemini, on topics kept out of training | 528 | None |
 | Other languages | M2M100, in six languages kept out of training | 144 texts | None |
 
@@ -55,13 +56,21 @@ Confidence thresholds were chosen on held-out training groups only (`bench/calib
 
 - **The English side is easier than it looks.** In the unseen test, the English originals come from the same code that writes the English training rows. Only the translations are new wording.
 - **The official test is small and tidy.** It has 15 directions per language, scored against each other. Zero misses there does not mean zero misses in a clinic.
-- **Round 1 of the real translations shaped the product.** The teaspoon-to-cup rule, the missing-unit rule and the "every day" rewrite were added after reading it. Round 2 was written and judged afterwards, and its judgements were committed before the reader was run on it. It let 12 of 44 through, and nothing was changed in response to it.
-- **One rule was added after the final scoring.** Typing labels by hand showed that a bare "Apply 1 patch once a week" was read as a pill, so it matched "take 1 pill". None of the test sets could show this, because their patches always mention skin and their drops always mention an eye, ear or nose. Now the printed word for a patch or drops settles the form. This changed 1 of 3,310 verdicts, a correct catch in round 1, and none in round 2.
+- **Rounds 1 and 2 of the real translations shaped the product.** The teaspoon-to-cup rule, the missing-unit rule and the "every day" rewrite were added after reading round 1. Round 2 was judged before the reader saw it, and let 12 of 44 through with 9 of 176 good labels rejected. Its mistakes then led to the injection rule, the lost-patch rule and a fix for "every 5 minutes", so it counts as development data now.
+- **Round 3 is the clean one, and it is not a like-for-like repeat.** A fixed seed drew 36 directions from the generator and 4 from a list the form has no line for. The judgements were committed first, then the new rules, and only then was the reader run. It let 5 of 42 through and rejected 2 of 178 good labels. The engine from before those rules would have let 7 through, so most of the gap between rounds 2 and 3 comes from different directions, not from the rules. Nothing was changed in response to round 3.
+- **The unseen test led to one rule.** It first let 2 of 462 through and rejected 5 of 470 good labels. Both misses and four of the rejections were the Korean loanword 테이블스푼, "tablespoon", which training had shown once. The printed spoon now settles the unit in every language, as it already did for patches and drops. Across all 32,421 training phrasings that rule never disagrees with the label.
+- **One rule came from typing labels by hand.** Typing labels by hand showed that a bare "Apply 1 patch once a week" was read as a pill, so it matched "take 1 pill". None of the test sets could show this, because their patches always mention skin and their drops always mention an eye, ear or nose. Now the printed word for a patch or drops settles the form. This changed 1 of 3,310 verdicts, a correct catch in round 1.
 - **The unseen test shaped the training mix once.** It showed left and right confused in Vietnamese. That led to a count of every fact in every language and extra rows for the thin ones. No test text was used.
 - **The official test caught one training mistake.** An early version declined Traditional Chinese, which is what the board publishes. That led to the Traditional variants above. No test text was used.
-- **A person did not certify the judgements.** The real translations were judged by the project with AI help. In round 2, a line with a leftover English noun, such as "2 puffs", counts as unclear and is not scored.
+- **A person did not certify the judgements.** The real translations were judged by the project with AI help. In rounds 2 and 3, a line with a leftover English noun, such as "2 puffs", counts as unclear and is not scored.
 - **The Gemini baseline saw a sample.** It judged 270 unseen pairs, not all 932, because of the free tier's daily limit. The test was also written and checked by other Gemini models.
-- **"Once" is a constructed example.** The other mistakes on the site are unedited translator output.
+- **The "once" label was written for this project.** The mistake itself is real: the [2010 study](https://psnet.ahrq.gov/issue/accuracy-computer-generated-spanish-language-medicine-labels) describes "once a day" being read as eleven times a day. Unless the site says otherwise, its other mistakes are unedited translator output.
+
+## Known gaps
+
+- Spanish "al atardecer" (at dusk) never appears in training, so an evening dose written that way is not read as evening. Persian "شب" can mean evening or bedtime, and the reader may pick the wrong one. In every label tried, both led to a rejection or a doubt, not to a missed error.
+- "Noon" that became "afternoon" is sometimes read as the same time of day.
+- A label that keeps its numbers but swaps a noun, such as "3 pots" for "3 puffs", can still pass.
 
 ## Limits
 
