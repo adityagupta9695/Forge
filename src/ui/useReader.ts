@@ -46,6 +46,16 @@ export function useStatus(): Status {
   return s;
 }
 
+/** True once the page and the model are both saved on this device, so a reload works without a connection. */
+export function useOffline(ready: boolean): boolean {
+  const [on, set] = useState(false);
+  useEffect(() => {
+    if (!ready || !import.meta.env.PROD || !navigator.serviceWorker) return;
+    void navigator.serviceWorker.ready.then(async () => set((await (await caches.open("readback-model")).keys()).length > 0)).catch(() => undefined);
+  }, [ready]);
+  return on;
+}
+
 /** Re-checks shortly after the last keystroke and ignores results that arrive out of order. */
 export function useCheck(source: string, target: string) {
   const [result, setResult] = useState<Checked | null>(null);

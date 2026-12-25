@@ -3,8 +3,7 @@ import { Bench } from "./Bench.tsx";
 import { Evidence } from "./Evidence.tsx";
 import { Hero } from "./Hero.tsx";
 import { How } from "./How.tsx";
-
-export const REPO = "https://github.com/adityagupta9695/Forge";
+import { REPO } from "./links.ts";
 
 export function App() {
   return (
